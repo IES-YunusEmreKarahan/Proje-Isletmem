@@ -1,4 +1,4 @@
-namespace ProjeIsletmem.Sayfalar
+﻿namespace ProjeIsletmem.Sayfalar
 {
     partial class UCYonetim
     {
@@ -28,61 +28,61 @@ namespace ProjeIsletmem.Sayfalar
         /// </summary>
         private void InitializeComponent()
         {
-            this.panel2 = new System.Windows.Forms.Panel();
+            this.PnlSekmeBar = new System.Windows.Forms.Panel();
             this.FLPSekmeler = new System.Windows.Forms.FlowLayoutPanel();
             this.BtnMenu = new IsletmemButton();
             this.BtnStok = new IsletmemButton();
             this.BtnMusteri = new IsletmemButton();
-            this.panel1 = new System.Windows.Forms.Panel();
-            this.LblYonetimAciklama = new System.Windows.Forms.Label();
-            this.LblYonetimBaslik = new System.Windows.Forms.Label();
-            this.panel6 = new System.Windows.Forms.Panel();
-            this.panel8 = new System.Windows.Forms.Panel();
+            this.PnlSayfaBaslik = new System.Windows.Forms.Panel();
+            this.LblSayfaAciklama = new System.Windows.Forms.Label();
+            this.LblSayfaBaslik = new System.Windows.Forms.Label();
+            this.PnlBolumBaslikBar = new System.Windows.Forms.Panel();
+            this.PnlEkleButon = new System.Windows.Forms.Panel();
             this.BtnEkle = new IsletmemButton();
             this.LblBolumBaslik = new System.Windows.Forms.Label();
-            this.panel18 = new System.Windows.Forms.Panel();
-            this.PanelListeKart = new IsletmemPanel();
-            this.PanelListeIcerik = new System.Windows.Forms.Panel();
-            this.PanelSatir = new System.Windows.Forms.Panel();
-            this.TLPSatir = new System.Windows.Forms.TableLayoutPanel();
-            this.panel23 = new System.Windows.Forms.Panel();
-            this.panel11 = new System.Windows.Forms.Panel();
-            this.BtnDuzenle = new IsletmemButton();
-            this.panel24 = new System.Windows.Forms.Panel();
-            this.panel29 = new System.Windows.Forms.Panel();
-            this.LblSatirAltBilgi = new System.Windows.Forms.Label();
-            this.panel22 = new System.Windows.Forms.Panel();
-            this.LblSatirDetay = new System.Windows.Forms.Label();
-            this.panel21 = new System.Windows.Forms.Panel();
-            this.LblSatirBaslik = new System.Windows.Forms.Label();
-            this.PanelIcerik = new System.Windows.Forms.Panel();
-            this.panel2.SuspendLayout();
+            this.PnlListeDis = new System.Windows.Forms.Panel();
+            this.PnlListeKart = new IsletmemPanel();
+            this.PnlListeIcerik = new System.Windows.Forms.Panel();
+            this.PnlOrnekSatir = new System.Windows.Forms.Panel();
+            this.TlpOrnekSatir = new System.Windows.Forms.TableLayoutPanel();
+            this.PnlOrnekSatirAksiyon = new System.Windows.Forms.Panel();
+            this.PnlOrnekDuzenle = new System.Windows.Forms.Panel();
+            this.BtnOrnekDuzenle = new IsletmemButton();
+            this.PnlOrnekSatirBilgi = new System.Windows.Forms.Panel();
+            this.PnlOrnekSatirAlt = new System.Windows.Forms.Panel();
+            this.LblOrnekSatirAltBilgi = new System.Windows.Forms.Label();
+            this.PnlOrnekSatirOrta = new System.Windows.Forms.Panel();
+            this.LblOrnekSatirDetay = new System.Windows.Forms.Label();
+            this.PnlOrnekSatirUst = new System.Windows.Forms.Panel();
+            this.LblOrnekSatirBaslik = new System.Windows.Forms.Label();
+            this.PnlIcerik = new System.Windows.Forms.Panel();
+            this.PnlSekmeBar.SuspendLayout();
             this.FLPSekmeler.SuspendLayout();
-            this.panel1.SuspendLayout();
-            this.panel6.SuspendLayout();
-            this.panel8.SuspendLayout();
-            this.panel18.SuspendLayout();
-            this.PanelListeKart.SuspendLayout();
-            this.PanelListeIcerik.SuspendLayout();
-            this.PanelSatir.SuspendLayout();
-            this.TLPSatir.SuspendLayout();
-            this.panel23.SuspendLayout();
-            this.panel11.SuspendLayout();
-            this.panel24.SuspendLayout();
-            this.panel29.SuspendLayout();
-            this.panel22.SuspendLayout();
-            this.panel21.SuspendLayout();
-            this.PanelIcerik.SuspendLayout();
+            this.PnlSayfaBaslik.SuspendLayout();
+            this.PnlBolumBaslikBar.SuspendLayout();
+            this.PnlEkleButon.SuspendLayout();
+            this.PnlListeDis.SuspendLayout();
+            this.PnlListeKart.SuspendLayout();
+            this.PnlListeIcerik.SuspendLayout();
+            this.PnlOrnekSatir.SuspendLayout();
+            this.TlpOrnekSatir.SuspendLayout();
+            this.PnlOrnekSatirAksiyon.SuspendLayout();
+            this.PnlOrnekDuzenle.SuspendLayout();
+            this.PnlOrnekSatirBilgi.SuspendLayout();
+            this.PnlOrnekSatirAlt.SuspendLayout();
+            this.PnlOrnekSatirOrta.SuspendLayout();
+            this.PnlOrnekSatirUst.SuspendLayout();
+            this.PnlIcerik.SuspendLayout();
             this.SuspendLayout();
             // 
-            // panel2
+            // PnlSekmeBar
             // 
-            this.panel2.Controls.Add(this.FLPSekmeler);
-            this.panel2.Dock = System.Windows.Forms.DockStyle.Top;
-            this.panel2.Location = new System.Drawing.Point(0, 75);
-            this.panel2.Name = "panel2";
-            this.panel2.Size = new System.Drawing.Size(975, 55);
-            this.panel2.TabIndex = 9;
+            this.PnlSekmeBar.Controls.Add(this.FLPSekmeler);
+            this.PnlSekmeBar.Dock = System.Windows.Forms.DockStyle.Top;
+            this.PnlSekmeBar.Location = new System.Drawing.Point(0, 75);
+            this.PnlSekmeBar.Name = "PnlSekmeBar";
+            this.PnlSekmeBar.Size = new System.Drawing.Size(975, 55);
+            this.PnlSekmeBar.TabIndex = 9;
             // 
             // FLPSekmeler
             // 
@@ -166,58 +166,58 @@ namespace ProjeIsletmem.Sayfalar
             this.BtnMusteri.Text = "Müşteri";
             this.BtnMusteri.UseVisualStyleBackColor = false;
             // 
-            // panel1
+            // PnlSayfaBaslik
             // 
-            this.panel1.Controls.Add(this.LblYonetimAciklama);
-            this.panel1.Controls.Add(this.LblYonetimBaslik);
-            this.panel1.Dock = System.Windows.Forms.DockStyle.Top;
-            this.panel1.Location = new System.Drawing.Point(0, 0);
-            this.panel1.Name = "panel1";
-            this.panel1.Size = new System.Drawing.Size(975, 75);
-            this.panel1.TabIndex = 8;
+            this.PnlSayfaBaslik.Controls.Add(this.LblSayfaAciklama);
+            this.PnlSayfaBaslik.Controls.Add(this.LblSayfaBaslik);
+            this.PnlSayfaBaslik.Dock = System.Windows.Forms.DockStyle.Top;
+            this.PnlSayfaBaslik.Location = new System.Drawing.Point(0, 0);
+            this.PnlSayfaBaslik.Name = "PnlSayfaBaslik";
+            this.PnlSayfaBaslik.Size = new System.Drawing.Size(975, 75);
+            this.PnlSayfaBaslik.TabIndex = 8;
             // 
-            // LblYonetimAciklama
+            // LblSayfaAciklama
             // 
-            this.LblYonetimAciklama.AutoSize = true;
-            this.LblYonetimAciklama.Font = new System.Drawing.Font("Segoe UI", 8.25F);
-            this.LblYonetimAciklama.Location = new System.Drawing.Point(28, 46);
-            this.LblYonetimAciklama.Name = "LblYonetimAciklama";
-            this.LblYonetimAciklama.Size = new System.Drawing.Size(163, 13);
-            this.LblYonetimAciklama.TabIndex = 2;
-            this.LblYonetimAciklama.Text = "Menü, stok ve müşteri kayıtları";
+            this.LblSayfaAciklama.AutoSize = true;
+            this.LblSayfaAciklama.Font = new System.Drawing.Font("Segoe UI", 8.25F);
+            this.LblSayfaAciklama.Location = new System.Drawing.Point(28, 46);
+            this.LblSayfaAciklama.Name = "LblSayfaAciklama";
+            this.LblSayfaAciklama.Size = new System.Drawing.Size(163, 13);
+            this.LblSayfaAciklama.TabIndex = 2;
+            this.LblSayfaAciklama.Text = "Menü, stok ve müşteri kayıtları";
             // 
-            // LblYonetimBaslik
+            // LblSayfaBaslik
             // 
-            this.LblYonetimBaslik.AutoSize = true;
-            this.LblYonetimBaslik.Font = new System.Drawing.Font("Segoe UI", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
-            this.LblYonetimBaslik.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
-            this.LblYonetimBaslik.Location = new System.Drawing.Point(25, 15);
-            this.LblYonetimBaslik.Name = "LblYonetimBaslik";
-            this.LblYonetimBaslik.Size = new System.Drawing.Size(171, 30);
-            this.LblYonetimBaslik.TabIndex = 1;
-            this.LblYonetimBaslik.Text = "İşletme Yönetim";
+            this.LblSayfaBaslik.AutoSize = true;
+            this.LblSayfaBaslik.Font = new System.Drawing.Font("Segoe UI", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
+            this.LblSayfaBaslik.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
+            this.LblSayfaBaslik.Location = new System.Drawing.Point(25, 15);
+            this.LblSayfaBaslik.Name = "LblSayfaBaslik";
+            this.LblSayfaBaslik.Size = new System.Drawing.Size(171, 30);
+            this.LblSayfaBaslik.TabIndex = 1;
+            this.LblSayfaBaslik.Text = "İşletme Yönetim";
             // 
-            // panel6
+            // PnlBolumBaslikBar
             // 
-            this.panel6.Controls.Add(this.panel8);
-            this.panel6.Controls.Add(this.LblBolumBaslik);
-            this.panel6.Dock = System.Windows.Forms.DockStyle.Top;
-            this.panel6.Location = new System.Drawing.Point(0, 0);
-            this.panel6.Name = "panel6";
-            this.panel6.Size = new System.Drawing.Size(975, 55);
-            this.panel6.TabIndex = 10;
+            this.PnlBolumBaslikBar.Controls.Add(this.PnlEkleButon);
+            this.PnlBolumBaslikBar.Controls.Add(this.LblBolumBaslik);
+            this.PnlBolumBaslikBar.Dock = System.Windows.Forms.DockStyle.Top;
+            this.PnlBolumBaslikBar.Location = new System.Drawing.Point(0, 0);
+            this.PnlBolumBaslikBar.Name = "PnlBolumBaslikBar";
+            this.PnlBolumBaslikBar.Size = new System.Drawing.Size(975, 55);
+            this.PnlBolumBaslikBar.TabIndex = 10;
             // 
-            // panel8
+            // PnlEkleButon
             // 
-            this.panel8.AutoSize = true;
-            this.panel8.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
-            this.panel8.Controls.Add(this.BtnEkle);
-            this.panel8.Dock = System.Windows.Forms.DockStyle.Right;
-            this.panel8.Location = new System.Drawing.Point(875, 0);
-            this.panel8.Name = "panel8";
-            this.panel8.Padding = new System.Windows.Forms.Padding(0, 10, 20, 10);
-            this.panel8.Size = new System.Drawing.Size(100, 55);
-            this.panel8.TabIndex = 2;
+            this.PnlEkleButon.AutoSize = true;
+            this.PnlEkleButon.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            this.PnlEkleButon.Controls.Add(this.BtnEkle);
+            this.PnlEkleButon.Dock = System.Windows.Forms.DockStyle.Right;
+            this.PnlEkleButon.Location = new System.Drawing.Point(875, 0);
+            this.PnlEkleButon.Name = "PnlEkleButon";
+            this.PnlEkleButon.Padding = new System.Windows.Forms.Padding(0, 10, 20, 10);
+            this.PnlEkleButon.Size = new System.Drawing.Size(100, 55);
+            this.PnlEkleButon.TabIndex = 2;
             // 
             // BtnEkle
             // 
@@ -254,295 +254,295 @@ namespace ProjeIsletmem.Sayfalar
             this.LblBolumBaslik.TabIndex = 1;
             this.LblBolumBaslik.Text = "Menü ve Fiyatlar";
             // 
-            // panel18
+            // PnlListeDis
             // 
-            this.panel18.AutoSize = true;
-            this.panel18.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
-            this.panel18.Controls.Add(this.PanelListeKart);
-            this.panel18.Dock = System.Windows.Forms.DockStyle.Top;
-            this.panel18.Location = new System.Drawing.Point(0, 55);
-            this.panel18.Margin = new System.Windows.Forms.Padding(0);
-            this.panel18.Name = "panel18";
-            this.panel18.Padding = new System.Windows.Forms.Padding(30, 10, 30, 10);
-            this.panel18.Size = new System.Drawing.Size(975, 118);
-            this.panel18.TabIndex = 11;
+            this.PnlListeDis.AutoSize = true;
+            this.PnlListeDis.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            this.PnlListeDis.Controls.Add(this.PnlListeKart);
+            this.PnlListeDis.Dock = System.Windows.Forms.DockStyle.Top;
+            this.PnlListeDis.Location = new System.Drawing.Point(0, 55);
+            this.PnlListeDis.Margin = new System.Windows.Forms.Padding(0);
+            this.PnlListeDis.Name = "PnlListeDis";
+            this.PnlListeDis.Padding = new System.Windows.Forms.Padding(30, 10, 30, 10);
+            this.PnlListeDis.Size = new System.Drawing.Size(975, 118);
+            this.PnlListeDis.TabIndex = 11;
             // 
-            // PanelListeKart
+            // PnlListeKart
             // 
-            this.PanelListeKart.AutoSize = true;
-            this.PanelListeKart.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
-            this.PanelListeKart.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(247)))), ((int)(((byte)(243)))));
-            this.PanelListeKart.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(235)))), ((int)(((byte)(230)))), ((int)(((byte)(224)))));
-            this.PanelListeKart.BorderRadius = 15;
-            this.PanelListeKart.Controls.Add(this.PanelListeIcerik);
-            this.PanelListeKart.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.PanelListeKart.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
-            this.PanelListeKart.Location = new System.Drawing.Point(30, 10);
-            this.PanelListeKart.Name = "PanelListeKart";
-            this.PanelListeKart.Padding = new System.Windows.Forms.Padding(7);
-            this.PanelListeKart.Size = new System.Drawing.Size(915, 98);
-            this.PanelListeKart.TabIndex = 0;
+            this.PnlListeKart.AutoSize = true;
+            this.PnlListeKart.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            this.PnlListeKart.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(247)))), ((int)(((byte)(243)))));
+            this.PnlListeKart.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(235)))), ((int)(((byte)(230)))), ((int)(((byte)(224)))));
+            this.PnlListeKart.BorderRadius = 15;
+            this.PnlListeKart.Controls.Add(this.PnlListeIcerik);
+            this.PnlListeKart.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.PnlListeKart.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
+            this.PnlListeKart.Location = new System.Drawing.Point(30, 10);
+            this.PnlListeKart.Name = "PnlListeKart";
+            this.PnlListeKart.Padding = new System.Windows.Forms.Padding(7);
+            this.PnlListeKart.Size = new System.Drawing.Size(915, 98);
+            this.PnlListeKart.TabIndex = 0;
             // 
-            // PanelListeIcerik
+            // PnlListeIcerik
             // 
-            this.PanelListeIcerik.AutoScroll = true;
-            this.PanelListeIcerik.AutoSize = true;
-            this.PanelListeIcerik.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
-            this.PanelListeIcerik.Controls.Add(this.PanelSatir);
-            this.PanelListeIcerik.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.PanelListeIcerik.Location = new System.Drawing.Point(7, 7);
-            this.PanelListeIcerik.Name = "PanelListeIcerik";
-            this.PanelListeIcerik.Size = new System.Drawing.Size(901, 84);
-            this.PanelListeIcerik.TabIndex = 11;
+            this.PnlListeIcerik.AutoScroll = true;
+            this.PnlListeIcerik.AutoSize = true;
+            this.PnlListeIcerik.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            this.PnlListeIcerik.Controls.Add(this.PnlOrnekSatir);
+            this.PnlListeIcerik.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.PnlListeIcerik.Location = new System.Drawing.Point(7, 7);
+            this.PnlListeIcerik.Name = "PnlListeIcerik";
+            this.PnlListeIcerik.Size = new System.Drawing.Size(901, 84);
+            this.PnlListeIcerik.TabIndex = 11;
             // 
-            // PanelSatir
+            // PnlOrnekSatir
             // 
-            this.PanelSatir.AutoSize = true;
-            this.PanelSatir.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
-            this.PanelSatir.Controls.Add(this.TLPSatir);
-            this.PanelSatir.Dock = System.Windows.Forms.DockStyle.Top;
-            this.PanelSatir.Location = new System.Drawing.Point(0, 0);
-            this.PanelSatir.Name = "PanelSatir";
-            this.PanelSatir.Size = new System.Drawing.Size(901, 84);
-            this.PanelSatir.TabIndex = 0;
+            this.PnlOrnekSatir.AutoSize = true;
+            this.PnlOrnekSatir.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            this.PnlOrnekSatir.Controls.Add(this.TlpOrnekSatir);
+            this.PnlOrnekSatir.Dock = System.Windows.Forms.DockStyle.Top;
+            this.PnlOrnekSatir.Location = new System.Drawing.Point(0, 0);
+            this.PnlOrnekSatir.Name = "PnlOrnekSatir";
+            this.PnlOrnekSatir.Size = new System.Drawing.Size(901, 84);
+            this.PnlOrnekSatir.TabIndex = 0;
             // 
-            // TLPSatir
+            // TlpOrnekSatir
             // 
-            this.TLPSatir.AutoSize = true;
-            this.TLPSatir.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
-            this.TLPSatir.ColumnCount = 2;
-            this.TLPSatir.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 100F));
-            this.TLPSatir.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 95F));
-            this.TLPSatir.Controls.Add(this.panel23, 1, 0);
-            this.TLPSatir.Controls.Add(this.panel24, 0, 0);
-            this.TLPSatir.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.TLPSatir.Location = new System.Drawing.Point(0, 0);
-            this.TLPSatir.Name = "TLPSatir";
-            this.TLPSatir.Padding = new System.Windows.Forms.Padding(0, 0, 3, 0);
-            this.TLPSatir.RowCount = 1;
-            this.TLPSatir.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100F));
-            this.TLPSatir.Size = new System.Drawing.Size(901, 84);
-            this.TLPSatir.TabIndex = 0;
+            this.TlpOrnekSatir.AutoSize = true;
+            this.TlpOrnekSatir.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            this.TlpOrnekSatir.ColumnCount = 2;
+            this.TlpOrnekSatir.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 100F));
+            this.TlpOrnekSatir.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 95F));
+            this.TlpOrnekSatir.Controls.Add(this.PnlOrnekSatirAksiyon, 1, 0);
+            this.TlpOrnekSatir.Controls.Add(this.PnlOrnekSatirBilgi, 0, 0);
+            this.TlpOrnekSatir.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.TlpOrnekSatir.Location = new System.Drawing.Point(0, 0);
+            this.TlpOrnekSatir.Name = "TlpOrnekSatir";
+            this.TlpOrnekSatir.Padding = new System.Windows.Forms.Padding(0, 0, 3, 0);
+            this.TlpOrnekSatir.RowCount = 1;
+            this.TlpOrnekSatir.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100F));
+            this.TlpOrnekSatir.Size = new System.Drawing.Size(901, 84);
+            this.TlpOrnekSatir.TabIndex = 0;
             // 
-            // panel23
+            // PnlOrnekSatirAksiyon
             // 
-            this.panel23.Controls.Add(this.panel11);
-            this.panel23.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.panel23.Location = new System.Drawing.Point(806, 3);
-            this.panel23.Name = "panel23";
-            this.panel23.Padding = new System.Windows.Forms.Padding(5, 12, 5, 12);
-            this.panel23.Size = new System.Drawing.Size(89, 78);
-            this.panel23.TabIndex = 4;
+            this.PnlOrnekSatirAksiyon.Controls.Add(this.PnlOrnekDuzenle);
+            this.PnlOrnekSatirAksiyon.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.PnlOrnekSatirAksiyon.Location = new System.Drawing.Point(806, 3);
+            this.PnlOrnekSatirAksiyon.Name = "PnlOrnekSatirAksiyon";
+            this.PnlOrnekSatirAksiyon.Padding = new System.Windows.Forms.Padding(5, 12, 5, 12);
+            this.PnlOrnekSatirAksiyon.Size = new System.Drawing.Size(89, 78);
+            this.PnlOrnekSatirAksiyon.TabIndex = 4;
             // 
-            // panel11
+            // PnlOrnekDuzenle
             // 
-            this.panel11.AutoSize = true;
-            this.panel11.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
-            this.panel11.Controls.Add(this.BtnDuzenle);
-            this.panel11.Dock = System.Windows.Forms.DockStyle.Right;
-            this.panel11.Location = new System.Drawing.Point(14, 12);
-            this.panel11.Name = "panel11";
-            this.panel11.Padding = new System.Windows.Forms.Padding(0, 10, 5, 10);
-            this.panel11.Size = new System.Drawing.Size(75, 54);
-            this.panel11.TabIndex = 4;
+            this.PnlOrnekDuzenle.AutoSize = true;
+            this.PnlOrnekDuzenle.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            this.PnlOrnekDuzenle.Controls.Add(this.BtnOrnekDuzenle);
+            this.PnlOrnekDuzenle.Dock = System.Windows.Forms.DockStyle.Right;
+            this.PnlOrnekDuzenle.Location = new System.Drawing.Point(14, 12);
+            this.PnlOrnekDuzenle.Name = "PnlOrnekDuzenle";
+            this.PnlOrnekDuzenle.Padding = new System.Windows.Forms.Padding(0, 10, 5, 10);
+            this.PnlOrnekDuzenle.Size = new System.Drawing.Size(75, 54);
+            this.PnlOrnekDuzenle.TabIndex = 4;
             // 
-            // BtnDuzenle
+            // BtnOrnekDuzenle
             // 
-            this.BtnDuzenle.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(247)))), ((int)(((byte)(243)))));
-            this.BtnDuzenle.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(235)))), ((int)(((byte)(230)))), ((int)(((byte)(224)))));
-            this.BtnDuzenle.BorderRadius = 5;
-            this.BtnDuzenle.BorderSize = 2;
-            this.BtnDuzenle.Dock = System.Windows.Forms.DockStyle.Right;
-            this.BtnDuzenle.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(47)))), ((int)(((byte)(62)))), ((int)(((byte)(51)))));
-            this.BtnDuzenle.FlatAppearance.BorderSize = 0;
-            this.BtnDuzenle.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.BtnDuzenle.Font = new System.Drawing.Font("Segoe UI", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
-            this.BtnDuzenle.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(47)))), ((int)(((byte)(62)))), ((int)(((byte)(51)))));
-            this.BtnDuzenle.IconChar = FontAwesome.Sharp.IconChar.None;
-            this.BtnDuzenle.IconColor = System.Drawing.Color.FromArgb(((int)(((byte)(47)))), ((int)(((byte)(62)))), ((int)(((byte)(51)))));
-            this.BtnDuzenle.IconFont = FontAwesome.Sharp.IconFont.Auto;
-            this.BtnDuzenle.IconSize = 20;
-            this.BtnDuzenle.Location = new System.Drawing.Point(0, 10);
-            this.BtnDuzenle.Margin = new System.Windows.Forms.Padding(0);
-            this.BtnDuzenle.Name = "BtnDuzenle";
-            this.BtnDuzenle.Size = new System.Drawing.Size(70, 34);
-            this.BtnDuzenle.TabIndex = 3;
-            this.BtnDuzenle.Text = "Düzenle";
-            this.BtnDuzenle.UseVisualStyleBackColor = false;
+            this.BtnOrnekDuzenle.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(247)))), ((int)(((byte)(243)))));
+            this.BtnOrnekDuzenle.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(235)))), ((int)(((byte)(230)))), ((int)(((byte)(224)))));
+            this.BtnOrnekDuzenle.BorderRadius = 5;
+            this.BtnOrnekDuzenle.BorderSize = 2;
+            this.BtnOrnekDuzenle.Dock = System.Windows.Forms.DockStyle.Right;
+            this.BtnOrnekDuzenle.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(47)))), ((int)(((byte)(62)))), ((int)(((byte)(51)))));
+            this.BtnOrnekDuzenle.FlatAppearance.BorderSize = 0;
+            this.BtnOrnekDuzenle.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.BtnOrnekDuzenle.Font = new System.Drawing.Font("Segoe UI", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
+            this.BtnOrnekDuzenle.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(47)))), ((int)(((byte)(62)))), ((int)(((byte)(51)))));
+            this.BtnOrnekDuzenle.IconChar = FontAwesome.Sharp.IconChar.None;
+            this.BtnOrnekDuzenle.IconColor = System.Drawing.Color.FromArgb(((int)(((byte)(47)))), ((int)(((byte)(62)))), ((int)(((byte)(51)))));
+            this.BtnOrnekDuzenle.IconFont = FontAwesome.Sharp.IconFont.Auto;
+            this.BtnOrnekDuzenle.IconSize = 20;
+            this.BtnOrnekDuzenle.Location = new System.Drawing.Point(0, 10);
+            this.BtnOrnekDuzenle.Margin = new System.Windows.Forms.Padding(0);
+            this.BtnOrnekDuzenle.Name = "BtnOrnekDuzenle";
+            this.BtnOrnekDuzenle.Size = new System.Drawing.Size(70, 34);
+            this.BtnOrnekDuzenle.TabIndex = 3;
+            this.BtnOrnekDuzenle.Text = "Düzenle";
+            this.BtnOrnekDuzenle.UseVisualStyleBackColor = false;
             // 
-            // panel24
+            // PnlOrnekSatirBilgi
             // 
-            this.panel24.AutoSize = true;
-            this.panel24.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
-            this.panel24.Controls.Add(this.panel29);
-            this.panel24.Controls.Add(this.panel22);
-            this.panel24.Controls.Add(this.panel21);
-            this.panel24.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.panel24.Location = new System.Drawing.Point(3, 3);
-            this.panel24.Name = "panel24";
-            this.panel24.Size = new System.Drawing.Size(722, 78);
-            this.panel24.TabIndex = 1;
+            this.PnlOrnekSatirBilgi.AutoSize = true;
+            this.PnlOrnekSatirBilgi.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            this.PnlOrnekSatirBilgi.Controls.Add(this.PnlOrnekSatirAlt);
+            this.PnlOrnekSatirBilgi.Controls.Add(this.PnlOrnekSatirOrta);
+            this.PnlOrnekSatirBilgi.Controls.Add(this.PnlOrnekSatirUst);
+            this.PnlOrnekSatirBilgi.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.PnlOrnekSatirBilgi.Location = new System.Drawing.Point(3, 3);
+            this.PnlOrnekSatirBilgi.Name = "PnlOrnekSatirBilgi";
+            this.PnlOrnekSatirBilgi.Size = new System.Drawing.Size(722, 78);
+            this.PnlOrnekSatirBilgi.TabIndex = 1;
             // 
-            // panel29
+            // PnlOrnekSatirAlt
             // 
-            this.panel29.AutoSize = true;
-            this.panel29.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
-            this.panel29.Controls.Add(this.LblSatirAltBilgi);
-            this.panel29.Dock = System.Windows.Forms.DockStyle.Top;
-            this.panel29.Location = new System.Drawing.Point(0, 44);
-            this.panel29.Name = "panel29";
-            this.panel29.Padding = new System.Windows.Forms.Padding(5, 5, 0, 0);
-            this.panel29.Size = new System.Drawing.Size(722, 22);
-            this.panel29.TabIndex = 14;
+            this.PnlOrnekSatirAlt.AutoSize = true;
+            this.PnlOrnekSatirAlt.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            this.PnlOrnekSatirAlt.Controls.Add(this.LblOrnekSatirAltBilgi);
+            this.PnlOrnekSatirAlt.Dock = System.Windows.Forms.DockStyle.Top;
+            this.PnlOrnekSatirAlt.Location = new System.Drawing.Point(0, 44);
+            this.PnlOrnekSatirAlt.Name = "PnlOrnekSatirAlt";
+            this.PnlOrnekSatirAlt.Padding = new System.Windows.Forms.Padding(5, 5, 0, 0);
+            this.PnlOrnekSatirAlt.Size = new System.Drawing.Size(722, 22);
+            this.PnlOrnekSatirAlt.TabIndex = 14;
             // 
-            // LblSatirAltBilgi
+            // LblOrnekSatirAltBilgi
             // 
-            this.LblSatirAltBilgi.AutoSize = true;
-            this.LblSatirAltBilgi.Dock = System.Windows.Forms.DockStyle.Bottom;
-            this.LblSatirAltBilgi.Font = new System.Drawing.Font("Segoe UI", 6.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
-            this.LblSatirAltBilgi.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
-            this.LblSatirAltBilgi.Location = new System.Drawing.Point(5, 5);
-            this.LblSatirAltBilgi.Margin = new System.Windows.Forms.Padding(0);
-            this.LblSatirAltBilgi.Name = "LblSatirAltBilgi";
-            this.LblSatirAltBilgi.Padding = new System.Windows.Forms.Padding(5, 0, 0, 5);
-            this.LblSatirAltBilgi.Size = new System.Drawing.Size(145, 17);
-            this.LblSatirAltBilgi.TabIndex = 11;
-            this.LblSatirAltBilgi.Text = "Domates, Fesleğen, Zeytinyağı";
+            this.LblOrnekSatirAltBilgi.AutoSize = true;
+            this.LblOrnekSatirAltBilgi.Dock = System.Windows.Forms.DockStyle.Bottom;
+            this.LblOrnekSatirAltBilgi.Font = new System.Drawing.Font("Segoe UI", 6.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
+            this.LblOrnekSatirAltBilgi.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
+            this.LblOrnekSatirAltBilgi.Location = new System.Drawing.Point(5, 5);
+            this.LblOrnekSatirAltBilgi.Margin = new System.Windows.Forms.Padding(0);
+            this.LblOrnekSatirAltBilgi.Name = "LblOrnekSatirAltBilgi";
+            this.LblOrnekSatirAltBilgi.Padding = new System.Windows.Forms.Padding(5, 0, 0, 5);
+            this.LblOrnekSatirAltBilgi.Size = new System.Drawing.Size(145, 17);
+            this.LblOrnekSatirAltBilgi.TabIndex = 11;
+            this.LblOrnekSatirAltBilgi.Text = "Domates, Fesleğen, Zeytinyağı";
             // 
-            // panel22
+            // PnlOrnekSatirOrta
             // 
-            this.panel22.AutoSize = true;
-            this.panel22.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
-            this.panel22.Controls.Add(this.LblSatirDetay);
-            this.panel22.Dock = System.Windows.Forms.DockStyle.Top;
-            this.panel22.Location = new System.Drawing.Point(0, 22);
-            this.panel22.Name = "panel22";
-            this.panel22.Padding = new System.Windows.Forms.Padding(5, 5, 0, 0);
-            this.panel22.Size = new System.Drawing.Size(722, 22);
-            this.panel22.TabIndex = 13;
+            this.PnlOrnekSatirOrta.AutoSize = true;
+            this.PnlOrnekSatirOrta.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            this.PnlOrnekSatirOrta.Controls.Add(this.LblOrnekSatirDetay);
+            this.PnlOrnekSatirOrta.Dock = System.Windows.Forms.DockStyle.Top;
+            this.PnlOrnekSatirOrta.Location = new System.Drawing.Point(0, 22);
+            this.PnlOrnekSatirOrta.Name = "PnlOrnekSatirOrta";
+            this.PnlOrnekSatirOrta.Padding = new System.Windows.Forms.Padding(5, 5, 0, 0);
+            this.PnlOrnekSatirOrta.Size = new System.Drawing.Size(722, 22);
+            this.PnlOrnekSatirOrta.TabIndex = 13;
             // 
-            // LblSatirDetay
+            // LblOrnekSatirDetay
             // 
-            this.LblSatirDetay.AutoSize = true;
-            this.LblSatirDetay.Dock = System.Windows.Forms.DockStyle.Top;
-            this.LblSatirDetay.Font = new System.Drawing.Font("Segoe UI", 6.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
-            this.LblSatirDetay.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
-            this.LblSatirDetay.Location = new System.Drawing.Point(5, 5);
-            this.LblSatirDetay.Margin = new System.Windows.Forms.Padding(0);
-            this.LblSatirDetay.Name = "LblSatirDetay";
-            this.LblSatirDetay.Padding = new System.Windows.Forms.Padding(5, 0, 0, 5);
-            this.LblSatirDetay.Size = new System.Drawing.Size(136, 17);
-            this.LblSatirDetay.TabIndex = 12;
-            this.LblSatirDetay.Text = "Başlangıçlar - MG01 - ₺420,00";
+            this.LblOrnekSatirDetay.AutoSize = true;
+            this.LblOrnekSatirDetay.Dock = System.Windows.Forms.DockStyle.Top;
+            this.LblOrnekSatirDetay.Font = new System.Drawing.Font("Segoe UI", 6.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
+            this.LblOrnekSatirDetay.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
+            this.LblOrnekSatirDetay.Location = new System.Drawing.Point(5, 5);
+            this.LblOrnekSatirDetay.Margin = new System.Windows.Forms.Padding(0);
+            this.LblOrnekSatirDetay.Name = "LblOrnekSatirDetay";
+            this.LblOrnekSatirDetay.Padding = new System.Windows.Forms.Padding(5, 0, 0, 5);
+            this.LblOrnekSatirDetay.Size = new System.Drawing.Size(136, 17);
+            this.LblOrnekSatirDetay.TabIndex = 12;
+            this.LblOrnekSatirDetay.Text = "Başlangıçlar - MG01 - ₺420,00";
             // 
-            // panel21
+            // PnlOrnekSatirUst
             // 
-            this.panel21.AutoSize = true;
-            this.panel21.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
-            this.panel21.Controls.Add(this.LblSatirBaslik);
-            this.panel21.Dock = System.Windows.Forms.DockStyle.Top;
-            this.panel21.Location = new System.Drawing.Point(0, 0);
-            this.panel21.Name = "panel21";
-            this.panel21.Padding = new System.Windows.Forms.Padding(5, 5, 0, 0);
-            this.panel21.Size = new System.Drawing.Size(722, 22);
-            this.panel21.TabIndex = 12;
+            this.PnlOrnekSatirUst.AutoSize = true;
+            this.PnlOrnekSatirUst.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            this.PnlOrnekSatirUst.Controls.Add(this.LblOrnekSatirBaslik);
+            this.PnlOrnekSatirUst.Dock = System.Windows.Forms.DockStyle.Top;
+            this.PnlOrnekSatirUst.Location = new System.Drawing.Point(0, 0);
+            this.PnlOrnekSatirUst.Name = "PnlOrnekSatirUst";
+            this.PnlOrnekSatirUst.Padding = new System.Windows.Forms.Padding(5, 5, 0, 0);
+            this.PnlOrnekSatirUst.Size = new System.Drawing.Size(722, 22);
+            this.PnlOrnekSatirUst.TabIndex = 12;
             // 
-            // LblSatirBaslik
+            // LblOrnekSatirBaslik
             // 
-            this.LblSatirBaslik.AutoSize = true;
-            this.LblSatirBaslik.Dock = System.Windows.Forms.DockStyle.Top;
-            this.LblSatirBaslik.Font = new System.Drawing.Font("Segoe UI Variable Display", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
-            this.LblSatirBaslik.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
-            this.LblSatirBaslik.Location = new System.Drawing.Point(5, 5);
-            this.LblSatirBaslik.Margin = new System.Windows.Forms.Padding(8);
-            this.LblSatirBaslik.Name = "LblSatirBaslik";
-            this.LblSatirBaslik.Size = new System.Drawing.Size(53, 17);
-            this.LblSatirBaslik.TabIndex = 10;
-            this.LblSatirBaslik.Text = "Burrata";
+            this.LblOrnekSatirBaslik.AutoSize = true;
+            this.LblOrnekSatirBaslik.Dock = System.Windows.Forms.DockStyle.Top;
+            this.LblOrnekSatirBaslik.Font = new System.Drawing.Font("Segoe UI Variable Display", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
+            this.LblOrnekSatirBaslik.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
+            this.LblOrnekSatirBaslik.Location = new System.Drawing.Point(5, 5);
+            this.LblOrnekSatirBaslik.Margin = new System.Windows.Forms.Padding(8);
+            this.LblOrnekSatirBaslik.Name = "LblOrnekSatirBaslik";
+            this.LblOrnekSatirBaslik.Size = new System.Drawing.Size(53, 17);
+            this.LblOrnekSatirBaslik.TabIndex = 10;
+            this.LblOrnekSatirBaslik.Text = "Burrata";
             // 
-            // PanelIcerik
+            // PnlIcerik
             // 
-            this.PanelIcerik.Controls.Add(this.panel18);
-            this.PanelIcerik.Controls.Add(this.panel6);
-            this.PanelIcerik.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.PanelIcerik.Location = new System.Drawing.Point(0, 130);
-            this.PanelIcerik.Name = "PanelIcerik";
-            this.PanelIcerik.Size = new System.Drawing.Size(975, 425);
-            this.PanelIcerik.TabIndex = 10;
+            this.PnlIcerik.Controls.Add(this.PnlListeDis);
+            this.PnlIcerik.Controls.Add(this.PnlBolumBaslikBar);
+            this.PnlIcerik.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.PnlIcerik.Location = new System.Drawing.Point(0, 130);
+            this.PnlIcerik.Name = "PnlIcerik";
+            this.PnlIcerik.Size = new System.Drawing.Size(975, 425);
+            this.PnlIcerik.TabIndex = 10;
             // 
             // UCYonetim
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(245)))), ((int)(((byte)(239)))), ((int)(((byte)(230)))));
-            this.Controls.Add(this.PanelIcerik);
-            this.Controls.Add(this.panel2);
-            this.Controls.Add(this.panel1);
+            this.Controls.Add(this.PnlIcerik);
+            this.Controls.Add(this.PnlSekmeBar);
+            this.Controls.Add(this.PnlSayfaBaslik);
             this.Name = "UCYonetim";
             this.Size = new System.Drawing.Size(975, 555);
-            this.panel2.ResumeLayout(false);
+            this.PnlSekmeBar.ResumeLayout(false);
             this.FLPSekmeler.ResumeLayout(false);
-            this.panel1.ResumeLayout(false);
-            this.panel1.PerformLayout();
-            this.panel6.ResumeLayout(false);
-            this.panel6.PerformLayout();
-            this.panel8.ResumeLayout(false);
-            this.panel18.ResumeLayout(false);
-            this.panel18.PerformLayout();
-            this.PanelListeKart.ResumeLayout(false);
-            this.PanelListeKart.PerformLayout();
-            this.PanelListeIcerik.ResumeLayout(false);
-            this.PanelListeIcerik.PerformLayout();
-            this.PanelSatir.ResumeLayout(false);
-            this.PanelSatir.PerformLayout();
-            this.TLPSatir.ResumeLayout(false);
-            this.TLPSatir.PerformLayout();
-            this.panel23.ResumeLayout(false);
-            this.panel23.PerformLayout();
-            this.panel11.ResumeLayout(false);
-            this.panel24.ResumeLayout(false);
-            this.panel24.PerformLayout();
-            this.panel29.ResumeLayout(false);
-            this.panel29.PerformLayout();
-            this.panel22.ResumeLayout(false);
-            this.panel22.PerformLayout();
-            this.panel21.ResumeLayout(false);
-            this.panel21.PerformLayout();
-            this.PanelIcerik.ResumeLayout(false);
-            this.PanelIcerik.PerformLayout();
+            this.PnlSayfaBaslik.ResumeLayout(false);
+            this.PnlSayfaBaslik.PerformLayout();
+            this.PnlBolumBaslikBar.ResumeLayout(false);
+            this.PnlBolumBaslikBar.PerformLayout();
+            this.PnlEkleButon.ResumeLayout(false);
+            this.PnlListeDis.ResumeLayout(false);
+            this.PnlListeDis.PerformLayout();
+            this.PnlListeKart.ResumeLayout(false);
+            this.PnlListeKart.PerformLayout();
+            this.PnlListeIcerik.ResumeLayout(false);
+            this.PnlListeIcerik.PerformLayout();
+            this.PnlOrnekSatir.ResumeLayout(false);
+            this.PnlOrnekSatir.PerformLayout();
+            this.TlpOrnekSatir.ResumeLayout(false);
+            this.TlpOrnekSatir.PerformLayout();
+            this.PnlOrnekSatirAksiyon.ResumeLayout(false);
+            this.PnlOrnekSatirAksiyon.PerformLayout();
+            this.PnlOrnekDuzenle.ResumeLayout(false);
+            this.PnlOrnekSatirBilgi.ResumeLayout(false);
+            this.PnlOrnekSatirBilgi.PerformLayout();
+            this.PnlOrnekSatirAlt.ResumeLayout(false);
+            this.PnlOrnekSatirAlt.PerformLayout();
+            this.PnlOrnekSatirOrta.ResumeLayout(false);
+            this.PnlOrnekSatirOrta.PerformLayout();
+            this.PnlOrnekSatirUst.ResumeLayout(false);
+            this.PnlOrnekSatirUst.PerformLayout();
+            this.PnlIcerik.ResumeLayout(false);
+            this.PnlIcerik.PerformLayout();
             this.ResumeLayout(false);
 
         }
 
         #endregion
 
-        private System.Windows.Forms.Panel panel2;
+        private System.Windows.Forms.Panel PnlSekmeBar;
         private System.Windows.Forms.FlowLayoutPanel FLPSekmeler;
         private IsletmemButton BtnStok;
         private IsletmemButton BtnMenu;
-        private System.Windows.Forms.Panel panel1;
-        private System.Windows.Forms.Label LblYonetimAciklama;
-        private System.Windows.Forms.Label LblYonetimBaslik;
+        private System.Windows.Forms.Panel PnlSayfaBaslik;
+        private System.Windows.Forms.Label LblSayfaAciklama;
+        private System.Windows.Forms.Label LblSayfaBaslik;
         private IsletmemButton BtnMusteri;
-        private System.Windows.Forms.Panel panel6;
-        private System.Windows.Forms.Panel panel8;
+        private System.Windows.Forms.Panel PnlBolumBaslikBar;
+        private System.Windows.Forms.Panel PnlEkleButon;
         private IsletmemButton BtnEkle;
         private System.Windows.Forms.Label LblBolumBaslik;
-        private System.Windows.Forms.Panel panel18;
-        private IsletmemPanel PanelListeKart;
-        private System.Windows.Forms.Panel PanelListeIcerik;
-        private System.Windows.Forms.Panel PanelSatir;
-        private System.Windows.Forms.TableLayoutPanel TLPSatir;
-        private System.Windows.Forms.Panel panel23;
-        private System.Windows.Forms.Panel panel11;
-        private IsletmemButton BtnDuzenle;
-        private System.Windows.Forms.Panel panel24;
-        private System.Windows.Forms.Panel panel29;
-        private System.Windows.Forms.Label LblSatirAltBilgi;
-        private System.Windows.Forms.Panel panel22;
-        private System.Windows.Forms.Label LblSatirDetay;
-        private System.Windows.Forms.Panel panel21;
-        private System.Windows.Forms.Label LblSatirBaslik;
-        private System.Windows.Forms.Panel PanelIcerik;
+        private System.Windows.Forms.Panel PnlListeDis;
+        private IsletmemPanel PnlListeKart;
+        private System.Windows.Forms.Panel PnlListeIcerik;
+        private System.Windows.Forms.Panel PnlOrnekSatir;
+        private System.Windows.Forms.TableLayoutPanel TlpOrnekSatir;
+        private System.Windows.Forms.Panel PnlOrnekSatirAksiyon;
+        private System.Windows.Forms.Panel PnlOrnekDuzenle;
+        private IsletmemButton BtnOrnekDuzenle;
+        private System.Windows.Forms.Panel PnlOrnekSatirBilgi;
+        private System.Windows.Forms.Panel PnlOrnekSatirAlt;
+        private System.Windows.Forms.Label LblOrnekSatirAltBilgi;
+        private System.Windows.Forms.Panel PnlOrnekSatirOrta;
+        private System.Windows.Forms.Label LblOrnekSatirDetay;
+        private System.Windows.Forms.Panel PnlOrnekSatirUst;
+        private System.Windows.Forms.Label LblOrnekSatirBaslik;
+        private System.Windows.Forms.Panel PnlIcerik;
     }
 }

@@ -1,4 +1,4 @@
-﻿using ProjeIsletmem.Sayfalar;
+using ProjeIsletmem.Sayfalar;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -49,14 +49,14 @@ namespace ProjeIsletmem
 
         private void SayfaGetir(UserControl sayfa)
         {
-            if (ContentPanel.Controls.Count == 1 && ContentPanel.Controls[0] == sayfa)
+            if (PnlIcerik.Controls.Count == 1 && PnlIcerik.Controls[0] == sayfa)
                 return;
 
-            ContentPanel.SuspendLayout();
-            ContentPanel.Controls.Clear();
+            PnlIcerik.SuspendLayout();
+            PnlIcerik.Controls.Clear();
             sayfa.Dock = DockStyle.Fill;
-            ContentPanel.Controls.Add(sayfa);
-            ContentPanel.ResumeLayout(true);
+            PnlIcerik.Controls.Add(sayfa);
+            PnlIcerik.ResumeLayout(true);
         }
 
         private void SeciliButton(FontAwesome.Sharp.IconButton tiklananButon)
@@ -74,7 +74,7 @@ namespace ProjeIsletmem
             seciliButton.ForeColor = Color.FromArgb(47, 62, 51);
         }
 
-        private void NavBar_MouseDown(object sender, MouseEventArgs e)
+        private void PnlUstBar_MouseDown(object sender, MouseEventArgs e)
         {
             if (e.Button == MouseButtons.Left)
             {

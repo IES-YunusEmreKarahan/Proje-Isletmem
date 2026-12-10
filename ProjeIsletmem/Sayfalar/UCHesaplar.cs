@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -17,21 +17,19 @@ namespace ProjeIsletmem.Sayfalar
             InitializeComponent();
         }
 
-        private void ısletmemPanel13_Click(object sender, EventArgs e)
+        private void PnlHesapAramaKutusu_Click(object sender, EventArgs e)
         {
-            TxtMenuArama.Text = string.Empty;
-            TxtMenuArama.Focus();
+            TxtHesapArama.Focus();
         }
 
-        private void ısletmemPictureBox4_Click(object sender, EventArgs e)
+        private void PicHesapArama_Click(object sender, EventArgs e)
         {
-            TxtMenuArama.Text = string.Empty;
-            TxtMenuArama.Focus();
+            TxtHesapArama.Focus();
         }
 
-        private void TxtMenuArama_Click(object sender, EventArgs e)
+        private void TxtHesapArama_Click(object sender, EventArgs e)
         {
-            TxtMenuArama.Text = string.Empty;
+            TxtHesapArama.Focus();
         }
     }
 }

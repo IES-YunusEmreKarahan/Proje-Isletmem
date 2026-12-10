@@ -28,36 +28,52 @@ namespace ProjeIsletmem
         /// </summary>
         private void InitializeComponent()
         {
-            this.NavBar = new System.Windows.Forms.Panel();
+            this.PnlUstBar = new System.Windows.Forms.Panel();
+            this.LblUygulamaBaslik = new System.Windows.Forms.Label();
             this.BtnMinimize = new FontAwesome.Sharp.IconButton();
             this.BtnMaximize = new FontAwesome.Sharp.IconButton();
             this.BtnExit = new FontAwesome.Sharp.IconButton();
             this.BtnServis = new IsletmemButton();
             this.BtnHesaplar = new IsletmemButton();
-            this.MenuTopFLP = new System.Windows.Forms.FlowLayoutPanel();
+            this.FlpSolMenu = new System.Windows.Forms.FlowLayoutPanel();
             this.BtnMutfak = new IsletmemButton();
             this.BtnYonetim = new IsletmemButton();
             this.BtnRaporlar = new IsletmemButton();
-            this.MenuPanel = new System.Windows.Forms.Panel();
-            this.ContentPanel = new System.Windows.Forms.Panel();
-            this.NavBar.SuspendLayout();
-            this.MenuTopFLP.SuspendLayout();
-            this.MenuPanel.SuspendLayout();
+            this.PnlSolMenu = new System.Windows.Forms.Panel();
+            this.PnlIcerik = new System.Windows.Forms.Panel();
+            this.PnlUstBar.SuspendLayout();
+            this.FlpSolMenu.SuspendLayout();
+            this.PnlSolMenu.SuspendLayout();
             this.SuspendLayout();
             // 
-            // NavBar
+            // PnlUstBar
             // 
-            this.NavBar.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(38)))), ((int)(((byte)(51)))), ((int)(((byte)(41)))));
-            this.NavBar.Controls.Add(this.BtnMinimize);
-            this.NavBar.Controls.Add(this.BtnMaximize);
-            this.NavBar.Controls.Add(this.BtnExit);
-            this.NavBar.Dock = System.Windows.Forms.DockStyle.Top;
-            this.NavBar.Location = new System.Drawing.Point(0, 0);
-            this.NavBar.Margin = new System.Windows.Forms.Padding(0);
-            this.NavBar.Name = "NavBar";
-            this.NavBar.Size = new System.Drawing.Size(1050, 28);
-            this.NavBar.TabIndex = 1;
-            this.NavBar.MouseDown += new System.Windows.Forms.MouseEventHandler(this.NavBar_MouseDown);
+            this.PnlUstBar.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(38)))), ((int)(((byte)(51)))), ((int)(((byte)(41)))));
+            this.PnlUstBar.Controls.Add(this.LblUygulamaBaslik);
+            this.PnlUstBar.Controls.Add(this.BtnMinimize);
+            this.PnlUstBar.Controls.Add(this.BtnMaximize);
+            this.PnlUstBar.Controls.Add(this.BtnExit);
+            this.PnlUstBar.Dock = System.Windows.Forms.DockStyle.Top;
+            this.PnlUstBar.Location = new System.Drawing.Point(0, 0);
+            this.PnlUstBar.Margin = new System.Windows.Forms.Padding(0);
+            this.PnlUstBar.Name = "PnlUstBar";
+            this.PnlUstBar.Size = new System.Drawing.Size(1050, 28);
+            this.PnlUstBar.TabIndex = 1;
+            this.PnlUstBar.MouseDown += new System.Windows.Forms.MouseEventHandler(this.PnlUstBar_MouseDown);
+            // 
+            // LblUygulamaBaslik
+            // 
+            this.LblUygulamaBaslik.Dock = System.Windows.Forms.DockStyle.Left;
+            this.LblUygulamaBaslik.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
+            this.LblUygulamaBaslik.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(245)))), ((int)(((byte)(239)))), ((int)(((byte)(230)))));
+            this.LblUygulamaBaslik.Location = new System.Drawing.Point(0, 0);
+            this.LblUygulamaBaslik.Name = "LblUygulamaBaslik";
+            this.LblUygulamaBaslik.Padding = new System.Windows.Forms.Padding(12, 0, 0, 0);
+            this.LblUygulamaBaslik.Size = new System.Drawing.Size(120, 28);
+            this.LblUygulamaBaslik.TabIndex = 0;
+            this.LblUygulamaBaslik.Text = "İşletmem";
+            this.LblUygulamaBaslik.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.LblUygulamaBaslik.MouseDown += new System.Windows.Forms.MouseEventHandler(this.PnlUstBar_MouseDown);
             // 
             // BtnMinimize
             // 
@@ -158,22 +174,22 @@ namespace ProjeIsletmem
             this.BtnHesaplar.UseVisualStyleBackColor = false;
             this.BtnHesaplar.Click += new System.EventHandler(this.BtnHesaplar_Click);
             // 
-            // MenuTopFLP
+            // FlpSolMenu
             // 
-            this.MenuTopFLP.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(47)))), ((int)(((byte)(62)))), ((int)(((byte)(51)))));
-            this.MenuTopFLP.Controls.Add(this.BtnServis);
-            this.MenuTopFLP.Controls.Add(this.BtnHesaplar);
-            this.MenuTopFLP.Controls.Add(this.BtnMutfak);
-            this.MenuTopFLP.Controls.Add(this.BtnYonetim);
-            this.MenuTopFLP.Controls.Add(this.BtnRaporlar);
-            this.MenuTopFLP.Dock = System.Windows.Forms.DockStyle.Top;
-            this.MenuTopFLP.FlowDirection = System.Windows.Forms.FlowDirection.TopDown;
-            this.MenuTopFLP.Location = new System.Drawing.Point(10, 0);
-            this.MenuTopFLP.Margin = new System.Windows.Forms.Padding(0);
-            this.MenuTopFLP.Name = "MenuTopFLP";
-            this.MenuTopFLP.Padding = new System.Windows.Forms.Padding(0, 15, 0, 0);
-            this.MenuTopFLP.Size = new System.Drawing.Size(55, 400);
-            this.MenuTopFLP.TabIndex = 2;
+            this.FlpSolMenu.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(47)))), ((int)(((byte)(62)))), ((int)(((byte)(51)))));
+            this.FlpSolMenu.Controls.Add(this.BtnServis);
+            this.FlpSolMenu.Controls.Add(this.BtnHesaplar);
+            this.FlpSolMenu.Controls.Add(this.BtnMutfak);
+            this.FlpSolMenu.Controls.Add(this.BtnYonetim);
+            this.FlpSolMenu.Controls.Add(this.BtnRaporlar);
+            this.FlpSolMenu.Dock = System.Windows.Forms.DockStyle.Top;
+            this.FlpSolMenu.FlowDirection = System.Windows.Forms.FlowDirection.TopDown;
+            this.FlpSolMenu.Location = new System.Drawing.Point(10, 0);
+            this.FlpSolMenu.Margin = new System.Windows.Forms.Padding(0);
+            this.FlpSolMenu.Name = "FlpSolMenu";
+            this.FlpSolMenu.Padding = new System.Windows.Forms.Padding(0, 15, 0, 0);
+            this.FlpSolMenu.Size = new System.Drawing.Size(55, 400);
+            this.FlpSolMenu.TabIndex = 2;
             // 
             // BtnMutfak
             // 
@@ -244,24 +260,24 @@ namespace ProjeIsletmem
             this.BtnRaporlar.UseVisualStyleBackColor = false;
             this.BtnRaporlar.Click += new System.EventHandler(this.BtnRaporlar_Click);
             // 
-            // MenuPanel
+            // PnlSolMenu
             // 
-            this.MenuPanel.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(47)))), ((int)(((byte)(62)))), ((int)(((byte)(51)))));
-            this.MenuPanel.Controls.Add(this.MenuTopFLP);
-            this.MenuPanel.Dock = System.Windows.Forms.DockStyle.Left;
-            this.MenuPanel.Location = new System.Drawing.Point(0, 28);
-            this.MenuPanel.Name = "MenuPanel";
-            this.MenuPanel.Padding = new System.Windows.Forms.Padding(10, 0, 10, 15);
-            this.MenuPanel.Size = new System.Drawing.Size(75, 555);
-            this.MenuPanel.TabIndex = 3;
+            this.PnlSolMenu.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(47)))), ((int)(((byte)(62)))), ((int)(((byte)(51)))));
+            this.PnlSolMenu.Controls.Add(this.FlpSolMenu);
+            this.PnlSolMenu.Dock = System.Windows.Forms.DockStyle.Left;
+            this.PnlSolMenu.Location = new System.Drawing.Point(0, 28);
+            this.PnlSolMenu.Name = "PnlSolMenu";
+            this.PnlSolMenu.Padding = new System.Windows.Forms.Padding(10, 0, 10, 15);
+            this.PnlSolMenu.Size = new System.Drawing.Size(75, 555);
+            this.PnlSolMenu.TabIndex = 3;
             // 
-            // ContentPanel
+            // PnlIcerik
             // 
-            this.ContentPanel.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.ContentPanel.Location = new System.Drawing.Point(75, 28);
-            this.ContentPanel.Name = "ContentPanel";
-            this.ContentPanel.Size = new System.Drawing.Size(975, 555);
-            this.ContentPanel.TabIndex = 4;
+            this.PnlIcerik.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.PnlIcerik.Location = new System.Drawing.Point(75, 28);
+            this.PnlIcerik.Name = "PnlIcerik";
+            this.PnlIcerik.Size = new System.Drawing.Size(975, 555);
+            this.PnlIcerik.TabIndex = 4;
             // 
             // FormMain
             // 
@@ -269,28 +285,29 @@ namespace ProjeIsletmem
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(245)))), ((int)(((byte)(239)))), ((int)(((byte)(230)))));
             this.ClientSize = new System.Drawing.Size(1050, 583);
-            this.Controls.Add(this.ContentPanel);
-            this.Controls.Add(this.MenuPanel);
-            this.Controls.Add(this.NavBar);
+            this.Controls.Add(this.PnlIcerik);
+            this.Controls.Add(this.PnlSolMenu);
+            this.Controls.Add(this.PnlUstBar);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
             this.Name = "FormMain";
-            this.Text = "FormMain";
-            this.NavBar.ResumeLayout(false);
-            this.MenuTopFLP.ResumeLayout(false);
-            this.MenuPanel.ResumeLayout(false);
+            this.Text = "İşletmem";
+            this.PnlUstBar.ResumeLayout(false);
+            this.FlpSolMenu.ResumeLayout(false);
+            this.PnlSolMenu.ResumeLayout(false);
             this.ResumeLayout(false);
 
         }
 
         #endregion
 
-        private System.Windows.Forms.Panel NavBar;
+        private System.Windows.Forms.Panel PnlUstBar;
+        private System.Windows.Forms.Label LblUygulamaBaslik;
         private FontAwesome.Sharp.IconButton BtnMinimize;
         private FontAwesome.Sharp.IconButton BtnMaximize;
         private FontAwesome.Sharp.IconButton BtnExit;
-        private System.Windows.Forms.FlowLayoutPanel MenuTopFLP;
-        private System.Windows.Forms.Panel MenuPanel;
-        private System.Windows.Forms.Panel ContentPanel;
+        private System.Windows.Forms.FlowLayoutPanel FlpSolMenu;
+        private System.Windows.Forms.Panel PnlSolMenu;
+        private System.Windows.Forms.Panel PnlIcerik;
         private IsletmemButton BtnServis;
         private IsletmemButton BtnHesaplar;
         private IsletmemButton BtnMutfak;
@@ -298,4 +315,3 @@ namespace ProjeIsletmem
         private IsletmemButton BtnRaporlar;
     }
 }
-
