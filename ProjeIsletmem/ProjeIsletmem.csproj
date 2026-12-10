@@ -59,6 +59,24 @@
     <Compile Include="FormMain.Designer.cs">
       <DependentUpon>FormMain.cs</DependentUpon>
     </Compile>
+    <Compile Include="isletmemItems\UCAdisyonSatir.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="isletmemItems\UCAdisyonSatir.Designer.cs">
+      <DependentUpon>UCAdisyonSatir.cs</DependentUpon>
+    </Compile>
+    <Compile Include="isletmemItems\UCMasaKart.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="isletmemItems\UCMasaKart.Designer.cs">
+      <DependentUpon>UCMasaKart.cs</DependentUpon>
+    </Compile>
+    <Compile Include="isletmemItems\UCUrunKart.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="isletmemItems\UCUrunKart.Designer.cs">
+      <DependentUpon>UCUrunKart.cs</DependentUpon>
+    </Compile>
     <Compile Include="isletmemToolBox\IsletmemButton.cs">
       <SubType>Component</SubType>
     </Compile>
@@ -110,6 +128,15 @@
     <EmbeddedResource Include="FormMain.resx">
       <DependentUpon>FormMain.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="isletmemItems\UCAdisyonSatir.resx">
+      <DependentUpon>UCAdisyonSatir.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="isletmemItems\UCMasaKart.resx">
+      <DependentUpon>UCMasaKart.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="isletmemItems\UCUrunKart.resx">
+      <DependentUpon>UCUrunKart.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>
       <LastGenOutput>Resources.Designer.cs</LastGenOutput>
@@ -147,9 +174,6 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="App.config" />
-  </ItemGroup>
-  <ItemGroup>
-    <Folder Include="isletmemItems\" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

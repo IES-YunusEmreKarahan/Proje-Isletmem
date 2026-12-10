@@ -148,6 +148,7 @@
             this.PnlMasalarBaslik = new System.Windows.Forms.Panel();
             this.LblMasalarBaslik = new System.Windows.Forms.Label();
             this.LblToplamMasaSayisi = new IsletmemLabel();
+            this.FlpAdisyonKalemleri = new System.Windows.Forms.FlowLayoutPanel();
             this.PnlSayfaBaslik.SuspendLayout();
             this.TlpOzetKartlar.SuspendLayout();
             this.PnlKartAcikHesap.SuspendLayout();
@@ -181,6 +182,7 @@
             this.PnlSiparisNotuBaslik.SuspendLayout();
             this.PnlSiparisNotuSag.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.PicSiparisNotu)).BeginInit();
+            this.PnlAdisyonKalemleri.SuspendLayout();
             this.PnlSeciliMasaBilgi.SuspendLayout();
             this.PnlSeciliMasaSag.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.PicSeciliMasaKapasite)).BeginInit();
@@ -243,7 +245,7 @@
             this.PnlSayfaBaslik.Name = "PnlSayfaBaslik";
             this.PnlSayfaBaslik.Size = new System.Drawing.Size(1300, 92);
             this.PnlSayfaBaslik.TabIndex = 3;
-                        // 
+            // 
             // LblSayfaAciklama
             // 
             this.LblSayfaAciklama.AutoSize = true;
@@ -590,7 +592,7 @@
             this.PnlHesabiKapatDis.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
             this.PnlHesabiKapatDis.Controls.Add(this.PnlHesabiKapatIc);
             this.PnlHesabiKapatDis.Dock = System.Windows.Forms.DockStyle.Top;
-            this.PnlHesabiKapatDis.Location = new System.Drawing.Point(0, 597);
+            this.PnlHesabiKapatDis.Location = new System.Drawing.Point(0, 634);
             this.PnlHesabiKapatDis.Margin = new System.Windows.Forms.Padding(0);
             this.PnlHesabiKapatDis.Name = "PnlHesabiKapatDis";
             this.PnlHesabiKapatDis.Size = new System.Drawing.Size(348, 74);
@@ -637,7 +639,7 @@
             this.PnlGenelToplamDis.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
             this.PnlGenelToplamDis.Controls.Add(this.PnlGenelToplamSatir);
             this.PnlGenelToplamDis.Dock = System.Windows.Forms.DockStyle.Top;
-            this.PnlGenelToplamDis.Location = new System.Drawing.Point(0, 548);
+            this.PnlGenelToplamDis.Location = new System.Drawing.Point(0, 585);
             this.PnlGenelToplamDis.Margin = new System.Windows.Forms.Padding(0);
             this.PnlGenelToplamDis.Name = "PnlGenelToplamDis";
             this.PnlGenelToplamDis.Size = new System.Drawing.Size(348, 49);
@@ -684,7 +686,7 @@
             this.PnlAraToplamDis.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
             this.PnlAraToplamDis.Controls.Add(this.PnlAraToplamIc);
             this.PnlAraToplamDis.Dock = System.Windows.Forms.DockStyle.Top;
-            this.PnlAraToplamDis.Location = new System.Drawing.Point(0, 506);
+            this.PnlAraToplamDis.Location = new System.Drawing.Point(0, 543);
             this.PnlAraToplamDis.Margin = new System.Windows.Forms.Padding(0);
             this.PnlAraToplamDis.Name = "PnlAraToplamDis";
             this.PnlAraToplamDis.Size = new System.Drawing.Size(348, 42);
@@ -739,7 +741,7 @@
             // 
             this.PnlIkramIptalDis.Controls.Add(this.TlpIkramIptal);
             this.PnlIkramIptalDis.Dock = System.Windows.Forms.DockStyle.Top;
-            this.PnlIkramIptalDis.Location = new System.Drawing.Point(0, 449);
+            this.PnlIkramIptalDis.Location = new System.Drawing.Point(0, 486);
             this.PnlIkramIptalDis.Margin = new System.Windows.Forms.Padding(4);
             this.PnlIkramIptalDis.Name = "PnlIkramIptalDis";
             this.PnlIkramIptalDis.Size = new System.Drawing.Size(348, 57);
@@ -819,7 +821,7 @@
             // 
             this.PnlIndirimDis.Controls.Add(this.TlpIndirim);
             this.PnlIndirimDis.Dock = System.Windows.Forms.DockStyle.Top;
-            this.PnlIndirimDis.Location = new System.Drawing.Point(0, 392);
+            this.PnlIndirimDis.Location = new System.Drawing.Point(0, 429);
             this.PnlIndirimDis.Margin = new System.Windows.Forms.Padding(4);
             this.PnlIndirimDis.Name = "PnlIndirimDis";
             this.PnlIndirimDis.Size = new System.Drawing.Size(348, 57);
@@ -870,7 +872,7 @@
             // 
             this.PnlMutfagaGonderDis.Controls.Add(this.TlpMutfagaGonder);
             this.PnlMutfagaGonderDis.Dock = System.Windows.Forms.DockStyle.Top;
-            this.PnlMutfagaGonderDis.Location = new System.Drawing.Point(0, 335);
+            this.PnlMutfagaGonderDis.Location = new System.Drawing.Point(0, 372);
             this.PnlMutfagaGonderDis.Margin = new System.Windows.Forms.Padding(4);
             this.PnlMutfagaGonderDis.Name = "PnlMutfagaGonderDis";
             this.PnlMutfagaGonderDis.Size = new System.Drawing.Size(348, 57);
@@ -921,7 +923,7 @@
             // 
             this.PnlSiparisNotuDis.Controls.Add(this.PnlSiparisNotuKutusu);
             this.PnlSiparisNotuDis.Dock = System.Windows.Forms.DockStyle.Top;
-            this.PnlSiparisNotuDis.Location = new System.Drawing.Point(0, 261);
+            this.PnlSiparisNotuDis.Location = new System.Drawing.Point(0, 298);
             this.PnlSiparisNotuDis.Margin = new System.Windows.Forms.Padding(4);
             this.PnlSiparisNotuDis.Name = "PnlSiparisNotuDis";
             this.PnlSiparisNotuDis.Padding = new System.Windows.Forms.Padding(13, 0, 13, 7);
@@ -968,7 +970,6 @@
             this.TxtSiparisNotu.Name = "TxtSiparisNotu";
             this.TxtSiparisNotu.Size = new System.Drawing.Size(304, 45);
             this.TxtSiparisNotu.TabIndex = 3;
-            this.TxtSiparisNotu.Text = "";
             // 
             // PnlSiparisNotuBaslik
             // 
@@ -976,7 +977,7 @@
             this.PnlSiparisNotuBaslik.Controls.Add(this.LblSiparisNotuBaslik);
             this.PnlSiparisNotuBaslik.Controls.Add(this.PicSiparisNotu);
             this.PnlSiparisNotuBaslik.Dock = System.Windows.Forms.DockStyle.Top;
-            this.PnlSiparisNotuBaslik.Location = new System.Drawing.Point(0, 209);
+            this.PnlSiparisNotuBaslik.Location = new System.Drawing.Point(0, 246);
             this.PnlSiparisNotuBaslik.Margin = new System.Windows.Forms.Padding(4);
             this.PnlSiparisNotuBaslik.Name = "PnlSiparisNotuBaslik";
             this.PnlSiparisNotuBaslik.Size = new System.Drawing.Size(348, 52);
@@ -1032,11 +1033,12 @@
             // 
             // PnlAdisyonKalemleri
             // 
+            this.PnlAdisyonKalemleri.Controls.Add(this.FlpAdisyonKalemleri);
             this.PnlAdisyonKalemleri.Dock = System.Windows.Forms.DockStyle.Top;
             this.PnlAdisyonKalemleri.Location = new System.Drawing.Point(0, 86);
             this.PnlAdisyonKalemleri.Margin = new System.Windows.Forms.Padding(4);
             this.PnlAdisyonKalemleri.Name = "PnlAdisyonKalemleri";
-            this.PnlAdisyonKalemleri.Size = new System.Drawing.Size(348, 123);
+            this.PnlAdisyonKalemleri.Size = new System.Drawing.Size(348, 160);
             this.PnlAdisyonKalemleri.TabIndex = 10;
             // 
             // PnlSeciliMasaBilgi
@@ -1548,7 +1550,6 @@
             this.TxtMenuArama.Name = "TxtMenuArama";
             this.TxtMenuArama.Size = new System.Drawing.Size(339, 22);
             this.TxtMenuArama.TabIndex = 3;
-            this.TxtMenuArama.Text = "";
             this.TxtMenuArama.Click += new System.EventHandler(this.TxtMenuArama_Click);
             // 
             // PnlMenuAramaIkon
@@ -1945,6 +1946,17 @@
             this.LblToplamMasaSayisi.Text = "12";
             this.LblToplamMasaSayisi.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
+            // FlpAdisyonKalemleri
+            // 
+            this.FlpAdisyonKalemleri.AutoScroll = true;
+            this.FlpAdisyonKalemleri.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.FlpAdisyonKalemleri.FlowDirection = System.Windows.Forms.FlowDirection.TopDown;
+            this.FlpAdisyonKalemleri.Location = new System.Drawing.Point(0, 0);
+            this.FlpAdisyonKalemleri.Name = "FlpAdisyonKalemleri";
+            this.FlpAdisyonKalemleri.Size = new System.Drawing.Size(348, 160);
+            this.FlpAdisyonKalemleri.TabIndex = 0;
+            this.FlpAdisyonKalemleri.WrapContents = false;
+            // 
             // UCServis
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
@@ -2001,6 +2013,7 @@
             this.PnlSiparisNotuSag.ResumeLayout(false);
             this.PnlSiparisNotuSag.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.PicSiparisNotu)).EndInit();
+            this.PnlAdisyonKalemleri.ResumeLayout(false);
             this.PnlSeciliMasaBilgi.ResumeLayout(false);
             this.PnlSeciliMasaBilgi.PerformLayout();
             this.PnlSeciliMasaSag.ResumeLayout(false);
@@ -2183,5 +2196,6 @@
         private FontAwesome.Sharp.IconPictureBox PicOrnekUrunIkon;
         private System.Windows.Forms.Panel PnlOrnekUrunAlt;
         private IsletmemButton BtnOrnekUrunEkle;
+        private System.Windows.Forms.FlowLayoutPanel FlpAdisyonKalemleri;
     }
 }
