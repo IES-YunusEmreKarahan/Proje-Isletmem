@@ -1,4 +1,4 @@
-﻿namespace ProjeIsletmem.Sayfalar
+namespace ProjeIsletmem.Sayfalar
 {
     partial class UCRaporlar
     {
@@ -29,12 +29,6 @@
         private void InitializeComponent()
         {
             this.PanelAnaScroll = new System.Windows.Forms.Panel();
-            this.PanelVardiyaDis = new System.Windows.Forms.Panel();
-            this.PanelVardiyaKart = new IsletmemPanel();
-            this.PanelVardiyaListe = new System.Windows.Forms.Panel();
-            this.LblVardiyaYerTutucu = new System.Windows.Forms.Label();
-            this.PanelVardiyaBaslik = new System.Windows.Forms.Panel();
-            this.LblVardiyaBaslik = new System.Windows.Forms.Label();
             this.PanelKasaDis = new System.Windows.Forms.Panel();
             this.PanelKasaKart = new IsletmemPanel();
             this.PanelKasaListe = new System.Windows.Forms.Panel();
@@ -47,8 +41,6 @@
             this.LblKasaDetay1 = new System.Windows.Forms.Label();
             this.LblKasaBaslik1 = new System.Windows.Forms.Label();
             this.PanelKasaBaslik = new System.Windows.Forms.Panel();
-            this.PanelVardiyaButon = new System.Windows.Forms.Panel();
-            this.BtnVardiyaAc = new IsletmemButton();
             this.LblKasaDurum = new System.Windows.Forms.Label();
             this.LblKasaBaslik = new System.Windows.Forms.Label();
             this.PanelOrtaBolum = new System.Windows.Forms.Panel();
@@ -80,9 +72,6 @@
             this.PanelKartOrtalama = new IsletmemPanel();
             this.LblOrtalamaHesap = new System.Windows.Forms.Label();
             this.LblOrtalamaHesapBaslik = new System.Windows.Forms.Label();
-            this.PanelKartMaliyet = new IsletmemPanel();
-            this.LblReceteMaliyet = new System.Windows.Forms.Label();
-            this.LblReceteMaliyetBaslik = new System.Windows.Forms.Label();
             this.PanelKartIndirim = new IsletmemPanel();
             this.LblIndirimIkram = new System.Windows.Forms.Label();
             this.LblIndirimIkramBaslik = new System.Windows.Forms.Label();
@@ -111,17 +100,12 @@
             this.LblRaporAciklama = new System.Windows.Forms.Label();
             this.LblRaporBaslik = new System.Windows.Forms.Label();
             this.PanelAnaScroll.SuspendLayout();
-            this.PanelVardiyaDis.SuspendLayout();
-            this.PanelVardiyaKart.SuspendLayout();
-            this.PanelVardiyaListe.SuspendLayout();
-            this.PanelVardiyaBaslik.SuspendLayout();
             this.PanelKasaDis.SuspendLayout();
             this.PanelKasaKart.SuspendLayout();
             this.PanelKasaListe.SuspendLayout();
             this.PanelKasaSatir2.SuspendLayout();
             this.PanelKasaSatir1.SuspendLayout();
             this.PanelKasaBaslik.SuspendLayout();
-            this.PanelVardiyaButon.SuspendLayout();
             this.PanelOrtaBolum.SuspendLayout();
             this.TLPOrtaBolum.SuspendLayout();
             this.PanelUrunSatisKart.SuspendLayout();
@@ -137,7 +121,6 @@
             this.PanelTahsilatBaslik.SuspendLayout();
             this.TLPOzetKartlar.SuspendLayout();
             this.PanelKartOrtalama.SuspendLayout();
-            this.PanelKartMaliyet.SuspendLayout();
             this.PanelKartIndirim.SuspendLayout();
             this.PanelKartIade.SuspendLayout();
             this.PanelKartKapanan.SuspendLayout();
@@ -153,7 +136,6 @@
             // PanelAnaScroll
             // 
             this.PanelAnaScroll.AutoScroll = true;
-            this.PanelAnaScroll.Controls.Add(this.PanelVardiyaDis);
             this.PanelAnaScroll.Controls.Add(this.PanelKasaDis);
             this.PanelAnaScroll.Controls.Add(this.PanelOrtaBolum);
             this.PanelAnaScroll.Controls.Add(this.TLPOzetKartlar);
@@ -370,8 +352,7 @@
             this.TLPOzetKartlar.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 33.33333F));
             this.TLPOzetKartlar.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 33.33333F));
             this.TLPOzetKartlar.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 33.33333F));
-            this.TLPOzetKartlar.Controls.Add(this.PanelKartOrtalama, 2, 1);
-            this.TLPOzetKartlar.Controls.Add(this.PanelKartMaliyet, 1, 1);
+            this.TLPOzetKartlar.Controls.Add(this.PanelKartOrtalama, 1, 1);
             this.TLPOzetKartlar.Controls.Add(this.PanelKartIndirim, 0, 1);
             this.TLPOzetKartlar.Controls.Add(this.PanelKartIade, 2, 0);
             this.TLPOzetKartlar.Controls.Add(this.PanelKartKapanan, 1, 0);
@@ -525,41 +506,6 @@
             this.LblIndirimIkram.Size = new System.Drawing.Size(96, 26);
             this.LblIndirimIkram.TabIndex = 1;
             this.LblIndirimIkram.Text = "₺1.760,00";
-            // 
-            // PanelKartMaliyet
-            // 
-            this.PanelKartMaliyet.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(247)))), ((int)(((byte)(243)))));
-            this.PanelKartMaliyet.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(235)))), ((int)(((byte)(230)))), ((int)(((byte)(224)))));
-            this.PanelKartMaliyet.BorderRadius = 15;
-            this.PanelKartMaliyet.Controls.Add(this.LblReceteMaliyet);
-            this.PanelKartMaliyet.Controls.Add(this.LblReceteMaliyetBaslik);
-            this.PanelKartMaliyet.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.PanelKartMaliyet.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
-            this.PanelKartMaliyet.Location = new System.Drawing.Point(329, 102);
-            this.PanelKartMaliyet.Margin = new System.Windows.Forms.Padding(10, 5, 10, 5);
-            this.PanelKartMaliyet.Name = "PanelKartMaliyet";
-            this.PanelKartMaliyet.Size = new System.Drawing.Size(279, 83);
-            this.PanelKartMaliyet.TabIndex = 4;
-            // 
-            // LblReceteMaliyetBaslik
-            // 
-            this.LblReceteMaliyetBaslik.AutoSize = true;
-            this.LblReceteMaliyetBaslik.Font = new System.Drawing.Font("Segoe UI", 8.25F);
-            this.LblReceteMaliyetBaslik.Location = new System.Drawing.Point(20, 15);
-            this.LblReceteMaliyetBaslik.Name = "LblReceteMaliyetBaslik";
-            this.LblReceteMaliyetBaslik.Size = new System.Drawing.Size(118, 13);
-            this.LblReceteMaliyetBaslik.TabIndex = 0;
-            this.LblReceteMaliyetBaslik.Text = "Reçeteli ürün maliyeti";
-            // 
-            // LblReceteMaliyet
-            // 
-            this.LblReceteMaliyet.AutoSize = true;
-            this.LblReceteMaliyet.Font = new System.Drawing.Font("Segoe UI Variable Display", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
-            this.LblReceteMaliyet.Location = new System.Drawing.Point(20, 34);
-            this.LblReceteMaliyet.Name = "LblReceteMaliyet";
-            this.LblReceteMaliyet.Size = new System.Drawing.Size(80, 26);
-            this.LblReceteMaliyet.TabIndex = 1;
-            this.LblReceteMaliyet.Text = "₺687,15";
             // 
             // PanelKartOrtalama
             // 
@@ -919,7 +865,6 @@
             // 
             // PanelKasaBaslik
             // 
-            this.PanelKasaBaslik.Controls.Add(this.PanelVardiyaButon);
             this.PanelKasaBaslik.Controls.Add(this.LblKasaDurum);
             this.PanelKasaBaslik.Controls.Add(this.LblKasaBaslik);
             this.PanelKasaBaslik.Dock = System.Windows.Forms.DockStyle.Top;
@@ -946,45 +891,9 @@
             this.LblKasaDurum.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
             this.LblKasaDurum.Location = new System.Drawing.Point(17, 36);
             this.LblKasaDurum.Name = "LblKasaDurum";
-            this.LblKasaDurum.Size = new System.Drawing.Size(119, 13);
+            this.LblKasaDurum.Size = new System.Drawing.Size(218, 13);
             this.LblKasaDurum.TabIndex = 1;
-            this.LblKasaDurum.Text = "Henüz açık vardiya yok.";
-            // 
-            // PanelVardiyaButon
-            // 
-            this.PanelVardiyaButon.AutoSize = true;
-            this.PanelVardiyaButon.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
-            this.PanelVardiyaButon.Controls.Add(this.BtnVardiyaAc);
-            this.PanelVardiyaButon.Dock = System.Windows.Forms.DockStyle.Right;
-            this.PanelVardiyaButon.Location = new System.Drawing.Point(760, 0);
-            this.PanelVardiyaButon.Name = "PanelVardiyaButon";
-            this.PanelVardiyaButon.Padding = new System.Windows.Forms.Padding(0, 12, 15, 15);
-            this.PanelVardiyaButon.Size = new System.Drawing.Size(105, 62);
-            this.PanelVardiyaButon.TabIndex = 2;
-            // 
-            // BtnVardiyaAc
-            // 
-            this.BtnVardiyaAc.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(247)))), ((int)(((byte)(243)))));
-            this.BtnVardiyaAc.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(235)))), ((int)(((byte)(230)))), ((int)(((byte)(224)))));
-            this.BtnVardiyaAc.BorderRadius = 5;
-            this.BtnVardiyaAc.BorderSize = 2;
-            this.BtnVardiyaAc.Dock = System.Windows.Forms.DockStyle.Right;
-            this.BtnVardiyaAc.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(47)))), ((int)(((byte)(62)))), ((int)(((byte)(51)))));
-            this.BtnVardiyaAc.FlatAppearance.BorderSize = 0;
-            this.BtnVardiyaAc.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.BtnVardiyaAc.Font = new System.Drawing.Font("Segoe UI", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
-            this.BtnVardiyaAc.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(47)))), ((int)(((byte)(62)))), ((int)(((byte)(51)))));
-            this.BtnVardiyaAc.IconChar = FontAwesome.Sharp.IconChar.None;
-            this.BtnVardiyaAc.IconColor = System.Drawing.Color.FromArgb(((int)(((byte)(47)))), ((int)(((byte)(62)))), ((int)(((byte)(51)))));
-            this.BtnVardiyaAc.IconFont = FontAwesome.Sharp.IconFont.Auto;
-            this.BtnVardiyaAc.IconSize = 20;
-            this.BtnVardiyaAc.Location = new System.Drawing.Point(0, 12);
-            this.BtnVardiyaAc.Margin = new System.Windows.Forms.Padding(0);
-            this.BtnVardiyaAc.Name = "BtnVardiyaAc";
-            this.BtnVardiyaAc.Size = new System.Drawing.Size(90, 35);
-            this.BtnVardiyaAc.TabIndex = 0;
-            this.BtnVardiyaAc.Text = "Vardiya aç";
-            this.BtnVardiyaAc.UseVisualStyleBackColor = false;
+            this.LblKasaDurum.Text = "Günlük tahsilat ve kasa hareketleri özeti.";
             // 
             // PanelKasaListe
             // 
@@ -1038,9 +947,9 @@
             this.LblKasaAlt1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
             this.LblKasaAlt1.Location = new System.Drawing.Point(15, 45);
             this.LblKasaAlt1.Name = "LblKasaAlt1";
-            this.LblKasaAlt1.Size = new System.Drawing.Size(142, 12);
+            this.LblKasaAlt1.Size = new System.Drawing.Size(80, 12);
             this.LblKasaAlt1.TabIndex = 2;
-            this.LblKasaAlt1.Text = "Adisyon tahsilatı · Vardiya dışında";
+            this.LblKasaAlt1.Text = "Adisyon tahsilatı";
             // 
             // PanelKasaSatir2
             // 
@@ -1082,83 +991,9 @@
             this.LblKasaAlt2.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
             this.LblKasaAlt2.Location = new System.Drawing.Point(15, 45);
             this.LblKasaAlt2.Name = "LblKasaAlt2";
-            this.LblKasaAlt2.Size = new System.Drawing.Size(166, 12);
+            this.LblKasaAlt2.Size = new System.Drawing.Size(104, 12);
             this.LblKasaAlt2.TabIndex = 2;
-            this.LblKasaAlt2.Text = "Önceki demo tahsilatı · Vardiya dışında";
-            // 
-            // PanelVardiyaDis
-            // 
-            this.PanelVardiyaDis.AutoSize = true;
-            this.PanelVardiyaDis.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
-            this.PanelVardiyaDis.Controls.Add(this.PanelVardiyaKart);
-            this.PanelVardiyaDis.Dock = System.Windows.Forms.DockStyle.Top;
-            this.PanelVardiyaDis.Location = new System.Drawing.Point(0, 851);
-            this.PanelVardiyaDis.Margin = new System.Windows.Forms.Padding(0);
-            this.PanelVardiyaDis.Name = "PanelVardiyaDis";
-            this.PanelVardiyaDis.Padding = new System.Windows.Forms.Padding(30, 10, 30, 20);
-            this.PanelVardiyaDis.Size = new System.Drawing.Size(939, 114);
-            this.PanelVardiyaDis.TabIndex = 7;
-            // 
-            // PanelVardiyaKart
-            // 
-            this.PanelVardiyaKart.AutoSize = true;
-            this.PanelVardiyaKart.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
-            this.PanelVardiyaKart.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(247)))), ((int)(((byte)(243)))));
-            this.PanelVardiyaKart.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(235)))), ((int)(((byte)(230)))), ((int)(((byte)(224)))));
-            this.PanelVardiyaKart.BorderRadius = 15;
-            this.PanelVardiyaKart.Controls.Add(this.PanelVardiyaListe);
-            this.PanelVardiyaKart.Controls.Add(this.PanelVardiyaBaslik);
-            this.PanelVardiyaKart.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.PanelVardiyaKart.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
-            this.PanelVardiyaKart.Location = new System.Drawing.Point(30, 10);
-            this.PanelVardiyaKart.Name = "PanelVardiyaKart";
-            this.PanelVardiyaKart.Padding = new System.Windows.Forms.Padding(7);
-            this.PanelVardiyaKart.Size = new System.Drawing.Size(879, 84);
-            this.PanelVardiyaKart.TabIndex = 0;
-            // 
-            // PanelVardiyaBaslik
-            // 
-            this.PanelVardiyaBaslik.Controls.Add(this.LblVardiyaBaslik);
-            this.PanelVardiyaBaslik.Dock = System.Windows.Forms.DockStyle.Top;
-            this.PanelVardiyaBaslik.Location = new System.Drawing.Point(7, 7);
-            this.PanelVardiyaBaslik.Name = "PanelVardiyaBaslik";
-            this.PanelVardiyaBaslik.Size = new System.Drawing.Size(865, 42);
-            this.PanelVardiyaBaslik.TabIndex = 0;
-            // 
-            // LblVardiyaBaslik
-            // 
-            this.LblVardiyaBaslik.AutoSize = true;
-            this.LblVardiyaBaslik.Font = new System.Drawing.Font("Segoe UI", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
-            this.LblVardiyaBaslik.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
-            this.LblVardiyaBaslik.Location = new System.Drawing.Point(15, 11);
-            this.LblVardiyaBaslik.Name = "LblVardiyaBaslik";
-            this.LblVardiyaBaslik.Size = new System.Drawing.Size(122, 20);
-            this.LblVardiyaBaslik.TabIndex = 0;
-            this.LblVardiyaBaslik.Text = "Vardiya geçmişi";
-            // 
-            // PanelVardiyaListe
-            // 
-            this.PanelVardiyaListe.AutoSize = true;
-            this.PanelVardiyaListe.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
-            this.PanelVardiyaListe.Controls.Add(this.LblVardiyaYerTutucu);
-            this.PanelVardiyaListe.Dock = System.Windows.Forms.DockStyle.Top;
-            this.PanelVardiyaListe.Location = new System.Drawing.Point(7, 49);
-            this.PanelVardiyaListe.Name = "PanelVardiyaListe";
-            this.PanelVardiyaListe.Padding = new System.Windows.Forms.Padding(15, 5, 15, 10);
-            this.PanelVardiyaListe.Size = new System.Drawing.Size(865, 28);
-            this.PanelVardiyaListe.TabIndex = 1;
-            // 
-            // LblVardiyaYerTutucu
-            // 
-            this.LblVardiyaYerTutucu.AutoSize = true;
-            this.LblVardiyaYerTutucu.Dock = System.Windows.Forms.DockStyle.Top;
-            this.LblVardiyaYerTutucu.Font = new System.Drawing.Font("Segoe UI", 8.25F);
-            this.LblVardiyaYerTutucu.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
-            this.LblVardiyaYerTutucu.Location = new System.Drawing.Point(15, 5);
-            this.LblVardiyaYerTutucu.Name = "LblVardiyaYerTutucu";
-            this.LblVardiyaYerTutucu.Size = new System.Drawing.Size(219, 13);
-            this.LblVardiyaYerTutucu.TabIndex = 0;
-            this.LblVardiyaYerTutucu.Text = "Vardiya geçmişi içeriği buraya eklenecek";
+            this.LblKasaAlt2.Text = "Önceki demo tahsilatı";
             // 
             // UCRaporlar
             // 
@@ -1170,14 +1005,6 @@
             this.Size = new System.Drawing.Size(975, 555);
             this.PanelAnaScroll.ResumeLayout(false);
             this.PanelAnaScroll.PerformLayout();
-            this.PanelVardiyaDis.ResumeLayout(false);
-            this.PanelVardiyaDis.PerformLayout();
-            this.PanelVardiyaKart.ResumeLayout(false);
-            this.PanelVardiyaKart.PerformLayout();
-            this.PanelVardiyaListe.ResumeLayout(false);
-            this.PanelVardiyaListe.PerformLayout();
-            this.PanelVardiyaBaslik.ResumeLayout(false);
-            this.PanelVardiyaBaslik.PerformLayout();
             this.PanelKasaDis.ResumeLayout(false);
             this.PanelKasaDis.PerformLayout();
             this.PanelKasaKart.ResumeLayout(false);
@@ -1189,7 +1016,6 @@
             this.PanelKasaSatir1.PerformLayout();
             this.PanelKasaBaslik.ResumeLayout(false);
             this.PanelKasaBaslik.PerformLayout();
-            this.PanelVardiyaButon.ResumeLayout(false);
             this.PanelOrtaBolum.ResumeLayout(false);
             this.PanelOrtaBolum.PerformLayout();
             this.TLPOrtaBolum.ResumeLayout(false);
@@ -1217,8 +1043,6 @@
             this.TLPOzetKartlar.ResumeLayout(false);
             this.PanelKartOrtalama.ResumeLayout(false);
             this.PanelKartOrtalama.PerformLayout();
-            this.PanelKartMaliyet.ResumeLayout(false);
-            this.PanelKartMaliyet.PerformLayout();
             this.PanelKartIndirim.ResumeLayout(false);
             this.PanelKartIndirim.PerformLayout();
             this.PanelKartIade.ResumeLayout(false);
@@ -1271,9 +1095,6 @@
         private IsletmemPanel PanelKartIndirim;
         private System.Windows.Forms.Label LblIndirimIkramBaslik;
         private System.Windows.Forms.Label LblIndirimIkram;
-        private IsletmemPanel PanelKartMaliyet;
-        private System.Windows.Forms.Label LblReceteMaliyetBaslik;
-        private System.Windows.Forms.Label LblReceteMaliyet;
         private IsletmemPanel PanelKartOrtalama;
         private System.Windows.Forms.Label LblOrtalamaHesapBaslik;
         private System.Windows.Forms.Label LblOrtalamaHesap;
@@ -1307,8 +1128,6 @@
         private System.Windows.Forms.Panel PanelKasaBaslik;
         private System.Windows.Forms.Label LblKasaBaslik;
         private System.Windows.Forms.Label LblKasaDurum;
-        private System.Windows.Forms.Panel PanelVardiyaButon;
-        private IsletmemButton BtnVardiyaAc;
         private System.Windows.Forms.Panel PanelKasaListe;
         private System.Windows.Forms.Panel PanelKasaSatir1;
         private System.Windows.Forms.Label LblKasaBaslik1;
@@ -1318,11 +1137,5 @@
         private System.Windows.Forms.Label LblKasaBaslik2;
         private System.Windows.Forms.Label LblKasaDetay2;
         private System.Windows.Forms.Label LblKasaAlt2;
-        private System.Windows.Forms.Panel PanelVardiyaDis;
-        private IsletmemPanel PanelVardiyaKart;
-        private System.Windows.Forms.Panel PanelVardiyaBaslik;
-        private System.Windows.Forms.Label LblVardiyaBaslik;
-        private System.Windows.Forms.Panel PanelVardiyaListe;
-        private System.Windows.Forms.Label LblVardiyaYerTutucu;
     }
 }

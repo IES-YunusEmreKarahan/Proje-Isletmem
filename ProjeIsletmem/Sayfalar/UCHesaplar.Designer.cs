@@ -1,4 +1,4 @@
-﻿namespace ProjeIsletmem.Sayfalar
+namespace ProjeIsletmem.Sayfalar
 {
     partial class UCHesaplar
     {
@@ -482,9 +482,9 @@
             this.label15.Margin = new System.Windows.Forms.Padding(0);
             this.label15.Name = "label15";
             this.label15.Padding = new System.Windows.Forms.Padding(5, 0, 0, 5);
-            this.label15.Size = new System.Drawing.Size(126, 17);
+            this.label15.Size = new System.Drawing.Size(90, 17);
             this.label15.TabIndex = 11;
-            this.label15.Text = "4 Ara 2026 - 11:36 - Yönetici";
+            this.label15.Text = "4 Ara 2026 - 11:36";
             // 
             // panel22
             // 

@@ -1,4 +1,4 @@
-﻿namespace ProjeIsletmem.Sayfalar
+namespace ProjeIsletmem.Sayfalar
 {
     partial class UCServis
     {
@@ -32,6 +32,24 @@
             this.panel1 = new System.Windows.Forms.Panel();
             this.LblServisAcklm = new System.Windows.Forms.Label();
             this.tableLayoutPanel1 = new System.Windows.Forms.TableLayoutPanel();
+            this.ısletmemPanel3 = new IsletmemPanel();
+            this.label5 = new System.Windows.Forms.Label();
+            this.LblAcikHesapToplam = new System.Windows.Forms.Label();
+            this.ısletmemPanel9 = new IsletmemPanel();
+            this.ısletmemPictureBox3 = new IsletmemPictureBox();
+            this.label6 = new System.Windows.Forms.Label();
+            this.ısletmemPanel2 = new IsletmemPanel();
+            this.label3 = new System.Windows.Forms.Label();
+            this.LblAcikMasa = new System.Windows.Forms.Label();
+            this.ısletmemPanel8 = new IsletmemPanel();
+            this.ısletmemPictureBox1 = new IsletmemPictureBox();
+            this.label4 = new System.Windows.Forms.Label();
+            this.ısletmemPanel1 = new IsletmemPanel();
+            this.label2 = new System.Windows.Forms.Label();
+            this.LblBosMasa = new System.Windows.Forms.Label();
+            this.label1 = new System.Windows.Forms.Label();
+            this.ısletmemPanel7 = new IsletmemPanel();
+            this.ısletmemPictureBox2 = new IsletmemPictureBox();
             this.tableLayoutPanel2 = new System.Windows.Forms.TableLayoutPanel();
             this.ısletmemPanel4 = new IsletmemPanel();
             this.panel11 = new System.Windows.Forms.Panel();
@@ -47,9 +65,6 @@
             this.panel23 = new System.Windows.Forms.Panel();
             this.label14 = new System.Windows.Forms.Label();
             this.label13 = new System.Windows.Forms.Label();
-            this.panel20 = new System.Windows.Forms.Panel();
-            this.linkLabel3 = new System.Windows.Forms.LinkLabel();
-            this.linkLabel4 = new System.Windows.Forms.LinkLabel();
             this.panel18 = new System.Windows.Forms.Panel();
             this.tableLayoutPanel6 = new System.Windows.Forms.TableLayoutPanel();
             this.ısletmemButton15 = new IsletmemButton();
@@ -58,11 +73,7 @@
             this.tableLayoutPanel5 = new System.Windows.Forms.TableLayoutPanel();
             this.ısletmemButton16 = new IsletmemButton();
             this.panel16 = new System.Windows.Forms.Panel();
-            this.panel19 = new System.Windows.Forms.Panel();
-            this.linkLabel2 = new System.Windows.Forms.LinkLabel();
-            this.linkLabel1 = new System.Windows.Forms.LinkLabel();
             this.tableLayoutPanel4 = new System.Windows.Forms.TableLayoutPanel();
-            this.ısletmemButton14 = new IsletmemButton();
             this.ısletmemButton13 = new IsletmemButton();
             this.panel14 = new System.Windows.Forms.Panel();
             this.ısletmemPanel24 = new IsletmemPanel();
@@ -74,12 +85,6 @@
             this.label11 = new System.Windows.Forms.Label();
             this.ıconPictureBox3 = new FontAwesome.Sharp.IconPictureBox();
             this.panel12 = new System.Windows.Forms.Panel();
-            this.panel10 = new System.Windows.Forms.Panel();
-            this.flowLayoutPanel4 = new System.Windows.Forms.FlowLayoutPanel();
-            this.ısletmemButton9 = new IsletmemButton();
-            this.ısletmemButton10 = new IsletmemButton();
-            this.ısletmemButton11 = new IsletmemButton();
-            this.ısletmemButton12 = new IsletmemButton();
             this.panel5 = new System.Windows.Forms.Panel();
             this.panel28 = new System.Windows.Forms.Panel();
             this.ısletmemLabel1 = new IsletmemLabel();
@@ -143,26 +148,17 @@
             this.panel2 = new System.Windows.Forms.Panel();
             this.label7 = new System.Windows.Forms.Label();
             this.LblMasalar = new IsletmemLabel();
-            this.ısletmemPanel3 = new IsletmemPanel();
-            this.label5 = new System.Windows.Forms.Label();
-            this.LblAcikHesapToplam = new System.Windows.Forms.Label();
-            this.ısletmemPanel9 = new IsletmemPanel();
-            this.ısletmemPictureBox3 = new IsletmemPictureBox();
-            this.label6 = new System.Windows.Forms.Label();
-            this.ısletmemPanel2 = new IsletmemPanel();
-            this.label3 = new System.Windows.Forms.Label();
-            this.LblAcikMasa = new System.Windows.Forms.Label();
-            this.ısletmemPanel8 = new IsletmemPanel();
-            this.ısletmemPictureBox1 = new IsletmemPictureBox();
-            this.label4 = new System.Windows.Forms.Label();
-            this.ısletmemPanel1 = new IsletmemPanel();
-            this.label2 = new System.Windows.Forms.Label();
-            this.LblBosMasa = new System.Windows.Forms.Label();
-            this.label1 = new System.Windows.Forms.Label();
-            this.ısletmemPanel7 = new IsletmemPanel();
-            this.ısletmemPictureBox2 = new IsletmemPictureBox();
             this.panel1.SuspendLayout();
             this.tableLayoutPanel1.SuspendLayout();
+            this.ısletmemPanel3.SuspendLayout();
+            this.ısletmemPanel9.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.ısletmemPictureBox3)).BeginInit();
+            this.ısletmemPanel2.SuspendLayout();
+            this.ısletmemPanel8.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.ısletmemPictureBox1)).BeginInit();
+            this.ısletmemPanel1.SuspendLayout();
+            this.ısletmemPanel7.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.ısletmemPictureBox2)).BeginInit();
             this.tableLayoutPanel2.SuspendLayout();
             this.ısletmemPanel4.SuspendLayout();
             this.panel11.SuspendLayout();
@@ -173,13 +169,11 @@
             this.panel21.SuspendLayout();
             this.panel22.SuspendLayout();
             this.panel23.SuspendLayout();
-            this.panel20.SuspendLayout();
             this.panel18.SuspendLayout();
             this.tableLayoutPanel6.SuspendLayout();
             this.panel17.SuspendLayout();
             this.tableLayoutPanel5.SuspendLayout();
             this.panel16.SuspendLayout();
-            this.panel19.SuspendLayout();
             this.tableLayoutPanel4.SuspendLayout();
             this.panel14.SuspendLayout();
             this.ısletmemPanel24.SuspendLayout();
@@ -187,8 +181,6 @@
             this.panel13.SuspendLayout();
             this.panel29.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.ıconPictureBox3)).BeginInit();
-            this.panel10.SuspendLayout();
-            this.flowLayoutPanel4.SuspendLayout();
             this.panel5.SuspendLayout();
             this.panel28.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.ıconPictureBox2)).BeginInit();
@@ -227,15 +219,6 @@
             this.ısletmemPanel10.SuspendLayout();
             this.tableLayoutPanel3.SuspendLayout();
             this.panel2.SuspendLayout();
-            this.ısletmemPanel3.SuspendLayout();
-            this.ısletmemPanel9.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.ısletmemPictureBox3)).BeginInit();
-            this.ısletmemPanel2.SuspendLayout();
-            this.ısletmemPanel8.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.ısletmemPictureBox1)).BeginInit();
-            this.ısletmemPanel1.SuspendLayout();
-            this.ısletmemPanel7.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.ısletmemPictureBox2)).BeginInit();
             this.SuspendLayout();
             // 
             // LblServisBas
@@ -256,7 +239,7 @@
             this.panel1.Controls.Add(this.LblServisBas);
             this.panel1.Dock = System.Windows.Forms.DockStyle.Top;
             this.panel1.Location = new System.Drawing.Point(0, 0);
-            this.panel1.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.panel1.Margin = new System.Windows.Forms.Padding(4);
             this.panel1.Name = "panel1";
             this.panel1.Size = new System.Drawing.Size(1300, 92);
             this.panel1.TabIndex = 3;
@@ -284,7 +267,7 @@
             this.tableLayoutPanel1.Controls.Add(this.ısletmemPanel1, 0, 0);
             this.tableLayoutPanel1.Dock = System.Windows.Forms.DockStyle.Top;
             this.tableLayoutPanel1.Location = new System.Drawing.Point(0, 92);
-            this.tableLayoutPanel1.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.tableLayoutPanel1.Margin = new System.Windows.Forms.Padding(4);
             this.tableLayoutPanel1.Name = "tableLayoutPanel1";
             this.tableLayoutPanel1.Padding = new System.Windows.Forms.Padding(27, 6, 27, 6);
             this.tableLayoutPanel1.RowCount = 1;
@@ -292,6 +275,255 @@
             this.tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 111F));
             this.tableLayoutPanel1.Size = new System.Drawing.Size(1300, 123);
             this.tableLayoutPanel1.TabIndex = 3;
+            // 
+            // ısletmemPanel3
+            // 
+            this.ısletmemPanel3.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(247)))), ((int)(((byte)(243)))));
+            this.ısletmemPanel3.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(235)))), ((int)(((byte)(230)))), ((int)(((byte)(224)))));
+            this.ısletmemPanel3.BorderRadius = 15;
+            this.ısletmemPanel3.Controls.Add(this.label5);
+            this.ısletmemPanel3.Controls.Add(this.LblAcikHesapToplam);
+            this.ısletmemPanel3.Controls.Add(this.ısletmemPanel9);
+            this.ısletmemPanel3.Controls.Add(this.label6);
+            this.ısletmemPanel3.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.ısletmemPanel3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
+            this.ısletmemPanel3.Location = new System.Drawing.Point(870, 10);
+            this.ısletmemPanel3.Margin = new System.Windows.Forms.Padding(13, 4, 13, 4);
+            this.ısletmemPanel3.Name = "ısletmemPanel3";
+            this.ısletmemPanel3.Size = new System.Drawing.Size(390, 103);
+            this.ısletmemPanel3.TabIndex = 3;
+            // 
+            // label5
+            // 
+            this.label5.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
+            this.label5.AutoSize = true;
+            this.label5.Font = new System.Drawing.Font("Segoe UI Semibold", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
+            this.label5.Location = new System.Drawing.Point(270, 75);
+            this.label5.Margin = new System.Windows.Forms.Padding(13, 12, 13, 12);
+            this.label5.Name = "label5";
+            this.label5.Size = new System.Drawing.Size(100, 19);
+            this.label5.TabIndex = 7;
+            this.label5.Text = "Tahsil Edilecek";
+            // 
+            // LblAcikHesapToplam
+            // 
+            this.LblAcikHesapToplam.AutoSize = true;
+            this.LblAcikHesapToplam.Font = new System.Drawing.Font("Segoe UI Variable Display", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
+            this.LblAcikHesapToplam.Location = new System.Drawing.Point(89, 44);
+            this.LblAcikHesapToplam.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.LblAcikHesapToplam.Name = "LblAcikHesapToplam";
+            this.LblAcikHesapToplam.Size = new System.Drawing.Size(104, 32);
+            this.LblAcikHesapToplam.TabIndex = 8;
+            this.LblAcikHesapToplam.Text = "₺420,00";
+            // 
+            // ısletmemPanel9
+            // 
+            this.ısletmemPanel9.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(245)))), ((int)(((byte)(239)))), ((int)(((byte)(230)))));
+            this.ısletmemPanel9.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(235)))), ((int)(((byte)(230)))), ((int)(((byte)(224)))));
+            this.ısletmemPanel9.BorderRadius = 7;
+            this.ısletmemPanel9.Controls.Add(this.ısletmemPictureBox3);
+            this.ısletmemPanel9.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(245)))), ((int)(((byte)(239)))), ((int)(((byte)(230)))));
+            this.ısletmemPanel9.Location = new System.Drawing.Point(29, 27);
+            this.ısletmemPanel9.Margin = new System.Windows.Forms.Padding(29, 27, 29, 27);
+            this.ısletmemPanel9.Name = "ısletmemPanel9";
+            this.ısletmemPanel9.Padding = new System.Windows.Forms.Padding(7, 6, 7, 6);
+            this.ısletmemPanel9.Size = new System.Drawing.Size(53, 49);
+            this.ısletmemPanel9.TabIndex = 3;
+            // 
+            // ısletmemPictureBox3
+            // 
+            this.ısletmemPictureBox3.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(245)))), ((int)(((byte)(239)))), ((int)(((byte)(230)))));
+            this.ısletmemPictureBox3.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.ısletmemPictureBox3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(64)))), ((int)(((byte)(0)))));
+            this.ısletmemPictureBox3.IconChar = FontAwesome.Sharp.IconChar.SackDollar;
+            this.ısletmemPictureBox3.IconColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(64)))), ((int)(((byte)(0)))));
+            this.ısletmemPictureBox3.IconFont = FontAwesome.Sharp.IconFont.Auto;
+            this.ısletmemPictureBox3.IconSize = 37;
+            this.ısletmemPictureBox3.Location = new System.Drawing.Point(7, 6);
+            this.ısletmemPictureBox3.Margin = new System.Windows.Forms.Padding(0);
+            this.ısletmemPictureBox3.Name = "ısletmemPictureBox3";
+            this.ısletmemPictureBox3.Size = new System.Drawing.Size(39, 37);
+            this.ısletmemPictureBox3.SizeMode = System.Windows.Forms.PictureBoxSizeMode.CenterImage;
+            this.ısletmemPictureBox3.TabIndex = 1;
+            this.ısletmemPictureBox3.TabStop = false;
+            this.ısletmemPictureBox3.UseGdi = true;
+            // 
+            // label6
+            // 
+            this.label6.AutoSize = true;
+            this.label6.Font = new System.Drawing.Font("Segoe UI", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
+            this.label6.Location = new System.Drawing.Point(89, 27);
+            this.label6.Margin = new System.Windows.Forms.Padding(13, 0, 4, 0);
+            this.label6.Name = "label6";
+            this.label6.Size = new System.Drawing.Size(142, 19);
+            this.label6.TabIndex = 7;
+            this.label6.Text = "Açık Hesap Toplamı";
+            // 
+            // ısletmemPanel2
+            // 
+            this.ısletmemPanel2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(247)))), ((int)(((byte)(243)))));
+            this.ısletmemPanel2.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(235)))), ((int)(((byte)(230)))), ((int)(((byte)(224)))));
+            this.ısletmemPanel2.BorderRadius = 15;
+            this.ısletmemPanel2.Controls.Add(this.label3);
+            this.ısletmemPanel2.Controls.Add(this.LblAcikMasa);
+            this.ısletmemPanel2.Controls.Add(this.ısletmemPanel8);
+            this.ısletmemPanel2.Controls.Add(this.label4);
+            this.ısletmemPanel2.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.ısletmemPanel2.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
+            this.ısletmemPanel2.Location = new System.Drawing.Point(455, 10);
+            this.ısletmemPanel2.Margin = new System.Windows.Forms.Padding(13, 4, 13, 4);
+            this.ısletmemPanel2.Name = "ısletmemPanel2";
+            this.ısletmemPanel2.Size = new System.Drawing.Size(389, 103);
+            this.ısletmemPanel2.TabIndex = 3;
+            // 
+            // label3
+            // 
+            this.label3.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
+            this.label3.AutoSize = true;
+            this.label3.Font = new System.Drawing.Font("Segoe UI Semibold", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
+            this.label3.Location = new System.Drawing.Point(237, 75);
+            this.label3.Margin = new System.Windows.Forms.Padding(13, 12, 13, 12);
+            this.label3.Name = "label3";
+            this.label3.Size = new System.Drawing.Size(128, 19);
+            this.label3.TabIndex = 6;
+            this.label3.Text = "Devam Eden Servis";
+            // 
+            // LblAcikMasa
+            // 
+            this.LblAcikMasa.AutoSize = true;
+            this.LblAcikMasa.Font = new System.Drawing.Font("Segoe UI Variable Display", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
+            this.LblAcikMasa.Location = new System.Drawing.Point(89, 44);
+            this.LblAcikMasa.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.LblAcikMasa.Name = "LblAcikMasa";
+            this.LblAcikMasa.Size = new System.Drawing.Size(24, 32);
+            this.LblAcikMasa.TabIndex = 6;
+            this.LblAcikMasa.Text = "1";
+            // 
+            // ısletmemPanel8
+            // 
+            this.ısletmemPanel8.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(245)))), ((int)(((byte)(239)))), ((int)(((byte)(230)))));
+            this.ısletmemPanel8.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(235)))), ((int)(((byte)(230)))), ((int)(((byte)(224)))));
+            this.ısletmemPanel8.BorderRadius = 7;
+            this.ısletmemPanel8.Controls.Add(this.ısletmemPictureBox1);
+            this.ısletmemPanel8.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(245)))), ((int)(((byte)(239)))), ((int)(((byte)(230)))));
+            this.ısletmemPanel8.Location = new System.Drawing.Point(29, 27);
+            this.ısletmemPanel8.Margin = new System.Windows.Forms.Padding(29, 27, 29, 27);
+            this.ısletmemPanel8.Name = "ısletmemPanel8";
+            this.ısletmemPanel8.Padding = new System.Windows.Forms.Padding(7, 6, 7, 6);
+            this.ısletmemPanel8.Size = new System.Drawing.Size(53, 49);
+            this.ısletmemPanel8.TabIndex = 3;
+            // 
+            // ısletmemPictureBox1
+            // 
+            this.ısletmemPictureBox1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(245)))), ((int)(((byte)(239)))), ((int)(((byte)(230)))));
+            this.ısletmemPictureBox1.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.ısletmemPictureBox1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(64)))), ((int)(((byte)(0)))));
+            this.ısletmemPictureBox1.IconChar = FontAwesome.Sharp.IconChar.Users;
+            this.ısletmemPictureBox1.IconColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(64)))), ((int)(((byte)(0)))));
+            this.ısletmemPictureBox1.IconFont = FontAwesome.Sharp.IconFont.Auto;
+            this.ısletmemPictureBox1.IconSize = 37;
+            this.ısletmemPictureBox1.Location = new System.Drawing.Point(7, 6);
+            this.ısletmemPictureBox1.Margin = new System.Windows.Forms.Padding(0);
+            this.ısletmemPictureBox1.Name = "ısletmemPictureBox1";
+            this.ısletmemPictureBox1.Size = new System.Drawing.Size(39, 37);
+            this.ısletmemPictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.CenterImage;
+            this.ısletmemPictureBox1.TabIndex = 1;
+            this.ısletmemPictureBox1.TabStop = false;
+            this.ısletmemPictureBox1.UseGdi = true;
+            // 
+            // label4
+            // 
+            this.label4.AutoSize = true;
+            this.label4.Font = new System.Drawing.Font("Segoe UI", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
+            this.label4.Location = new System.Drawing.Point(89, 27);
+            this.label4.Margin = new System.Windows.Forms.Padding(13, 0, 4, 0);
+            this.label4.Name = "label4";
+            this.label4.Size = new System.Drawing.Size(77, 19);
+            this.label4.TabIndex = 5;
+            this.label4.Text = "Açık Masa";
+            // 
+            // ısletmemPanel1
+            // 
+            this.ısletmemPanel1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(247)))), ((int)(((byte)(243)))));
+            this.ısletmemPanel1.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(235)))), ((int)(((byte)(230)))), ((int)(((byte)(224)))));
+            this.ısletmemPanel1.BorderRadius = 15;
+            this.ısletmemPanel1.Controls.Add(this.label2);
+            this.ısletmemPanel1.Controls.Add(this.LblBosMasa);
+            this.ısletmemPanel1.Controls.Add(this.label1);
+            this.ısletmemPanel1.Controls.Add(this.ısletmemPanel7);
+            this.ısletmemPanel1.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.ısletmemPanel1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
+            this.ısletmemPanel1.Location = new System.Drawing.Point(40, 10);
+            this.ısletmemPanel1.Margin = new System.Windows.Forms.Padding(13, 4, 13, 4);
+            this.ısletmemPanel1.Name = "ısletmemPanel1";
+            this.ısletmemPanel1.Size = new System.Drawing.Size(389, 103);
+            this.ısletmemPanel1.TabIndex = 2;
+            // 
+            // label2
+            // 
+            this.label2.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
+            this.label2.AutoSize = true;
+            this.label2.Font = new System.Drawing.Font("Segoe UI Semibold", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
+            this.label2.Location = new System.Drawing.Point(280, 75);
+            this.label2.Margin = new System.Windows.Forms.Padding(13, 12, 13, 12);
+            this.label2.Name = "label2";
+            this.label2.Size = new System.Drawing.Size(91, 19);
+            this.label2.TabIndex = 5;
+            this.label2.Text = "Servise Hazır";
+            // 
+            // LblBosMasa
+            // 
+            this.LblBosMasa.AutoSize = true;
+            this.LblBosMasa.Font = new System.Drawing.Font("Segoe UI Variable Display", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
+            this.LblBosMasa.Location = new System.Drawing.Point(89, 44);
+            this.LblBosMasa.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.LblBosMasa.Name = "LblBosMasa";
+            this.LblBosMasa.Size = new System.Drawing.Size(34, 32);
+            this.LblBosMasa.TabIndex = 4;
+            this.LblBosMasa.Text = "11";
+            // 
+            // label1
+            // 
+            this.label1.AutoSize = true;
+            this.label1.Font = new System.Drawing.Font("Segoe UI", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
+            this.label1.Location = new System.Drawing.Point(89, 27);
+            this.label1.Margin = new System.Windows.Forms.Padding(13, 0, 4, 0);
+            this.label1.Name = "label1";
+            this.label1.Size = new System.Drawing.Size(72, 19);
+            this.label1.TabIndex = 3;
+            this.label1.Text = "Boş Masa";
+            // 
+            // ısletmemPanel7
+            // 
+            this.ısletmemPanel7.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(245)))), ((int)(((byte)(239)))), ((int)(((byte)(230)))));
+            this.ısletmemPanel7.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(235)))), ((int)(((byte)(230)))), ((int)(((byte)(224)))));
+            this.ısletmemPanel7.BorderRadius = 7;
+            this.ısletmemPanel7.Controls.Add(this.ısletmemPictureBox2);
+            this.ısletmemPanel7.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(245)))), ((int)(((byte)(239)))), ((int)(((byte)(230)))));
+            this.ısletmemPanel7.Location = new System.Drawing.Point(29, 27);
+            this.ısletmemPanel7.Margin = new System.Windows.Forms.Padding(29, 27, 29, 27);
+            this.ısletmemPanel7.Name = "ısletmemPanel7";
+            this.ısletmemPanel7.Padding = new System.Windows.Forms.Padding(7, 6, 7, 6);
+            this.ısletmemPanel7.Size = new System.Drawing.Size(53, 49);
+            this.ısletmemPanel7.TabIndex = 2;
+            // 
+            // ısletmemPictureBox2
+            // 
+            this.ısletmemPictureBox2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(245)))), ((int)(((byte)(239)))), ((int)(((byte)(230)))));
+            this.ısletmemPictureBox2.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.ısletmemPictureBox2.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(64)))), ((int)(((byte)(0)))));
+            this.ısletmemPictureBox2.IconChar = FontAwesome.Sharp.IconChar.Utensils;
+            this.ısletmemPictureBox2.IconColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(64)))), ((int)(((byte)(0)))));
+            this.ısletmemPictureBox2.IconFont = FontAwesome.Sharp.IconFont.Auto;
+            this.ısletmemPictureBox2.IconSize = 37;
+            this.ısletmemPictureBox2.Location = new System.Drawing.Point(7, 6);
+            this.ısletmemPictureBox2.Margin = new System.Windows.Forms.Padding(0);
+            this.ısletmemPictureBox2.Name = "ısletmemPictureBox2";
+            this.ısletmemPictureBox2.Size = new System.Drawing.Size(39, 37);
+            this.ısletmemPictureBox2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.CenterImage;
+            this.ısletmemPictureBox2.TabIndex = 1;
+            this.ısletmemPictureBox2.TabStop = false;
+            this.ısletmemPictureBox2.UseGdi = true;
             // 
             // tableLayoutPanel2
             // 
@@ -304,7 +536,7 @@
             this.tableLayoutPanel2.Controls.Add(this.ısletmemPanel6, 0, 0);
             this.tableLayoutPanel2.Dock = System.Windows.Forms.DockStyle.Fill;
             this.tableLayoutPanel2.Location = new System.Drawing.Point(0, 215);
-            this.tableLayoutPanel2.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.tableLayoutPanel2.Margin = new System.Windows.Forms.Padding(4);
             this.tableLayoutPanel2.Name = "tableLayoutPanel2";
             this.tableLayoutPanel2.Padding = new System.Windows.Forms.Padding(27, 6, 27, 6);
             this.tableLayoutPanel2.RowCount = 1;
@@ -338,14 +570,12 @@
             this.panel11.Controls.Add(this.panel26);
             this.panel11.Controls.Add(this.panel24);
             this.panel11.Controls.Add(this.panel21);
-            this.panel11.Controls.Add(this.panel20);
             this.panel11.Controls.Add(this.panel18);
             this.panel11.Controls.Add(this.panel17);
             this.panel11.Controls.Add(this.panel16);
             this.panel11.Controls.Add(this.panel14);
             this.panel11.Controls.Add(this.panel13);
             this.panel11.Controls.Add(this.panel12);
-            this.panel11.Controls.Add(this.panel10);
             this.panel11.Controls.Add(this.panel5);
             this.panel11.Dock = System.Windows.Forms.DockStyle.Fill;
             this.panel11.Location = new System.Drawing.Point(9, 15);
@@ -361,7 +591,7 @@
             this.panel26.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
             this.panel26.Controls.Add(this.panel27);
             this.panel26.Dock = System.Windows.Forms.DockStyle.Top;
-            this.panel26.Location = new System.Drawing.Point(0, 688);
+            this.panel26.Location = new System.Drawing.Point(0, 597);
             this.panel26.Margin = new System.Windows.Forms.Padding(0);
             this.panel26.Name = "panel26";
             this.panel26.Size = new System.Drawing.Size(348, 74);
@@ -408,7 +638,7 @@
             this.panel24.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
             this.panel24.Controls.Add(this.panel25);
             this.panel24.Dock = System.Windows.Forms.DockStyle.Top;
-            this.panel24.Location = new System.Drawing.Point(0, 639);
+            this.panel24.Location = new System.Drawing.Point(0, 548);
             this.panel24.Margin = new System.Windows.Forms.Padding(0);
             this.panel24.Name = "panel24";
             this.panel24.Size = new System.Drawing.Size(348, 49);
@@ -455,7 +685,7 @@
             this.panel21.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
             this.panel21.Controls.Add(this.panel22);
             this.panel21.Dock = System.Windows.Forms.DockStyle.Top;
-            this.panel21.Location = new System.Drawing.Point(0, 597);
+            this.panel21.Location = new System.Drawing.Point(0, 506);
             this.panel21.Margin = new System.Windows.Forms.Padding(0);
             this.panel21.Name = "panel21";
             this.panel21.Size = new System.Drawing.Size(348, 42);
@@ -506,53 +736,11 @@
             this.label13.TabIndex = 12;
             this.label13.Text = "Ara Toplam";
             // 
-            // panel20
-            // 
-            this.panel20.Controls.Add(this.linkLabel3);
-            this.panel20.Controls.Add(this.linkLabel4);
-            this.panel20.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.panel20.Location = new System.Drawing.Point(0, 597);
-            this.panel20.Margin = new System.Windows.Forms.Padding(4);
-            this.panel20.Name = "panel20";
-            this.panel20.Size = new System.Drawing.Size(348, 165);
-            this.panel20.TabIndex = 16;
-            // 
-            // linkLabel3
-            // 
-            this.linkLabel3.ActiveLinkColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
-            this.linkLabel3.AutoSize = true;
-            this.linkLabel3.DisabledLinkColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
-            this.linkLabel3.LinkColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
-            this.linkLabel3.Location = new System.Drawing.Point(9, 12);
-            this.linkLabel3.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.linkLabel3.Name = "linkLabel3";
-            this.linkLabel3.Size = new System.Drawing.Size(89, 16);
-            this.linkLabel3.TabIndex = 1;
-            this.linkLabel3.TabStop = true;
-            this.linkLabel3.Text = "Servis / Kuver";
-            this.linkLabel3.VisitedLinkColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
-            // 
-            // linkLabel4
-            // 
-            this.linkLabel4.ActiveLinkColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
-            this.linkLabel4.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.linkLabel4.AutoSize = true;
-            this.linkLabel4.DisabledLinkColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
-            this.linkLabel4.LinkColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
-            this.linkLabel4.Location = new System.Drawing.Point(244, 12);
-            this.linkLabel4.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.linkLabel4.Name = "linkLabel4";
-            this.linkLabel4.Size = new System.Drawing.Size(87, 16);
-            this.linkLabel4.TabIndex = 0;
-            this.linkLabel4.TabStop = true;
-            this.linkLabel4.Text = "Kısmi Ödeme";
-            this.linkLabel4.VisitedLinkColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
-            // 
             // panel18
             // 
             this.panel18.Controls.Add(this.tableLayoutPanel6);
             this.panel18.Dock = System.Windows.Forms.DockStyle.Top;
-            this.panel18.Location = new System.Drawing.Point(0, 540);
+            this.panel18.Location = new System.Drawing.Point(0, 449);
             this.panel18.Margin = new System.Windows.Forms.Padding(4);
             this.panel18.Name = "panel18";
             this.panel18.Size = new System.Drawing.Size(348, 57);
@@ -632,7 +820,7 @@
             // 
             this.panel17.Controls.Add(this.tableLayoutPanel5);
             this.panel17.Dock = System.Windows.Forms.DockStyle.Top;
-            this.panel17.Location = new System.Drawing.Point(0, 483);
+            this.panel17.Location = new System.Drawing.Point(0, 392);
             this.panel17.Margin = new System.Windows.Forms.Padding(4);
             this.panel17.Name = "panel17";
             this.panel17.Size = new System.Drawing.Size(348, 57);
@@ -681,65 +869,20 @@
             // 
             // panel16
             // 
-            this.panel16.Controls.Add(this.panel19);
             this.panel16.Controls.Add(this.tableLayoutPanel4);
             this.panel16.Dock = System.Windows.Forms.DockStyle.Top;
-            this.panel16.Location = new System.Drawing.Point(0, 385);
+            this.panel16.Location = new System.Drawing.Point(0, 335);
             this.panel16.Margin = new System.Windows.Forms.Padding(4);
             this.panel16.Name = "panel16";
-            this.panel16.Size = new System.Drawing.Size(348, 98);
+            this.panel16.Size = new System.Drawing.Size(348, 57);
             this.panel16.TabIndex = 13;
-            // 
-            // panel19
-            // 
-            this.panel19.Controls.Add(this.linkLabel2);
-            this.panel19.Controls.Add(this.linkLabel1);
-            this.panel19.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.panel19.Location = new System.Drawing.Point(0, 57);
-            this.panel19.Margin = new System.Windows.Forms.Padding(4);
-            this.panel19.Name = "panel19";
-            this.panel19.Size = new System.Drawing.Size(348, 41);
-            this.panel19.TabIndex = 1;
-            // 
-            // linkLabel2
-            // 
-            this.linkLabel2.ActiveLinkColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
-            this.linkLabel2.AutoSize = true;
-            this.linkLabel2.DisabledLinkColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
-            this.linkLabel2.LinkColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
-            this.linkLabel2.Location = new System.Drawing.Point(9, 12);
-            this.linkLabel2.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.linkLabel2.Name = "linkLabel2";
-            this.linkLabel2.Size = new System.Drawing.Size(89, 16);
-            this.linkLabel2.TabIndex = 1;
-            this.linkLabel2.TabStop = true;
-            this.linkLabel2.Text = "Servis / Kuver";
-            this.linkLabel2.VisitedLinkColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
-            // 
-            // linkLabel1
-            // 
-            this.linkLabel1.ActiveLinkColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
-            this.linkLabel1.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.linkLabel1.AutoSize = true;
-            this.linkLabel1.DisabledLinkColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
-            this.linkLabel1.LinkColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
-            this.linkLabel1.Location = new System.Drawing.Point(244, 12);
-            this.linkLabel1.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.linkLabel1.Name = "linkLabel1";
-            this.linkLabel1.Size = new System.Drawing.Size(87, 16);
-            this.linkLabel1.TabIndex = 0;
-            this.linkLabel1.TabStop = true;
-            this.linkLabel1.Text = "Kısmi Ödeme";
-            this.linkLabel1.VisitedLinkColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
             // 
             // tableLayoutPanel4
             // 
-            this.tableLayoutPanel4.ColumnCount = 2;
-            this.tableLayoutPanel4.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 70F));
-            this.tableLayoutPanel4.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 30F));
-            this.tableLayoutPanel4.Controls.Add(this.ısletmemButton14, 1, 0);
+            this.tableLayoutPanel4.ColumnCount = 1;
+            this.tableLayoutPanel4.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 100F));
             this.tableLayoutPanel4.Controls.Add(this.ısletmemButton13, 0, 0);
-            this.tableLayoutPanel4.Dock = System.Windows.Forms.DockStyle.Top;
+            this.tableLayoutPanel4.Dock = System.Windows.Forms.DockStyle.Fill;
             this.tableLayoutPanel4.Location = new System.Drawing.Point(0, 0);
             this.tableLayoutPanel4.Margin = new System.Windows.Forms.Padding(0);
             this.tableLayoutPanel4.Name = "tableLayoutPanel4";
@@ -748,30 +891,6 @@
             this.tableLayoutPanel4.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100F));
             this.tableLayoutPanel4.Size = new System.Drawing.Size(348, 57);
             this.tableLayoutPanel4.TabIndex = 0;
-            // 
-            // ısletmemButton14
-            // 
-            this.ısletmemButton14.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(247)))), ((int)(((byte)(243)))));
-            this.ısletmemButton14.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(235)))), ((int)(((byte)(230)))), ((int)(((byte)(224)))));
-            this.ısletmemButton14.BorderRadius = 5;
-            this.ısletmemButton14.BorderSize = 2;
-            this.ısletmemButton14.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.ısletmemButton14.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(47)))), ((int)(((byte)(62)))), ((int)(((byte)(51)))));
-            this.ısletmemButton14.FlatAppearance.BorderSize = 0;
-            this.ısletmemButton14.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.ısletmemButton14.Font = new System.Drawing.Font("Segoe UI", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
-            this.ısletmemButton14.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(47)))), ((int)(((byte)(62)))), ((int)(((byte)(51)))));
-            this.ısletmemButton14.IconChar = FontAwesome.Sharp.IconChar.None;
-            this.ısletmemButton14.IconColor = System.Drawing.Color.FromArgb(((int)(((byte)(47)))), ((int)(((byte)(62)))), ((int)(((byte)(51)))));
-            this.ısletmemButton14.IconFont = FontAwesome.Sharp.IconFont.Auto;
-            this.ısletmemButton14.IconSize = 20;
-            this.ısletmemButton14.Location = new System.Drawing.Point(245, 6);
-            this.ısletmemButton14.Margin = new System.Windows.Forms.Padding(7, 0, 0, 0);
-            this.ısletmemButton14.Name = "ısletmemButton14";
-            this.ısletmemButton14.Size = new System.Drawing.Size(90, 45);
-            this.ısletmemButton14.TabIndex = 2;
-            this.ısletmemButton14.Text = "Beklet";
-            this.ısletmemButton14.UseVisualStyleBackColor = false;
             // 
             // ısletmemButton13
             // 
@@ -791,9 +910,9 @@
             this.ısletmemButton13.IconSize = 20;
             this.ısletmemButton13.ImageAlign = System.Drawing.ContentAlignment.MiddleRight;
             this.ısletmemButton13.Location = new System.Drawing.Point(13, 6);
-            this.ısletmemButton13.Margin = new System.Windows.Forms.Padding(0, 0, 7, 0);
+            this.ısletmemButton13.Margin = new System.Windows.Forms.Padding(0);
             this.ısletmemButton13.Name = "ısletmemButton13";
-            this.ısletmemButton13.Size = new System.Drawing.Size(218, 45);
+            this.ısletmemButton13.Size = new System.Drawing.Size(322, 45);
             this.ısletmemButton13.TabIndex = 1;
             this.ısletmemButton13.Text = "Mutfağa Gönder";
             this.ısletmemButton13.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
@@ -803,7 +922,7 @@
             // 
             this.panel14.Controls.Add(this.ısletmemPanel24);
             this.panel14.Dock = System.Windows.Forms.DockStyle.Top;
-            this.panel14.Location = new System.Drawing.Point(0, 311);
+            this.panel14.Location = new System.Drawing.Point(0, 261);
             this.panel14.Margin = new System.Windows.Forms.Padding(4);
             this.panel14.Name = "panel14";
             this.panel14.Padding = new System.Windows.Forms.Padding(13, 0, 13, 7);
@@ -858,7 +977,7 @@
             this.panel13.Controls.Add(this.label11);
             this.panel13.Controls.Add(this.ıconPictureBox3);
             this.panel13.Dock = System.Windows.Forms.DockStyle.Top;
-            this.panel13.Location = new System.Drawing.Point(0, 259);
+            this.panel13.Location = new System.Drawing.Point(0, 209);
             this.panel13.Margin = new System.Windows.Forms.Padding(4);
             this.panel13.Name = "panel13";
             this.panel13.Size = new System.Drawing.Size(348, 52);
@@ -915,127 +1034,11 @@
             // panel12
             // 
             this.panel12.Dock = System.Windows.Forms.DockStyle.Top;
-            this.panel12.Location = new System.Drawing.Point(0, 136);
+            this.panel12.Location = new System.Drawing.Point(0, 86);
             this.panel12.Margin = new System.Windows.Forms.Padding(4);
             this.panel12.Name = "panel12";
             this.panel12.Size = new System.Drawing.Size(348, 123);
             this.panel12.TabIndex = 10;
-            // 
-            // panel10
-            // 
-            this.panel10.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
-            this.panel10.Controls.Add(this.flowLayoutPanel4);
-            this.panel10.Dock = System.Windows.Forms.DockStyle.Top;
-            this.panel10.Location = new System.Drawing.Point(0, 86);
-            this.panel10.Margin = new System.Windows.Forms.Padding(4);
-            this.panel10.Name = "panel10";
-            this.panel10.Padding = new System.Windows.Forms.Padding(0, 0, 13, 0);
-            this.panel10.Size = new System.Drawing.Size(348, 50);
-            this.panel10.TabIndex = 9;
-            // 
-            // flowLayoutPanel4
-            // 
-            this.flowLayoutPanel4.AutoScroll = true;
-            this.flowLayoutPanel4.Controls.Add(this.ısletmemButton9);
-            this.flowLayoutPanel4.Controls.Add(this.ısletmemButton10);
-            this.flowLayoutPanel4.Controls.Add(this.ısletmemButton11);
-            this.flowLayoutPanel4.Controls.Add(this.ısletmemButton12);
-            this.flowLayoutPanel4.Dock = System.Windows.Forms.DockStyle.Top;
-            this.flowLayoutPanel4.Location = new System.Drawing.Point(0, 0);
-            this.flowLayoutPanel4.Margin = new System.Windows.Forms.Padding(0);
-            this.flowLayoutPanel4.Name = "flowLayoutPanel4";
-            this.flowLayoutPanel4.Padding = new System.Windows.Forms.Padding(0, 7, 0, 0);
-            this.flowLayoutPanel4.Size = new System.Drawing.Size(335, 81);
-            this.flowLayoutPanel4.TabIndex = 8;
-            this.flowLayoutPanel4.WrapContents = false;
-            // 
-            // ısletmemButton9
-            // 
-            this.ısletmemButton9.BackColor = System.Drawing.Color.Transparent;
-            this.ısletmemButton9.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(47)))), ((int)(((byte)(62)))), ((int)(((byte)(51)))));
-            this.ısletmemButton9.BorderRadius = 5;
-            this.ısletmemButton9.BorderSize = 2;
-            this.ısletmemButton9.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(47)))), ((int)(((byte)(62)))), ((int)(((byte)(51)))));
-            this.ısletmemButton9.FlatAppearance.BorderSize = 0;
-            this.ısletmemButton9.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.ısletmemButton9.Font = new System.Drawing.Font("Segoe UI", 6.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
-            this.ısletmemButton9.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(47)))), ((int)(((byte)(62)))), ((int)(((byte)(51)))));
-            this.ısletmemButton9.IconChar = FontAwesome.Sharp.IconChar.None;
-            this.ısletmemButton9.IconColor = System.Drawing.Color.FromArgb(((int)(((byte)(47)))), ((int)(((byte)(62)))), ((int)(((byte)(51)))));
-            this.ısletmemButton9.IconFont = FontAwesome.Sharp.IconFont.Auto;
-            this.ısletmemButton9.Location = new System.Drawing.Point(13, 7);
-            this.ısletmemButton9.Margin = new System.Windows.Forms.Padding(13, 0, 0, 0);
-            this.ısletmemButton9.Name = "ısletmemButton9";
-            this.ısletmemButton9.Size = new System.Drawing.Size(107, 34);
-            this.ısletmemButton9.TabIndex = 0;
-            this.ısletmemButton9.Text = "Taşı / Birleştir";
-            this.ısletmemButton9.UseVisualStyleBackColor = false;
-            // 
-            // ısletmemButton10
-            // 
-            this.ısletmemButton10.BackColor = System.Drawing.Color.Transparent;
-            this.ısletmemButton10.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(47)))), ((int)(((byte)(62)))), ((int)(((byte)(51)))));
-            this.ısletmemButton10.BorderRadius = 5;
-            this.ısletmemButton10.BorderSize = 2;
-            this.ısletmemButton10.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(47)))), ((int)(((byte)(62)))), ((int)(((byte)(51)))));
-            this.ısletmemButton10.FlatAppearance.BorderSize = 0;
-            this.ısletmemButton10.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.ısletmemButton10.Font = new System.Drawing.Font("Segoe UI", 6.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
-            this.ısletmemButton10.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(47)))), ((int)(((byte)(62)))), ((int)(((byte)(51)))));
-            this.ısletmemButton10.IconChar = FontAwesome.Sharp.IconChar.None;
-            this.ısletmemButton10.IconColor = System.Drawing.Color.FromArgb(((int)(((byte)(47)))), ((int)(((byte)(62)))), ((int)(((byte)(51)))));
-            this.ısletmemButton10.IconFont = FontAwesome.Sharp.IconFont.Auto;
-            this.ısletmemButton10.Location = new System.Drawing.Point(133, 7);
-            this.ısletmemButton10.Margin = new System.Windows.Forms.Padding(13, 0, 0, 0);
-            this.ısletmemButton10.Name = "ısletmemButton10";
-            this.ısletmemButton10.Size = new System.Drawing.Size(93, 34);
-            this.ısletmemButton10.TabIndex = 1;
-            this.ısletmemButton10.Text = "Hesabı Böl";
-            this.ısletmemButton10.UseVisualStyleBackColor = false;
-            // 
-            // ısletmemButton11
-            // 
-            this.ısletmemButton11.BackColor = System.Drawing.Color.Transparent;
-            this.ısletmemButton11.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(47)))), ((int)(((byte)(62)))), ((int)(((byte)(51)))));
-            this.ısletmemButton11.BorderRadius = 5;
-            this.ısletmemButton11.BorderSize = 2;
-            this.ısletmemButton11.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(47)))), ((int)(((byte)(62)))), ((int)(((byte)(51)))));
-            this.ısletmemButton11.FlatAppearance.BorderSize = 0;
-            this.ısletmemButton11.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.ısletmemButton11.Font = new System.Drawing.Font("Segoe UI", 6.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
-            this.ısletmemButton11.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(47)))), ((int)(((byte)(62)))), ((int)(((byte)(51)))));
-            this.ısletmemButton11.IconChar = FontAwesome.Sharp.IconChar.None;
-            this.ısletmemButton11.IconColor = System.Drawing.Color.FromArgb(((int)(((byte)(47)))), ((int)(((byte)(62)))), ((int)(((byte)(51)))));
-            this.ısletmemButton11.IconFont = FontAwesome.Sharp.IconFont.Auto;
-            this.ısletmemButton11.Location = new System.Drawing.Point(239, 7);
-            this.ısletmemButton11.Margin = new System.Windows.Forms.Padding(13, 0, 0, 0);
-            this.ısletmemButton11.Name = "ısletmemButton11";
-            this.ısletmemButton11.Size = new System.Drawing.Size(127, 34);
-            this.ısletmemButton11.TabIndex = 2;
-            this.ısletmemButton11.Text = "Müşteri / Garson";
-            this.ısletmemButton11.UseVisualStyleBackColor = false;
-            // 
-            // ısletmemButton12
-            // 
-            this.ısletmemButton12.BackColor = System.Drawing.Color.Transparent;
-            this.ısletmemButton12.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(47)))), ((int)(((byte)(62)))), ((int)(((byte)(51)))));
-            this.ısletmemButton12.BorderRadius = 5;
-            this.ısletmemButton12.BorderSize = 2;
-            this.ısletmemButton12.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(47)))), ((int)(((byte)(62)))), ((int)(((byte)(51)))));
-            this.ısletmemButton12.FlatAppearance.BorderSize = 0;
-            this.ısletmemButton12.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.ısletmemButton12.Font = new System.Drawing.Font("Segoe UI", 6.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
-            this.ısletmemButton12.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(47)))), ((int)(((byte)(62)))), ((int)(((byte)(51)))));
-            this.ısletmemButton12.IconChar = FontAwesome.Sharp.IconChar.None;
-            this.ısletmemButton12.IconColor = System.Drawing.Color.FromArgb(((int)(((byte)(47)))), ((int)(((byte)(62)))), ((int)(((byte)(51)))));
-            this.ısletmemButton12.IconFont = FontAwesome.Sharp.IconFont.Auto;
-            this.ısletmemButton12.Location = new System.Drawing.Point(379, 7);
-            this.ısletmemButton12.Margin = new System.Windows.Forms.Padding(13, 0, 0, 0);
-            this.ısletmemButton12.Name = "ısletmemButton12";
-            this.ısletmemButton12.Size = new System.Drawing.Size(73, 34);
-            this.ısletmemButton12.TabIndex = 3;
-            this.ısletmemButton12.Text = "Döküm";
-            this.ısletmemButton12.UseVisualStyleBackColor = false;
             // 
             // panel5
             // 
@@ -1631,7 +1634,7 @@
             this.flowLayoutPanel1.MinimumSize = new System.Drawing.Size(369, 148);
             this.flowLayoutPanel1.Name = "flowLayoutPanel1";
             this.flowLayoutPanel1.Padding = new System.Windows.Forms.Padding(0, 0, 0, 12);
-            this.flowLayoutPanel1.Size = new System.Drawing.Size(369, 148);
+            this.flowLayoutPanel1.Size = new System.Drawing.Size(369, 151);
             this.flowLayoutPanel1.TabIndex = 8;
             // 
             // ısletmemPanel12
@@ -1943,255 +1946,6 @@
             this.LblMasalar.Text = "12";
             this.LblMasalar.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
-            // ısletmemPanel3
-            // 
-            this.ısletmemPanel3.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(247)))), ((int)(((byte)(243)))));
-            this.ısletmemPanel3.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(235)))), ((int)(((byte)(230)))), ((int)(((byte)(224)))));
-            this.ısletmemPanel3.BorderRadius = 15;
-            this.ısletmemPanel3.Controls.Add(this.label5);
-            this.ısletmemPanel3.Controls.Add(this.LblAcikHesapToplam);
-            this.ısletmemPanel3.Controls.Add(this.ısletmemPanel9);
-            this.ısletmemPanel3.Controls.Add(this.label6);
-            this.ısletmemPanel3.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.ısletmemPanel3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
-            this.ısletmemPanel3.Location = new System.Drawing.Point(870, 10);
-            this.ısletmemPanel3.Margin = new System.Windows.Forms.Padding(13, 4, 13, 4);
-            this.ısletmemPanel3.Name = "ısletmemPanel3";
-            this.ısletmemPanel3.Size = new System.Drawing.Size(390, 103);
-            this.ısletmemPanel3.TabIndex = 3;
-            // 
-            // label5
-            // 
-            this.label5.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
-            this.label5.AutoSize = true;
-            this.label5.Font = new System.Drawing.Font("Segoe UI Semibold", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
-            this.label5.Location = new System.Drawing.Point(270, 75);
-            this.label5.Margin = new System.Windows.Forms.Padding(13, 12, 13, 12);
-            this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(100, 19);
-            this.label5.TabIndex = 7;
-            this.label5.Text = "Tahsil Edilecek";
-            // 
-            // LblAcikHesapToplam
-            // 
-            this.LblAcikHesapToplam.AutoSize = true;
-            this.LblAcikHesapToplam.Font = new System.Drawing.Font("Segoe UI Variable Display", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
-            this.LblAcikHesapToplam.Location = new System.Drawing.Point(89, 44);
-            this.LblAcikHesapToplam.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.LblAcikHesapToplam.Name = "LblAcikHesapToplam";
-            this.LblAcikHesapToplam.Size = new System.Drawing.Size(104, 32);
-            this.LblAcikHesapToplam.TabIndex = 8;
-            this.LblAcikHesapToplam.Text = "₺420,00";
-            // 
-            // ısletmemPanel9
-            // 
-            this.ısletmemPanel9.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(245)))), ((int)(((byte)(239)))), ((int)(((byte)(230)))));
-            this.ısletmemPanel9.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(235)))), ((int)(((byte)(230)))), ((int)(((byte)(224)))));
-            this.ısletmemPanel9.BorderRadius = 7;
-            this.ısletmemPanel9.Controls.Add(this.ısletmemPictureBox3);
-            this.ısletmemPanel9.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(245)))), ((int)(((byte)(239)))), ((int)(((byte)(230)))));
-            this.ısletmemPanel9.Location = new System.Drawing.Point(29, 27);
-            this.ısletmemPanel9.Margin = new System.Windows.Forms.Padding(29, 27, 29, 27);
-            this.ısletmemPanel9.Name = "ısletmemPanel9";
-            this.ısletmemPanel9.Padding = new System.Windows.Forms.Padding(7, 6, 7, 6);
-            this.ısletmemPanel9.Size = new System.Drawing.Size(53, 49);
-            this.ısletmemPanel9.TabIndex = 3;
-            // 
-            // ısletmemPictureBox3
-            // 
-            this.ısletmemPictureBox3.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(245)))), ((int)(((byte)(239)))), ((int)(((byte)(230)))));
-            this.ısletmemPictureBox3.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.ısletmemPictureBox3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(64)))), ((int)(((byte)(0)))));
-            this.ısletmemPictureBox3.IconChar = FontAwesome.Sharp.IconChar.SackDollar;
-            this.ısletmemPictureBox3.IconColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(64)))), ((int)(((byte)(0)))));
-            this.ısletmemPictureBox3.IconFont = FontAwesome.Sharp.IconFont.Auto;
-            this.ısletmemPictureBox3.IconSize = 37;
-            this.ısletmemPictureBox3.Location = new System.Drawing.Point(7, 6);
-            this.ısletmemPictureBox3.Margin = new System.Windows.Forms.Padding(0);
-            this.ısletmemPictureBox3.Name = "ısletmemPictureBox3";
-            this.ısletmemPictureBox3.Size = new System.Drawing.Size(39, 37);
-            this.ısletmemPictureBox3.SizeMode = System.Windows.Forms.PictureBoxSizeMode.CenterImage;
-            this.ısletmemPictureBox3.TabIndex = 1;
-            this.ısletmemPictureBox3.TabStop = false;
-            this.ısletmemPictureBox3.UseGdi = true;
-            // 
-            // label6
-            // 
-            this.label6.AutoSize = true;
-            this.label6.Font = new System.Drawing.Font("Segoe UI", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
-            this.label6.Location = new System.Drawing.Point(89, 27);
-            this.label6.Margin = new System.Windows.Forms.Padding(13, 0, 4, 0);
-            this.label6.Name = "label6";
-            this.label6.Size = new System.Drawing.Size(142, 19);
-            this.label6.TabIndex = 7;
-            this.label6.Text = "Açık Hesap Toplamı";
-            // 
-            // ısletmemPanel2
-            // 
-            this.ısletmemPanel2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(247)))), ((int)(((byte)(243)))));
-            this.ısletmemPanel2.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(235)))), ((int)(((byte)(230)))), ((int)(((byte)(224)))));
-            this.ısletmemPanel2.BorderRadius = 15;
-            this.ısletmemPanel2.Controls.Add(this.label3);
-            this.ısletmemPanel2.Controls.Add(this.LblAcikMasa);
-            this.ısletmemPanel2.Controls.Add(this.ısletmemPanel8);
-            this.ısletmemPanel2.Controls.Add(this.label4);
-            this.ısletmemPanel2.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.ısletmemPanel2.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
-            this.ısletmemPanel2.Location = new System.Drawing.Point(455, 10);
-            this.ısletmemPanel2.Margin = new System.Windows.Forms.Padding(13, 4, 13, 4);
-            this.ısletmemPanel2.Name = "ısletmemPanel2";
-            this.ısletmemPanel2.Size = new System.Drawing.Size(389, 103);
-            this.ısletmemPanel2.TabIndex = 3;
-            // 
-            // label3
-            // 
-            this.label3.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
-            this.label3.AutoSize = true;
-            this.label3.Font = new System.Drawing.Font("Segoe UI Semibold", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
-            this.label3.Location = new System.Drawing.Point(237, 75);
-            this.label3.Margin = new System.Windows.Forms.Padding(13, 12, 13, 12);
-            this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(128, 19);
-            this.label3.TabIndex = 6;
-            this.label3.Text = "Devam Eden Servis";
-            // 
-            // LblAcikMasa
-            // 
-            this.LblAcikMasa.AutoSize = true;
-            this.LblAcikMasa.Font = new System.Drawing.Font("Segoe UI Variable Display", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
-            this.LblAcikMasa.Location = new System.Drawing.Point(89, 44);
-            this.LblAcikMasa.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.LblAcikMasa.Name = "LblAcikMasa";
-            this.LblAcikMasa.Size = new System.Drawing.Size(24, 32);
-            this.LblAcikMasa.TabIndex = 6;
-            this.LblAcikMasa.Text = "1";
-            // 
-            // ısletmemPanel8
-            // 
-            this.ısletmemPanel8.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(245)))), ((int)(((byte)(239)))), ((int)(((byte)(230)))));
-            this.ısletmemPanel8.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(235)))), ((int)(((byte)(230)))), ((int)(((byte)(224)))));
-            this.ısletmemPanel8.BorderRadius = 7;
-            this.ısletmemPanel8.Controls.Add(this.ısletmemPictureBox1);
-            this.ısletmemPanel8.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(245)))), ((int)(((byte)(239)))), ((int)(((byte)(230)))));
-            this.ısletmemPanel8.Location = new System.Drawing.Point(29, 27);
-            this.ısletmemPanel8.Margin = new System.Windows.Forms.Padding(29, 27, 29, 27);
-            this.ısletmemPanel8.Name = "ısletmemPanel8";
-            this.ısletmemPanel8.Padding = new System.Windows.Forms.Padding(7, 6, 7, 6);
-            this.ısletmemPanel8.Size = new System.Drawing.Size(53, 49);
-            this.ısletmemPanel8.TabIndex = 3;
-            // 
-            // ısletmemPictureBox1
-            // 
-            this.ısletmemPictureBox1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(245)))), ((int)(((byte)(239)))), ((int)(((byte)(230)))));
-            this.ısletmemPictureBox1.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.ısletmemPictureBox1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(64)))), ((int)(((byte)(0)))));
-            this.ısletmemPictureBox1.IconChar = FontAwesome.Sharp.IconChar.Users;
-            this.ısletmemPictureBox1.IconColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(64)))), ((int)(((byte)(0)))));
-            this.ısletmemPictureBox1.IconFont = FontAwesome.Sharp.IconFont.Auto;
-            this.ısletmemPictureBox1.IconSize = 37;
-            this.ısletmemPictureBox1.Location = new System.Drawing.Point(7, 6);
-            this.ısletmemPictureBox1.Margin = new System.Windows.Forms.Padding(0);
-            this.ısletmemPictureBox1.Name = "ısletmemPictureBox1";
-            this.ısletmemPictureBox1.Size = new System.Drawing.Size(39, 37);
-            this.ısletmemPictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.CenterImage;
-            this.ısletmemPictureBox1.TabIndex = 1;
-            this.ısletmemPictureBox1.TabStop = false;
-            this.ısletmemPictureBox1.UseGdi = true;
-            // 
-            // label4
-            // 
-            this.label4.AutoSize = true;
-            this.label4.Font = new System.Drawing.Font("Segoe UI", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
-            this.label4.Location = new System.Drawing.Point(89, 27);
-            this.label4.Margin = new System.Windows.Forms.Padding(13, 0, 4, 0);
-            this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(77, 19);
-            this.label4.TabIndex = 5;
-            this.label4.Text = "Açık Masa";
-            // 
-            // ısletmemPanel1
-            // 
-            this.ısletmemPanel1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(247)))), ((int)(((byte)(243)))));
-            this.ısletmemPanel1.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(235)))), ((int)(((byte)(230)))), ((int)(((byte)(224)))));
-            this.ısletmemPanel1.BorderRadius = 15;
-            this.ısletmemPanel1.Controls.Add(this.label2);
-            this.ısletmemPanel1.Controls.Add(this.LblBosMasa);
-            this.ısletmemPanel1.Controls.Add(this.label1);
-            this.ısletmemPanel1.Controls.Add(this.ısletmemPanel7);
-            this.ısletmemPanel1.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.ısletmemPanel1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
-            this.ısletmemPanel1.Location = new System.Drawing.Point(40, 10);
-            this.ısletmemPanel1.Margin = new System.Windows.Forms.Padding(13, 4, 13, 4);
-            this.ısletmemPanel1.Name = "ısletmemPanel1";
-            this.ısletmemPanel1.Size = new System.Drawing.Size(389, 103);
-            this.ısletmemPanel1.TabIndex = 2;
-            // 
-            // label2
-            // 
-            this.label2.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
-            this.label2.AutoSize = true;
-            this.label2.Font = new System.Drawing.Font("Segoe UI Semibold", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
-            this.label2.Location = new System.Drawing.Point(280, 75);
-            this.label2.Margin = new System.Windows.Forms.Padding(13, 12, 13, 12);
-            this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(91, 19);
-            this.label2.TabIndex = 5;
-            this.label2.Text = "Servise Hazır";
-            // 
-            // LblBosMasa
-            // 
-            this.LblBosMasa.AutoSize = true;
-            this.LblBosMasa.Font = new System.Drawing.Font("Segoe UI Variable Display", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
-            this.LblBosMasa.Location = new System.Drawing.Point(89, 44);
-            this.LblBosMasa.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.LblBosMasa.Name = "LblBosMasa";
-            this.LblBosMasa.Size = new System.Drawing.Size(34, 32);
-            this.LblBosMasa.TabIndex = 4;
-            this.LblBosMasa.Text = "11";
-            // 
-            // label1
-            // 
-            this.label1.AutoSize = true;
-            this.label1.Font = new System.Drawing.Font("Segoe UI", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
-            this.label1.Location = new System.Drawing.Point(89, 27);
-            this.label1.Margin = new System.Windows.Forms.Padding(13, 0, 4, 0);
-            this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(72, 19);
-            this.label1.TabIndex = 3;
-            this.label1.Text = "Boş Masa";
-            // 
-            // ısletmemPanel7
-            // 
-            this.ısletmemPanel7.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(245)))), ((int)(((byte)(239)))), ((int)(((byte)(230)))));
-            this.ısletmemPanel7.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(235)))), ((int)(((byte)(230)))), ((int)(((byte)(224)))));
-            this.ısletmemPanel7.BorderRadius = 7;
-            this.ısletmemPanel7.Controls.Add(this.ısletmemPictureBox2);
-            this.ısletmemPanel7.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(245)))), ((int)(((byte)(239)))), ((int)(((byte)(230)))));
-            this.ısletmemPanel7.Location = new System.Drawing.Point(29, 27);
-            this.ısletmemPanel7.Margin = new System.Windows.Forms.Padding(29, 27, 29, 27);
-            this.ısletmemPanel7.Name = "ısletmemPanel7";
-            this.ısletmemPanel7.Padding = new System.Windows.Forms.Padding(7, 6, 7, 6);
-            this.ısletmemPanel7.Size = new System.Drawing.Size(53, 49);
-            this.ısletmemPanel7.TabIndex = 2;
-            // 
-            // ısletmemPictureBox2
-            // 
-            this.ısletmemPictureBox2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(245)))), ((int)(((byte)(239)))), ((int)(((byte)(230)))));
-            this.ısletmemPictureBox2.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.ısletmemPictureBox2.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(64)))), ((int)(((byte)(0)))));
-            this.ısletmemPictureBox2.IconChar = FontAwesome.Sharp.IconChar.Utensils;
-            this.ısletmemPictureBox2.IconColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(64)))), ((int)(((byte)(0)))));
-            this.ısletmemPictureBox2.IconFont = FontAwesome.Sharp.IconFont.Auto;
-            this.ısletmemPictureBox2.IconSize = 37;
-            this.ısletmemPictureBox2.Location = new System.Drawing.Point(7, 6);
-            this.ısletmemPictureBox2.Margin = new System.Windows.Forms.Padding(0);
-            this.ısletmemPictureBox2.Name = "ısletmemPictureBox2";
-            this.ısletmemPictureBox2.Size = new System.Drawing.Size(39, 37);
-            this.ısletmemPictureBox2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.CenterImage;
-            this.ısletmemPictureBox2.TabIndex = 1;
-            this.ısletmemPictureBox2.TabStop = false;
-            this.ısletmemPictureBox2.UseGdi = true;
-            // 
             // UCServis
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
@@ -2200,12 +1954,24 @@
             this.Controls.Add(this.tableLayoutPanel2);
             this.Controls.Add(this.tableLayoutPanel1);
             this.Controls.Add(this.panel1);
-            this.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.Margin = new System.Windows.Forms.Padding(4);
             this.Name = "UCServis";
             this.Size = new System.Drawing.Size(1300, 683);
             this.panel1.ResumeLayout(false);
             this.panel1.PerformLayout();
             this.tableLayoutPanel1.ResumeLayout(false);
+            this.ısletmemPanel3.ResumeLayout(false);
+            this.ısletmemPanel3.PerformLayout();
+            this.ısletmemPanel9.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)(this.ısletmemPictureBox3)).EndInit();
+            this.ısletmemPanel2.ResumeLayout(false);
+            this.ısletmemPanel2.PerformLayout();
+            this.ısletmemPanel8.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)(this.ısletmemPictureBox1)).EndInit();
+            this.ısletmemPanel1.ResumeLayout(false);
+            this.ısletmemPanel1.PerformLayout();
+            this.ısletmemPanel7.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)(this.ısletmemPictureBox2)).EndInit();
             this.tableLayoutPanel2.ResumeLayout(false);
             this.tableLayoutPanel2.PerformLayout();
             this.ısletmemPanel4.ResumeLayout(false);
@@ -2221,15 +1987,11 @@
             this.panel22.ResumeLayout(false);
             this.panel23.ResumeLayout(false);
             this.panel23.PerformLayout();
-            this.panel20.ResumeLayout(false);
-            this.panel20.PerformLayout();
             this.panel18.ResumeLayout(false);
             this.tableLayoutPanel6.ResumeLayout(false);
             this.panel17.ResumeLayout(false);
             this.tableLayoutPanel5.ResumeLayout(false);
             this.panel16.ResumeLayout(false);
-            this.panel19.ResumeLayout(false);
-            this.panel19.PerformLayout();
             this.tableLayoutPanel4.ResumeLayout(false);
             this.panel14.ResumeLayout(false);
             this.ısletmemPanel24.ResumeLayout(false);
@@ -2240,8 +2002,6 @@
             this.panel29.ResumeLayout(false);
             this.panel29.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.ıconPictureBox3)).EndInit();
-            this.panel10.ResumeLayout(false);
-            this.flowLayoutPanel4.ResumeLayout(false);
             this.panel5.ResumeLayout(false);
             this.panel5.PerformLayout();
             this.panel28.ResumeLayout(false);
@@ -2298,18 +2058,6 @@
             this.tableLayoutPanel3.ResumeLayout(false);
             this.panel2.ResumeLayout(false);
             this.panel2.PerformLayout();
-            this.ısletmemPanel3.ResumeLayout(false);
-            this.ısletmemPanel3.PerformLayout();
-            this.ısletmemPanel9.ResumeLayout(false);
-            ((System.ComponentModel.ISupportInitialize)(this.ısletmemPictureBox3)).EndInit();
-            this.ısletmemPanel2.ResumeLayout(false);
-            this.ısletmemPanel2.PerformLayout();
-            this.ısletmemPanel8.ResumeLayout(false);
-            ((System.ComponentModel.ISupportInitialize)(this.ısletmemPictureBox1)).EndInit();
-            this.ısletmemPanel1.ResumeLayout(false);
-            this.ısletmemPanel1.PerformLayout();
-            this.ısletmemPanel7.ResumeLayout(false);
-            ((System.ComponentModel.ISupportInitialize)(this.ısletmemPictureBox2)).EndInit();
             this.ResumeLayout(false);
 
         }
@@ -2376,12 +2124,6 @@
         private System.Windows.Forms.Label label9;
         private System.Windows.Forms.Label label10;
         private FontAwesome.Sharp.IconPictureBox ıconPictureBox2;
-        private System.Windows.Forms.FlowLayoutPanel flowLayoutPanel4;
-        private IsletmemButton ısletmemButton9;
-        private System.Windows.Forms.Panel panel10;
-        private IsletmemButton ısletmemButton10;
-        private IsletmemButton ısletmemButton11;
-        private IsletmemButton ısletmemButton12;
         private System.Windows.Forms.Panel panel11;
         private System.Windows.Forms.Panel panel12;
         private System.Windows.Forms.Panel panel13;
@@ -2395,7 +2137,6 @@
         private System.Windows.Forms.Panel panel16;
         private System.Windows.Forms.TableLayoutPanel tableLayoutPanel4;
         private IsletmemButton ısletmemButton13;
-        private IsletmemButton ısletmemButton14;
         private System.Windows.Forms.Panel panel17;
         private System.Windows.Forms.TableLayoutPanel tableLayoutPanel5;
         private IsletmemButton ısletmemButton16;
@@ -2403,13 +2144,7 @@
         private System.Windows.Forms.TableLayoutPanel tableLayoutPanel6;
         private IsletmemButton ısletmemButton17;
         private IsletmemButton ısletmemButton15;
-        private System.Windows.Forms.Panel panel19;
-        private System.Windows.Forms.LinkLabel linkLabel2;
-        private System.Windows.Forms.LinkLabel linkLabel1;
         private System.Windows.Forms.Panel panel21;
-        private System.Windows.Forms.Panel panel20;
-        private System.Windows.Forms.LinkLabel linkLabel3;
-        private System.Windows.Forms.LinkLabel linkLabel4;
         private System.Windows.Forms.Panel panel24;
         private System.Windows.Forms.Panel panel25;
         private System.Windows.Forms.Label label15;

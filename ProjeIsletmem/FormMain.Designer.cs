@@ -1,4 +1,4 @@
-﻿namespace ProjeIsletmem
+namespace ProjeIsletmem
 {
     partial class FormMain
     {
@@ -39,7 +39,6 @@
             this.BtnYonetim = new IsletmemButton();
             this.BtnRaporlar = new IsletmemButton();
             this.MenuPanel = new System.Windows.Forms.Panel();
-            this.BtnKullanıcı = new IsletmemButton();
             this.ContentPanel = new System.Windows.Forms.Panel();
             this.NavBar.SuspendLayout();
             this.MenuTopFLP.SuspendLayout();
@@ -249,36 +248,12 @@
             // 
             this.MenuPanel.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(47)))), ((int)(((byte)(62)))), ((int)(((byte)(51)))));
             this.MenuPanel.Controls.Add(this.MenuTopFLP);
-            this.MenuPanel.Controls.Add(this.BtnKullanıcı);
             this.MenuPanel.Dock = System.Windows.Forms.DockStyle.Left;
             this.MenuPanel.Location = new System.Drawing.Point(0, 28);
             this.MenuPanel.Name = "MenuPanel";
             this.MenuPanel.Padding = new System.Windows.Forms.Padding(10, 0, 10, 15);
             this.MenuPanel.Size = new System.Drawing.Size(75, 555);
             this.MenuPanel.TabIndex = 3;
-            // 
-            // BtnKullanıcı
-            // 
-            this.BtnKullanıcı.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(47)))), ((int)(((byte)(62)))), ((int)(((byte)(51)))));
-            this.BtnKullanıcı.BorderRadius = 15;
-            this.BtnKullanıcı.Dock = System.Windows.Forms.DockStyle.Bottom;
-            this.BtnKullanıcı.FlatAppearance.BorderSize = 0;
-            this.BtnKullanıcı.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.BtnKullanıcı.Font = new System.Drawing.Font("Segoe UI Emoji", 6.75F, System.Drawing.FontStyle.Bold);
-            this.BtnKullanıcı.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(245)))), ((int)(((byte)(239)))), ((int)(((byte)(230)))));
-            this.BtnKullanıcı.IconChar = FontAwesome.Sharp.IconChar.User;
-            this.BtnKullanıcı.IconColor = System.Drawing.Color.FromArgb(((int)(((byte)(245)))), ((int)(((byte)(239)))), ((int)(((byte)(230)))));
-            this.BtnKullanıcı.IconFont = FontAwesome.Sharp.IconFont.Auto;
-            this.BtnKullanıcı.IconSize = 30;
-            this.BtnKullanıcı.Location = new System.Drawing.Point(10, 485);
-            this.BtnKullanıcı.Margin = new System.Windows.Forms.Padding(0, 15, 0, 0);
-            this.BtnKullanıcı.Name = "BtnKullanıcı";
-            this.BtnKullanıcı.Padding = new System.Windows.Forms.Padding(0, 3, 0, 0);
-            this.BtnKullanıcı.Size = new System.Drawing.Size(55, 55);
-            this.BtnKullanıcı.TabIndex = 5;
-            this.BtnKullanıcı.Text = "Kullanıcı";
-            this.BtnKullanıcı.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
-            this.BtnKullanıcı.UseVisualStyleBackColor = false;
             // 
             // ContentPanel
             // 
@@ -321,7 +296,6 @@
         private IsletmemButton BtnMutfak;
         private IsletmemButton BtnYonetim;
         private IsletmemButton BtnRaporlar;
-        private IsletmemButton BtnKullanıcı;
     }
 }
 

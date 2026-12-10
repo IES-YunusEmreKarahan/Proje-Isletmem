@@ -1,4 +1,4 @@
-﻿namespace ProjeIsletmem.Sayfalar
+namespace ProjeIsletmem.Sayfalar
 {
     partial class UCYonetim
     {
@@ -33,7 +33,6 @@
             this.BtnMenu = new IsletmemButton();
             this.BtnStok = new IsletmemButton();
             this.BtnMusteri = new IsletmemButton();
-            this.BtnPersonel = new IsletmemButton();
             this.panel1 = new System.Windows.Forms.Panel();
             this.LblYonetimAciklama = new System.Windows.Forms.Label();
             this.LblYonetimBaslik = new System.Windows.Forms.Label();
@@ -49,8 +48,6 @@
             this.panel23 = new System.Windows.Forms.Panel();
             this.panel11 = new System.Windows.Forms.Panel();
             this.BtnDuzenle = new IsletmemButton();
-            this.panel7 = new System.Windows.Forms.Panel();
-            this.BtnRecete = new IsletmemButton();
             this.panel24 = new System.Windows.Forms.Panel();
             this.panel29 = new System.Windows.Forms.Panel();
             this.LblSatirAltBilgi = new System.Windows.Forms.Label();
@@ -71,7 +68,6 @@
             this.TLPSatir.SuspendLayout();
             this.panel23.SuspendLayout();
             this.panel11.SuspendLayout();
-            this.panel7.SuspendLayout();
             this.panel24.SuspendLayout();
             this.panel29.SuspendLayout();
             this.panel22.SuspendLayout();
@@ -93,7 +89,6 @@
             this.FLPSekmeler.Controls.Add(this.BtnMenu);
             this.FLPSekmeler.Controls.Add(this.BtnStok);
             this.FLPSekmeler.Controls.Add(this.BtnMusteri);
-            this.FLPSekmeler.Controls.Add(this.BtnPersonel);
             this.FLPSekmeler.Dock = System.Windows.Forms.DockStyle.Fill;
             this.FLPSekmeler.Location = new System.Drawing.Point(0, 0);
             this.FLPSekmeler.Name = "FLPSekmeler";
@@ -170,29 +165,6 @@
             this.BtnMusteri.TabIndex = 2;
             this.BtnMusteri.Text = "Müşteri";
             this.BtnMusteri.UseVisualStyleBackColor = false;
-            // 
-            // BtnPersonel
-            // 
-            this.BtnPersonel.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(247)))), ((int)(((byte)(243)))));
-            this.BtnPersonel.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(235)))), ((int)(((byte)(230)))), ((int)(((byte)(224)))));
-            this.BtnPersonel.BorderRadius = 5;
-            this.BtnPersonel.BorderSize = 2;
-            this.BtnPersonel.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(47)))), ((int)(((byte)(62)))), ((int)(((byte)(51)))));
-            this.BtnPersonel.FlatAppearance.BorderSize = 0;
-            this.BtnPersonel.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.BtnPersonel.Font = new System.Drawing.Font("Segoe UI", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
-            this.BtnPersonel.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(47)))), ((int)(((byte)(62)))), ((int)(((byte)(51)))));
-            this.BtnPersonel.IconChar = FontAwesome.Sharp.IconChar.None;
-            this.BtnPersonel.IconColor = System.Drawing.Color.FromArgb(((int)(((byte)(47)))), ((int)(((byte)(62)))), ((int)(((byte)(51)))));
-            this.BtnPersonel.IconFont = FontAwesome.Sharp.IconFont.Auto;
-            this.BtnPersonel.IconSize = 20;
-            this.BtnPersonel.Location = new System.Drawing.Point(240, 10);
-            this.BtnPersonel.Margin = new System.Windows.Forms.Padding(0, 0, 10, 0);
-            this.BtnPersonel.Name = "BtnPersonel";
-            this.BtnPersonel.Size = new System.Drawing.Size(75, 35);
-            this.BtnPersonel.TabIndex = 3;
-            this.BtnPersonel.Text = "Personel";
-            this.BtnPersonel.UseVisualStyleBackColor = false;
             // 
             // panel1
             // 
@@ -340,7 +312,7 @@
             this.TLPSatir.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
             this.TLPSatir.ColumnCount = 2;
             this.TLPSatir.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 100F));
-            this.TLPSatir.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 170F));
+            this.TLPSatir.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 95F));
             this.TLPSatir.Controls.Add(this.panel23, 1, 0);
             this.TLPSatir.Controls.Add(this.panel24, 0, 0);
             this.TLPSatir.Dock = System.Windows.Forms.DockStyle.Fill;
@@ -355,12 +327,11 @@
             // panel23
             // 
             this.panel23.Controls.Add(this.panel11);
-            this.panel23.Controls.Add(this.panel7);
             this.panel23.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.panel23.Location = new System.Drawing.Point(731, 3);
+            this.panel23.Location = new System.Drawing.Point(806, 3);
             this.panel23.Name = "panel23";
             this.panel23.Padding = new System.Windows.Forms.Padding(5, 12, 5, 12);
-            this.panel23.Size = new System.Drawing.Size(164, 78);
+            this.panel23.Size = new System.Drawing.Size(89, 78);
             this.panel23.TabIndex = 4;
             // 
             // panel11
@@ -399,42 +370,6 @@
             this.BtnDuzenle.Text = "Düzenle";
             this.BtnDuzenle.UseVisualStyleBackColor = false;
             // 
-            // panel7
-            // 
-            this.panel7.AutoSize = true;
-            this.panel7.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
-            this.panel7.Controls.Add(this.BtnRecete);
-            this.panel7.Dock = System.Windows.Forms.DockStyle.Right;
-            this.panel7.Location = new System.Drawing.Point(89, 12);
-            this.panel7.Name = "panel7";
-            this.panel7.Padding = new System.Windows.Forms.Padding(0, 10, 0, 10);
-            this.panel7.Size = new System.Drawing.Size(70, 54);
-            this.panel7.TabIndex = 3;
-            // 
-            // BtnRecete
-            // 
-            this.BtnRecete.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(247)))), ((int)(((byte)(243)))));
-            this.BtnRecete.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(235)))), ((int)(((byte)(230)))), ((int)(((byte)(224)))));
-            this.BtnRecete.BorderRadius = 5;
-            this.BtnRecete.BorderSize = 2;
-            this.BtnRecete.Dock = System.Windows.Forms.DockStyle.Right;
-            this.BtnRecete.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(47)))), ((int)(((byte)(62)))), ((int)(((byte)(51)))));
-            this.BtnRecete.FlatAppearance.BorderSize = 0;
-            this.BtnRecete.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.BtnRecete.Font = new System.Drawing.Font("Segoe UI", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
-            this.BtnRecete.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(47)))), ((int)(((byte)(62)))), ((int)(((byte)(51)))));
-            this.BtnRecete.IconChar = FontAwesome.Sharp.IconChar.None;
-            this.BtnRecete.IconColor = System.Drawing.Color.FromArgb(((int)(((byte)(47)))), ((int)(((byte)(62)))), ((int)(((byte)(51)))));
-            this.BtnRecete.IconFont = FontAwesome.Sharp.IconFont.Auto;
-            this.BtnRecete.IconSize = 20;
-            this.BtnRecete.Location = new System.Drawing.Point(0, 10);
-            this.BtnRecete.Margin = new System.Windows.Forms.Padding(0);
-            this.BtnRecete.Name = "BtnRecete";
-            this.BtnRecete.Size = new System.Drawing.Size(70, 34);
-            this.BtnRecete.TabIndex = 3;
-            this.BtnRecete.Text = "Reçete";
-            this.BtnRecete.UseVisualStyleBackColor = false;
-            // 
             // panel24
             // 
             this.panel24.AutoSize = true;
@@ -470,9 +405,9 @@
             this.LblSatirAltBilgi.Margin = new System.Windows.Forms.Padding(0);
             this.LblSatirAltBilgi.Name = "LblSatirAltBilgi";
             this.LblSatirAltBilgi.Padding = new System.Windows.Forms.Padding(5, 0, 0, 5);
-            this.LblSatirAltBilgi.Size = new System.Drawing.Size(101, 17);
+            this.LblSatirAltBilgi.Size = new System.Drawing.Size(145, 17);
             this.LblSatirAltBilgi.TabIndex = 11;
-            this.LblSatirAltBilgi.Text = "Reçete Tanımlanmadı";
+            this.LblSatirAltBilgi.Text = "Domates, Fesleğen, Zeytinyağı";
             // 
             // panel22
             // 
@@ -565,7 +500,6 @@
             this.panel23.ResumeLayout(false);
             this.panel23.PerformLayout();
             this.panel11.ResumeLayout(false);
-            this.panel7.ResumeLayout(false);
             this.panel24.ResumeLayout(false);
             this.panel24.PerformLayout();
             this.panel29.ResumeLayout(false);
@@ -589,7 +523,6 @@
         private System.Windows.Forms.Panel panel1;
         private System.Windows.Forms.Label LblYonetimAciklama;
         private System.Windows.Forms.Label LblYonetimBaslik;
-        private IsletmemButton BtnPersonel;
         private IsletmemButton BtnMusteri;
         private System.Windows.Forms.Panel panel6;
         private System.Windows.Forms.Panel panel8;
@@ -603,8 +536,6 @@
         private System.Windows.Forms.Panel panel23;
         private System.Windows.Forms.Panel panel11;
         private IsletmemButton BtnDuzenle;
-        private System.Windows.Forms.Panel panel7;
-        private IsletmemButton BtnRecete;
         private System.Windows.Forms.Panel panel24;
         private System.Windows.Forms.Panel panel29;
         private System.Windows.Forms.Label LblSatirAltBilgi;
