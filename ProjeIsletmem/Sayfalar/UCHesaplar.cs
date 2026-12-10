@@ -24,18 +24,22 @@ namespace ProjeIsletmem.Sayfalar
      * Servis sayfasında kapatılan veya ikram/iptal edilen hesapların geçmişini gösterir.
      * Sayfa 3 ana bölümden oluşur:
      *   A) Üstteki koyu yeşil özet barı (Kapanan Hesap Sayısı, Net Tahsilat, Net Kart / Nakit).
-     *   B) Ortadaki "Kapanan Hesaplar" listesi (Ödemesi Nakit veya Kart ile alınıp kapananlar).
+     *   B) Ortadaki "Kapanan Hesaplar" listesi (Ödemesi Nakit, Kart veya Cari alınıp kapananlar).
      *   C) Alttaki "İşlem Kayıtları" listesi (İkram edilen veya İptal edilen adisyonlar).
      *
      * -----------------------------------------------------------------------------------------
-     * 2) KULLANACAĞIN ACCESS TABLOLARI VE SÜTUNLARI
+     * 2) KULLANACAĞIN ACCESS TABLOLARI VE BİREBİR SÜTUN ADLARI (IsletmemDB.accdb)
      * -----------------------------------------------------------------------------------------
      * - Adisyonlar Tablosu:
-     *     AdisyonID, MasaID, MasaAdi, Bolge, AcilisZamani, KapanisZamani,
-     *     AraToplam, IndirimTutari, ToplamTutar, OdemeTipi ("Nakit", "Kart", "İkram", "İptal"),
-     *     Durum ("Açık", "Kapalı", "İptal")
-     * - AdisyonDetay Tablosu (Satıra tıklayınca o masada ne yenildiğini göstermek için):
-     *     DetayID, AdisyonID, UrunAdi, Adet, BirimFiyat
+     *     AdisyonID, MasaID, MusteriID, Mekan, AcilisZamani, KapanisZamani, SiparisNotu,
+     *     AraToplam, IndirimTutari, OdemeTipi ("Nakit", "Kart", "Cari", "İkram", "İptal"),
+     *     Durum ("Açık", "Kapalı", "İptal"), ToplamTutar
+     * - Masalar Tablosu (MasaAdi bilgisini MasaID ile birleştirerek almak için):
+     *     MasaID, MasaAdi, Mekan, Kapasite, Durum
+     * - AdisyonDetay Tablosu (Satıra tıklayınca veya işlem kaydında yemekleri göstermek için):
+     *     DetayID, AdisyonID, UrunID, Adet, BirimFiyat, MutfakDurumu, SiparisSaati
+     * - Urunler Tablosu (UrunID üzerinden UrunAdi'nı almak için):
+     *     UrunID, UrunAdi, Fiyat
      *
      * Not: Veritabanı sorguları için projedeki ortak Veritabani sınıfını (UCServis.cs'deki gibi)
      * kullanacaksın. Yeni bağlantı adresi yazmana gerek yok.
@@ -50,17 +54,20 @@ namespace ProjeIsletmem.Sayfalar
      * A) UCHesapSatir (isletmemItems klasörüne oluştur):
      *    - UCHesaplar tasarım ekranındaki örnek "PnlOrnekHesapSatir" panelini Ctrl+C ile kopyala,
      *      UCHesapSatir içine Ctrl+V ile yapıştır ve Dock = Top (veya Fill) yap.
-     *    - İçindeki dinamik etiketler: Masa Adı, "#0001 · İç Salon" (AdisyonID ve Bolge),
-     *      Saat ve Tarih (KapanisZamani), Ödeme Tipi ("Nakit" / "Kart"), Tutar (ToplamTutar).
-     *    - Sağdaki ok ikonuna (PicOrnekHesapDetayOk) tıklanınca AdisyonDetay tablosundan o
-     *      AdisyonID'ye ait yemekleri çekip MessageBox.Show(...) ile fiş detayı olarak göster!
+     *    - İçindeki dinamik etiketler: MasaAdi, "#0001 · İç Salon" (AdisyonID ve Mekan),
+     *      Saat ve Tarih (KapanisZamani), OdemeTipi ("Nakit" / "Kart"), Tutar (ToplamTutar).
+     *    - Sağdaki ok ikonuna tıklanınca aşağıdaki SQL ile o AdisyonID'nin yemeklerini çekip
+     *      MessageBox.Show(...) ile fiş detayı olarak göster:
+     *        SELECT d.Adet, d.BirimFiyat, u.UrunAdi
+     *        FROM AdisyonDetay d INNER JOIN Urunler u ON d.UrunID = u.UrunID
+     *        WHERE d.AdisyonID = @adisyonId
      *
      * B) UCIslemSatir (isletmemItems klasörüne oluştur):
      *    - UCHesaplar tasarım ekranındaki örnek "PnlOrnekIslemSatir" panelini Ctrl+C ile kopyala,
      *      UCIslemSatir içine yapıştır.
-     *    - İçindeki dinamik etiketler: İşlem Türü ("İkram" veya "İptal"), Masa Adı,
-     *      Sipariş İçeriği (AdisyonDetay'dan "1 x Cappuccino\n2 x Dana Bonfile" şeklinde birleştir),
-     *      Tarih-Saat ve Tutar.
+     *    - İçindeki dinamik etiketler: İşlem Türü ("İkram" veya "İptal"), MasaAdi,
+     *      Sipariş İçeriği (yukarıdaki AdisyonDetay + Urunler JOIN sorgusuyla "1 x Cappuccino" gibi),
+     *      Tarih-Saat (KapanisZamani) ve Tutar (AraToplam).
      *
      * -----------------------------------------------------------------------------------------
      * 4) BU SAYFADAKİ HAZIR KONTROL ADLARI (Designer'daki İsimler)
@@ -74,7 +81,7 @@ namespace ProjeIsletmem.Sayfalar
      *     CmbHesapFiltre         -> Ödeme tipi filtresi ("Tümü", "Nakit", "Kart" seçeneklerini ekle)
      *     PnlKapananListe        -> UCHesapSatir kartlarının ekleneceği liste paneli
      * - İşlem Kayıtları Bölümü:
-     *     TxtIslemArama          -> Masa veya ürün adına göre arama kutusu
+     *     TxtIslemArama          -> Masa adına göre arama kutusu
      *     CmbIslemFiltre         -> İşlem türü filtresi ("Tümü", "İkram", "İptal" seçeneklerini ekle)
      *     PnlIslemListe          -> UCIslemSatir kartlarının ekleneceği liste paneli
      *
@@ -89,25 +96,29 @@ namespace ProjeIsletmem.Sayfalar
      *                AND (OdemeTipi = 'Nakit' OR OdemeTipi = 'Kart')
      *         - Nakit ve Kart toplamlarını ayrı çekip LblKapananHesapSayisi, LblNetTahsilatTutar
      *           ve LblKartNakitTutar.Text değerlerini "₺" formatıyla (ToString("C2")) yazdır.
-     *         - Dikkat: Tablo boşsa DBNull.Value gelebilir, Convert yapmadan önce kontrol et!
+     *         - Dikkat: Tablo boşsa SUM sonucu DBNull.Value döner, Convert yapmadan önce kontrol et!
      *
      * ADIM 3: KapananHesaplariListele() metodu yaz:
      *         - Önce PnlKapananListe.Controls.Clear() ile eski/örnek satırları temizle.
-     *         - SQL ile Durum = 'Kapalı' ve OdemeTipi IN ('Nakit', 'Kart') olanları KapanisZamani DESC
-     *           sırasıyla çek. TxtHesapArama.Text doluysa "AND MasaAdi LIKE '%...%'" ekle,
-     *           CmbHesapFiltre "Tümü" değilse "AND OdemeTipi = '...'" filtresi ekle.
+     *         - SQL İpucu:
+     *           SELECT a.AdisyonID, m.MasaAdi, a.Mekan, a.KapanisZamani, a.OdemeTipi, a.ToplamTutar
+     *           FROM Adisyonlar a INNER JOIN Masalar m ON a.MasaID = m.MasaID
+     *           WHERE a.Durum = 'Kapalı' AND a.OdemeTipi IN ('Nakit', 'Kart', 'Cari')
+     *           ORDER BY a.KapanisZamani DESC
+     *         - TxtHesapArama.Text doluysa m.MasaAdi'na göre, CmbHesapFiltre "Tümü" değilse
+     *           a.OdemeTipi'ne göre filtrele.
      *         - Gelen her satır için new UCHesapSatir() oluştur, Dock = DockStyle.Top yap ve
      *           PnlKapananListe.Controls.Add(satir) ile panele ekle.
      *
      * ADIM 4: IslemKayitlariniListele() metodu yaz:
      *         - Önce PnlIslemListe.Controls.Clear() ile temizle.
-     *         - SQL ile OdemeTipi = 'İkram' VEYA Durum = 'İptal' olan kayıtları çek.
-     *         - TxtIslemArama ve CmbIslemFiltre değerlerine göre filtrele.
-     *         - Her kayıt için AdisyonDetay tablosundan ürünleri çekip metin olarak birleştir,
+     *         - SQL ile Adisyonlar + Masalar JOIN yaparak (a.OdemeTipi = 'İkram' OR a.Durum = 'İptal')
+     *           olan kayıtları çek.
+     *         - Her kayıt için AdisyonDetay + Urunler JOIN ile ürünleri çekip metin olarak birleştir,
      *           new UCIslemSatir() oluşturup Dock = DockStyle.Top ile PnlIslemListe'ye ekle.
      *
      * ADIM 5: Aşağıdaki VerileriYenile() metodunun içinden ADIM 2, 3 ve 4'teki metotları çağır.
-     *         (Sol menüden Hesaplar sekmesine her tıklandığında FormMain bu metodu çağıracak.)
+     *         (Sol menüden Hesaplar sekmesine her tıklandığında FormMain otomatik bu metodu çağırır.)
      * ========================================================================================= */
     public partial class UCHesaplar : UserControl
     {

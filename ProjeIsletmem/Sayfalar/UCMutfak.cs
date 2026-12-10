@@ -21,21 +21,25 @@ namespace ProjeIsletmem.Sayfalar
      * -----------------------------------------------------------------------------------------
      * 1) BU SAYFANIN AMACI NEDİR?
      * -----------------------------------------------------------------------------------------
-     * Servis sayfasında garsonun "Mutfağa Gönder" butonuna bastığı siparişlerin hazırlık akışını
-     * 3 sütunlu bir panoda (Kanban gibi) yönetir:
+     * Servis sayfasında "Mutfağa Gönder" butonuna basılan siparişlerin hazırlık akışını
+     * 3 sütunlu bir panoda yönetir:
      *   1. Sütun: "Bekliyor"     -> Butonu: "Hazırlamaya Başla" (Basınca "Hazırlanıyor" sütununa geçer)
      *   2. Sütun: "Hazırlanıyor" -> Butonu: "Hazır"             (Basınca "Hazır" sütununa geçer)
      *   3. Sütun: "Hazır"        -> Butonu: "Servis Edildi"     (Basınca "Servis Edildi" olur, ekrandan kalkar)
      *
      * -----------------------------------------------------------------------------------------
-     * 2) KULLANACAĞIN ACCESS TABLOLARI VE SÜTUNLARI
+     * 2) KULLANACAĞIN ACCESS TABLOLARI VE BİREBİR SÜTUN ADLARI (IsletmemDB.accdb)
      * -----------------------------------------------------------------------------------------
      * - AdisyonDetay Tablosu:
-     *     DetayID, AdisyonID, UrunID, UrunAdi, Istasyon ("Mutfak" veya "Bar"),
-     *     Adet, MutfakDurumu ("Sepette", "Bekliyor", "Hazırlanıyor", "Hazır", "Servis Edildi"),
-     *     EklenmeZamani
-     * - Adisyonlar Tablosu (Hangi masaya ait olduğunu ve sipariş notunu görmek için):
-     *     AdisyonID, MasaAdi, SiparisNotu, Durum ("Açık")
+     *     DetayID, AdisyonID, UrunID, Adet, BirimFiyat,
+     *     MutfakDurumu ("Sepette", "Bekliyor", "Hazırlanıyor", "Hazır", "Servis Edildi"),
+     *     SiparisSaati
+     * - Urunler Tablosu (UrunID üzerinden yemek adı ve mutfak/bar istasyon tipini almak için):
+     *     UrunID, UrunAdi, MutfakTipi ("Mutfak" veya "Bar")
+     * - Adisyonlar Tablosu (MasaID ve SiparisNotu'nu almak için):
+     *     AdisyonID, MasaID, SiparisNotu, Durum ("Açık")
+     * - Masalar Tablosu (MasaAdi'nı almak için):
+     *     MasaID, MasaAdi
      *
      * Not: Veritabanı işlemleri için projedeki ortak Veritabani sınıfını (UCServis.cs'deki gibi)
      * kullanacaksın.
@@ -51,17 +55,17 @@ namespace ProjeIsletmem.Sayfalar
      *   panelini Ctrl+C ile kopyalayıp UCMutfakKart içine yapıştır.
      * - Kartın içindeki dinamik alanlar:
      *     1) Masa Adı (Örn: "Masa 02")
-     *     2) Geçen Süre ve Durum (Örn: DateTime.Now - EklenmeZamani ile "6dk - Bekliyor")
-     *     3) İstasyon Etiketi ("Mutfak" veya "Bar")
-     *     4) Sipariş İçeriği (Örn: "2 x Dana Bonfile" + varsa SiparisNotu)
+     *     2) Geçen Süre ve Durum (Örn: (int)(DateTime.Now - siparisSaati).TotalMinutes + "dk - " + durum)
+     *     3) İstasyon Rozeti (Urunler.MutfakTipi -> "Mutfak" veya "Bar")
+     *     4) Sipariş İçeriği (Örn: Adet + " x " + UrunAdi + varsa alt satırda SiparisNotu)
      *     5) Aksiyon Butonu (Duruma göre yazısı "Hazırlamaya Başla", "Hazır" veya "Servis Edildi" olur)
      *
      * -----------------------------------------------------------------------------------------
      * 4) BU SAYFADAKİ HAZIR KONTROL ADLARI (Designer'daki İsimler)
      * -----------------------------------------------------------------------------------------
      * - Üst Filtre Butonları:
-     *     BtnIstasyonFiltre   -> Tıkladıkça sırayla "Tüm İstasyonlar" -> "Mutfak" -> "Bar" arası geçiş yaptırabilirsin.
-     *     BtnGecmisiGoster    -> Tıklanınca son "Servis Edildi" olan siparişleri MessageBox ile veya listede gösterebilirsin.
+     *     BtnIstasyonFiltre     -> Tıkladıkça sırayla "Tüm İstasyonlar" -> "Mutfak" -> "Bar" arası geçiş yaptır.
+     *     BtnGecmisiGoster      -> Tıklanınca son "Servis Edildi" olan siparişleri MessageBox ile gösterebilirsin.
      * - 3 Sütun Liste Panelleri (Kartların ekleneceği paneller):
      *     PnlBekliyorListe      -> MutfakDurumu = 'Bekliyor' olan kartlar buraya eklenecek
      *     PnlHazirlaniyorListe  -> MutfakDurumu = 'Hazırlanıyor' olan kartlar buraya eklenecek
@@ -71,22 +75,22 @@ namespace ProjeIsletmem.Sayfalar
      * 5) ADIM ADIM KODLAMA PLANI
      * -----------------------------------------------------------------------------------------
      * ADIM 1: Sınıf içinde aktif istasyon filtresini tutan bir değişken tanımla:
-     *         string aktifIstasyon = "Tümü"; // "Tümü", "Mutfak" veya "Bar"
+     *         string aktifMutfakTipi = "Tümü"; // "Tümü", "Mutfak" veya "Bar"
      *
      * ADIM 2: MutfakKartlariniYukle() metodu yaz:
      *         - PnlBekliyorListe.Controls.Clear(), PnlHazirlaniyorListe.Controls.Clear() ve
      *           PnlHazirListe.Controls.Clear() ile örnek kartları temizle.
-     *         - SQL İpucu:
-     *           SELECT d.DetayID, d.AdisyonID, a.MasaAdi, a.SiparisNotu, d.UrunAdi, d.Adet,
-     *                  d.Istasyon, d.MutfakDurumu, d.EklenmeZamani
-     *           FROM AdisyonDetay d INNER JOIN Adisyonlar a ON d.AdisyonID = a.AdisyonID
+     *         - ⚠️ ACCESS SQL İPUCU (Access'te birden fazla INNER JOIN yapılırken parantez zorunludur!):
+     *           SELECT d.DetayID, d.AdisyonID, m.MasaAdi, a.SiparisNotu, u.UrunAdi, d.Adet,
+     *                  u.MutfakTipi, d.MutfakDurumu, d.SiparisSaati
+     *           FROM ((AdisyonDetay d INNER JOIN Adisyonlar a ON d.AdisyonID = a.AdisyonID)
+     *           INNER JOIN Masalar m ON a.MasaID = m.MasaID)
+     *           INNER JOIN Urunler u ON d.UrunID = u.UrunID
      *           WHERE a.Durum = 'Açık' AND d.MutfakDurumu IN ('Bekliyor', 'Hazırlanıyor', 'Hazır')
-     *         - Eğer aktifIstasyon != "Tümü" ise sorguya "AND d.Istasyon = @ist" ekle.
-     *         - İstersen aynı AdisyonID + Istasyon + MutfakDurumu olan satırları gruplayarak tek kartta
-     *           ("1 x Cappuccino\n2 x Dana Bonfile"), istersen her sipariş kalemini ayrı kartta gösterebilirsin
-     *           (Her kalemi ayrı kartta göstermek DetayID üzerinden UPDATE yapmayı çok kolaylaştırır!).
-     *         - Oluşturduğun UCMutfakKart'ın Dock özelliğini DockStyle.Top yapıp MutfakDurumu'na göre
-     *           ilgili sütunun listesine (PnlBekliyorListe / PnlHazirlaniyorListe / PnlHazirListe) ekle.
+     *         - Eğer aktifMutfakTipi != "Tümü" ise sorguya "AND u.MutfakTipi = @tip" ekle.
+     *         - Her sipariş kalemini ayrı bir UCMutfakKart olarak oluşturmak DetayID üzerinden UPDATE
+     *           yapmayı çok kolaylaştırır. Kartın Dock özelliğini DockStyle.Top yapıp MutfakDurumu'na göre
+     *           ilgili sütun listesine (PnlBekliyorListe / PnlHazirlaniyorListe / PnlHazirListe) ekle.
      *
      * ADIM 3: Kartın üzerindeki aksiyon butonuna tıklandığında:
      *         - Durum "Bekliyor" ise      -> Yeni durum = "Hazırlanıyor"
@@ -95,7 +99,7 @@ namespace ProjeIsletmem.Sayfalar
      *         - SQL: UPDATE AdisyonDetay SET MutfakDurumu = @yeniDurum WHERE DetayID = @id
      *         - Güncelleme sonrası MutfakKartlariniYukle() metodunu çağırarak ekranı tazele!
      *
-     * ADIM 4: BtnIstasyonFiltre_Click olayında aktifIstasyon değişkenini sırayla
+     * ADIM 4: BtnIstasyonFiltre_Click olayında aktifMutfakTipi değişkenini sırayla
      *         "Tümü" -> "Mutfak" -> "Bar" şeklinde değiştir, butonun Text'ini güncelle ve listeyi yenile.
      *
      * ADIM 5: Aşağıdaki VerileriYenile() metodunun içinden MutfakKartlariniYukle() metodunu çağır.

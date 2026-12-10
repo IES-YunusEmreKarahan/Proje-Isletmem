@@ -109,30 +109,35 @@ namespace ProjeIsletmem
         private void BtnServis_Click(object sender, EventArgs e)
         {
             SeciliButton(BtnServis);
+            SayfaServis.VerileriYenile();
             SayfaGetir(SayfaServis);
         }
 
         private void BtnHesaplar_Click(object sender, EventArgs e)
         {
             SeciliButton(BtnHesaplar);
+            SayfaHesaplar.VerileriYenile();
             SayfaGetir(SayfaHesaplar);
         }
 
         private void BtnMutfak_Click(object sender, EventArgs e)
         {
             SeciliButton(BtnMutfak);
+            SayfaMutfak.VerileriYenile();
             SayfaGetir(SayfaMutfak);
         }
 
         private void BtnYonetim_Click(object sender, EventArgs e)
         {
             SeciliButton(BtnYonetim);
+            SayfaYonetim.VerileriYenile();
             SayfaGetir(SayfaYonetim);
         }
 
         private void BtnRaporlar_Click(object sender, EventArgs e)
         {
             SeciliButton(BtnRaporlar);
+            SayfaRaporlar.VerileriYenile();
             SayfaGetir(SayfaRaporlar);
         }
     }

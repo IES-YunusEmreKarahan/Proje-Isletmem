@@ -261,10 +261,11 @@ UpgradeLog*.htm
 ServiceFabricBackup/
 *.rptproj.bak
 
-# SQL Server files
+# SQL Server & Access lock files
 *.mdf
 *.ldf
 *.ndf
+*.laccdb
 
 # Business Intelligence projects
 *.rdl.data

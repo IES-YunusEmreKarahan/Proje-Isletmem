@@ -17,29 +17,29 @@ namespace ProjeIsletmem.isletmemItems
 
         private void InitializeComponent()
         {
-            this.ısletmemPanel1 = new IsletmemPanel();
+            this.PnlSatirKart = new IsletmemPanel();
             this.BtnKalemSil = new IsletmemButton();
             this.LblKalemTutar = new IsletmemLabel();
             this.LblKalemAd = new IsletmemLabel();
-            this.ısletmemPanel1.SuspendLayout();
+            this.PnlSatirKart.SuspendLayout();
             this.SuspendLayout();
             // 
-            // ısletmemPanel1
+            // PnlSatirKart
             // 
-            this.ısletmemPanel1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(247)))), ((int)(((byte)(243)))));
-            this.ısletmemPanel1.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(235)))), ((int)(((byte)(230)))), ((int)(((byte)(224)))));
-            this.ısletmemPanel1.BorderRadius = 6;
-            this.ısletmemPanel1.BorderSize = 1;
-            this.ısletmemPanel1.Controls.Add(this.LblKalemAd);
-            this.ısletmemPanel1.Controls.Add(this.LblKalemTutar);
-            this.ısletmemPanel1.Controls.Add(this.BtnKalemSil);
-            this.ısletmemPanel1.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.ısletmemPanel1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
-            this.ısletmemPanel1.Location = new System.Drawing.Point(0, 0);
-            this.ısletmemPanel1.Name = "ısletmemPanel1";
-            this.ısletmemPanel1.Padding = new System.Windows.Forms.Padding(6, 4, 6, 4);
-            this.ısletmemPanel1.Size = new System.Drawing.Size(413, 47);
-            this.ısletmemPanel1.TabIndex = 0;
+            this.PnlSatirKart.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(247)))), ((int)(((byte)(243)))));
+            this.PnlSatirKart.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(235)))), ((int)(((byte)(230)))), ((int)(((byte)(224)))));
+            this.PnlSatirKart.BorderRadius = 6;
+            this.PnlSatirKart.BorderSize = 1;
+            this.PnlSatirKart.Controls.Add(this.LblKalemAd);
+            this.PnlSatirKart.Controls.Add(this.LblKalemTutar);
+            this.PnlSatirKart.Controls.Add(this.BtnKalemSil);
+            this.PnlSatirKart.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.PnlSatirKart.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
+            this.PnlSatirKart.Location = new System.Drawing.Point(0, 0);
+            this.PnlSatirKart.Name = "PnlSatirKart";
+            this.PnlSatirKart.Padding = new System.Windows.Forms.Padding(6, 4, 6, 4);
+            this.PnlSatirKart.Size = new System.Drawing.Size(413, 47);
+            this.PnlSatirKart.TabIndex = 0;
             // 
             // BtnKalemSil
             // 
@@ -95,19 +95,19 @@ namespace ProjeIsletmem.isletmemItems
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(247)))), ((int)(((byte)(243)))));
-            this.Controls.Add(this.ısletmemPanel1);
+            this.Controls.Add(this.PnlSatirKart);
             this.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.Name = "UCAdisyonSatir";
             this.Size = new System.Drawing.Size(413, 47);
-            this.ısletmemPanel1.ResumeLayout(false);
-            this.ısletmemPanel1.PerformLayout();
+            this.PnlSatirKart.ResumeLayout(false);
+            this.PnlSatirKart.PerformLayout();
             this.ResumeLayout(false);
 
         }
 
         #endregion
 
-        private IsletmemPanel ısletmemPanel1;
+        private IsletmemPanel PnlSatirKart;
         private IsletmemButton BtnKalemSil;
         private IsletmemLabel LblKalemTutar;
         private IsletmemLabel LblKalemAd;

@@ -26,13 +26,18 @@ namespace ProjeIsletmem.Sayfalar
      * ve son kasa hareketlerini özetler.
      *
      * -----------------------------------------------------------------------------------------
-     * 2) KULLANACAĞIN ACCESS TABLOLARI VE SÜTUNLARI
+     * 2) KULLANACAĞIN ACCESS TABLOLARI VE BİREBİR SÜTUN ADLARI (IsletmemDB.accdb)
      * -----------------------------------------------------------------------------------------
      * - Adisyonlar Tablosu:
-     *     AdisyonID, MasaAdi, KapanisZamani, AraToplam, IndirimTutari, ToplamTutar,
-     *     OdemeTipi ("Nakit", "Kart", "Cari", "İkram", "İptal"), Durum ("Kapalı", "İptal")
+     *     AdisyonID, MasaID, MusteriID, Mekan, AcilisZamani, KapanisZamani, SiparisNotu,
+     *     AraToplam, IndirimTutari, OdemeTipi ("Nakit", "Kart", "Cari", "İkram", "İptal"),
+     *     Durum ("Açık", "Kapalı", "İptal"), ToplamTutar
+     * - Masalar Tablosu (MasaID üzerinden MasaAdi almak için):
+     *     MasaID, MasaAdi
      * - AdisyonDetay Tablosu (Ürün satış adetleri ve tutarları için):
-     *     AdisyonID, UrunAdi, Adet, BirimFiyat
+     *     DetayID, AdisyonID, UrunID, Adet, BirimFiyat
+     * - Urunler Tablosu (UrunID üzerinden UrunAdi almak için):
+     *     UrunID, UrunAdi
      *
      * -----------------------------------------------------------------------------------------
      * 3) TASARIMDA YAPACAĞIN DÜZENLEMELER VE LEGO PARÇALARI
@@ -64,8 +69,8 @@ namespace ProjeIsletmem.Sayfalar
      * - 5 Özet Kart Etiketi:
      *     LblNetSatis            -> Net satış tutarı (Nakit + Kart + Cari kapanan toplamı)
      *     LblKapananHesap        -> Kapanan hesap sayısı
-     *     LblIade                -> İptal edilen adisyonların toplam tutarı (İstersen LblIadeBaslik.Text = "İptal" yap)
-     *     LblIndirimIkram        -> Toplam İndirimTutari + İkram edilen adisyonların AraToplam'ı
+     *     LblIade                -> İptal edilen adisyonların AraToplam tutarı (LblIadeBaslik.Text = "İptal" yapabilirsin)
+     *     LblIndirimIkram        -> Toplam IndirimTutari + İkram edilen adisyonların AraToplam'ı
      *     LblOrtalamaHesap       -> Net Satış / Kapanan Hesap Sayısı (Sıfıra bölünme kontrolü yap!)
      * - Tahsilat Kırılımı Etiketleri (Hazır sabit etiketler, sadece .Text değişecek):
      *     LblTahsilatNakitTutar  -> Nakit tahsilat toplamı
@@ -83,7 +88,7 @@ namespace ProjeIsletmem.Sayfalar
      *         ve OleDb parametresi olarak gönder.
      *
      * ADIM 2: OzetVeTahsilatHesapla() metodu yaz:
-     *         - Seçili tarih aralığındaki Adisyonlar kayıtlarını çek.
+     *         - Seçili tarih aralığındaki (KapanisZamani BETWEEN @bas AND @bit) Adisyonlar kayıtlarını çek.
      *         - Nakit, Kart, Cari toplamlarını hesaplayıp LblTahsilatNakitTutar, LblTahsilatKartTutar,
      *           LblTahsilatCariTutar etiketlerine yazdır.
      *         - Net satış, Kapanan hesap adedi, İptal tutarı, İndirim/İkram toplamı ve Ortalama hesap
@@ -91,17 +96,23 @@ namespace ProjeIsletmem.Sayfalar
      *
      * ADIM 3: UrunSatislariniListele() metodu yaz:
      *         - PnlUrunSatisListe.Controls.Clear() yap.
-     *         - SQL İpucu:
-     *           SELECT d.UrunAdi, SUM(d.Adet) AS ToplamAdet, SUM(d.Adet * d.BirimFiyat) AS ToplamTutar
-     *           FROM AdisyonDetay d INNER JOIN Adisyonlar a ON d.AdisyonID = a.AdisyonID
+     *         - ⚠️ ACCESS SQL İPUCU (Access'te 3 tablo INNER JOIN yapılırken ilk JOIN parantez içine alınmalıdır!):
+     *           SELECT u.UrunAdi, SUM(d.Adet) AS ToplamAdet, SUM(d.Adet * d.BirimFiyat) AS ToplamTutar
+     *           FROM (AdisyonDetay d INNER JOIN Adisyonlar a ON d.AdisyonID = a.AdisyonID)
+     *           INNER JOIN Urunler u ON d.UrunID = u.UrunID
      *           WHERE a.Durum = 'Kapalı' AND a.KapanisZamani BETWEEN @bas AND @bit
-     *           GROUP BY d.UrunAdi ORDER BY SUM(d.Adet) DESC
+     *           GROUP BY u.UrunAdi ORDER BY SUM(d.Adet) DESC
      *         - Gelen her ürün için satır oluşturup PnlUrunSatisListe'ye ekle.
      *
      * ADIM 4: KasaHareketleriniListele() metodu yaz:
      *         - PnlKasaListe.Controls.Clear() yap.
-     *         - Seçili tarih aralığında Durum = 'Kapalı' ve OdemeTipi IN ('Nakit', 'Kart') olan
-     *           adisyonları KapanisZamani DESC sırasıyla çekip PnlKasaListe'ye satır olarak ekle.
+     *         - SQL:
+     *           SELECT a.OdemeTipi, a.ToplamTutar, a.KapanisZamani, m.MasaAdi
+     *           FROM Adisyonlar a INNER JOIN Masalar m ON a.MasaID = m.MasaID
+     *           WHERE a.Durum = 'Kapalı' AND a.OdemeTipi IN ('Nakit', 'Kart')
+     *             AND a.KapanisZamani BETWEEN @bas AND @bit
+     *           ORDER BY a.KapanisZamani DESC
+     *         - Gelen her kaydı PnlKasaListe'ye satır olarak ekle.
      *
      * ADIM 5: BtnTarihUygula_Click olayında ve aşağıdaki VerileriYenile() metodunda bu 3 metodu çağır.
      * ========================================================================================= */
