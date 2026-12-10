@@ -85,6 +85,7 @@
             this.LblSiparisNotuBaslik = new System.Windows.Forms.Label();
             this.PicSiparisNotu = new FontAwesome.Sharp.IconPictureBox();
             this.PnlAdisyonKalemleri = new System.Windows.Forms.Panel();
+            this.FlpAdisyonKalemleri = new System.Windows.Forms.FlowLayoutPanel();
             this.PnlSeciliMasaBilgi = new System.Windows.Forms.Panel();
             this.PnlSeciliMasaSag = new System.Windows.Forms.Panel();
             this.LblAdisyonDurum = new IsletmemLabel();
@@ -148,7 +149,6 @@
             this.PnlMasalarBaslik = new System.Windows.Forms.Panel();
             this.LblMasalarBaslik = new System.Windows.Forms.Label();
             this.LblToplamMasaSayisi = new IsletmemLabel();
-            this.FlpAdisyonKalemleri = new System.Windows.Forms.FlowLayoutPanel();
             this.PnlSayfaBaslik.SuspendLayout();
             this.TlpOzetKartlar.SuspendLayout();
             this.PnlKartAcikHesap.SuspendLayout();
@@ -253,9 +253,8 @@
             this.LblSayfaAciklama.Location = new System.Drawing.Point(37, 57);
             this.LblSayfaAciklama.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.LblSayfaAciklama.Name = "LblSayfaAciklama";
-            this.LblSayfaAciklama.Size = new System.Drawing.Size(335, 19);
+            this.LblSayfaAciklama.Size = new System.Drawing.Size(0, 19);
             this.LblSayfaAciklama.TabIndex = 2;
-            this.LblSayfaAciklama.Text = "İyi bir servis, her detayın yerli yerinde olması ile başlar";
             // 
             // TlpOzetKartlar
             // 
@@ -1040,6 +1039,17 @@
             this.PnlAdisyonKalemleri.Name = "PnlAdisyonKalemleri";
             this.PnlAdisyonKalemleri.Size = new System.Drawing.Size(348, 160);
             this.PnlAdisyonKalemleri.TabIndex = 10;
+            // 
+            // FlpAdisyonKalemleri
+            // 
+            this.FlpAdisyonKalemleri.AutoScroll = true;
+            this.FlpAdisyonKalemleri.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.FlpAdisyonKalemleri.FlowDirection = System.Windows.Forms.FlowDirection.TopDown;
+            this.FlpAdisyonKalemleri.Location = new System.Drawing.Point(0, 0);
+            this.FlpAdisyonKalemleri.Name = "FlpAdisyonKalemleri";
+            this.FlpAdisyonKalemleri.Size = new System.Drawing.Size(348, 160);
+            this.FlpAdisyonKalemleri.TabIndex = 0;
+            this.FlpAdisyonKalemleri.WrapContents = false;
             // 
             // PnlSeciliMasaBilgi
             // 
@@ -1945,17 +1955,6 @@
             this.LblToplamMasaSayisi.TabIndex = 4;
             this.LblToplamMasaSayisi.Text = "12";
             this.LblToplamMasaSayisi.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            // 
-            // FlpAdisyonKalemleri
-            // 
-            this.FlpAdisyonKalemleri.AutoScroll = true;
-            this.FlpAdisyonKalemleri.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.FlpAdisyonKalemleri.FlowDirection = System.Windows.Forms.FlowDirection.TopDown;
-            this.FlpAdisyonKalemleri.Location = new System.Drawing.Point(0, 0);
-            this.FlpAdisyonKalemleri.Name = "FlpAdisyonKalemleri";
-            this.FlpAdisyonKalemleri.Size = new System.Drawing.Size(348, 160);
-            this.FlpAdisyonKalemleri.TabIndex = 0;
-            this.FlpAdisyonKalemleri.WrapContents = false;
             // 
             // UCServis
             // 
