@@ -54,21 +54,20 @@ namespace ProjeIsletmem.isletmemItems
             this.PnlOrnekUrunKart.Dock = System.Windows.Forms.DockStyle.Fill;
             this.PnlOrnekUrunKart.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
             this.PnlOrnekUrunKart.Location = new System.Drawing.Point(0, 0);
-            this.PnlOrnekUrunKart.Margin = new System.Windows.Forms.Padding(16, 12, 0, 0);
+            this.PnlOrnekUrunKart.Margin = new System.Windows.Forms.Padding(0);
             this.PnlOrnekUrunKart.Name = "PnlOrnekUrunKart";
-            this.PnlOrnekUrunKart.Padding = new System.Windows.Forms.Padding(9);
-            this.PnlOrnekUrunKart.Size = new System.Drawing.Size(524, 177);
-            this.PnlOrnekUrunKart.TabIndex = 8;
+            this.PnlOrnekUrunKart.Padding = new System.Windows.Forms.Padding(7);
+            this.PnlOrnekUrunKart.Size = new System.Drawing.Size(295, 117);
+            this.PnlOrnekUrunKart.TabIndex = 7;
             // 
             // PnlOrnekUrunAlt
             // 
             this.PnlOrnekUrunAlt.Controls.Add(this.BtnUrunEkle);
             this.PnlOrnekUrunAlt.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.PnlOrnekUrunAlt.Location = new System.Drawing.Point(9, 103);
-            this.PnlOrnekUrunAlt.Margin = new System.Windows.Forms.Padding(4);
+            this.PnlOrnekUrunAlt.Location = new System.Drawing.Point(7, 83);
             this.PnlOrnekUrunAlt.Name = "PnlOrnekUrunAlt";
-            this.PnlOrnekUrunAlt.Padding = new System.Windows.Forms.Padding(3, 0, 13, 2);
-            this.PnlOrnekUrunAlt.Size = new System.Drawing.Size(506, 65);
+            this.PnlOrnekUrunAlt.Padding = new System.Windows.Forms.Padding(2, 0, 10, 2);
+            this.PnlOrnekUrunAlt.Size = new System.Drawing.Size(281, 27);
             this.PnlOrnekUrunAlt.TabIndex = 12;
             // 
             // BtnUrunEkle
@@ -87,11 +86,11 @@ namespace ProjeIsletmem.isletmemItems
             this.BtnUrunEkle.IconColor = System.Drawing.Color.FromArgb(((int)(((byte)(47)))), ((int)(((byte)(62)))), ((int)(((byte)(51)))));
             this.BtnUrunEkle.IconFont = FontAwesome.Sharp.IconFont.Auto;
             this.BtnUrunEkle.IconSize = 20;
-            this.BtnUrunEkle.Location = new System.Drawing.Point(443, 0);
-            this.BtnUrunEkle.Margin = new System.Windows.Forms.Padding(13, 0, 0, 0);
+            this.BtnUrunEkle.Location = new System.Drawing.Point(247, 0);
+            this.BtnUrunEkle.Margin = new System.Windows.Forms.Padding(10, 0, 0, 0);
             this.BtnUrunEkle.Name = "BtnUrunEkle";
-            this.BtnUrunEkle.Padding = new System.Windows.Forms.Padding(0, 11, 0, 0);
-            this.BtnUrunEkle.Size = new System.Drawing.Size(50, 63);
+            this.BtnUrunEkle.Padding = new System.Windows.Forms.Padding(0, 9, 0, 0);
+            this.BtnUrunEkle.Size = new System.Drawing.Size(24, 25);
             this.BtnUrunEkle.TabIndex = 1;
             this.BtnUrunEkle.UseVisualStyleBackColor = false;
             // 
@@ -100,10 +99,9 @@ namespace ProjeIsletmem.isletmemItems
             this.PnlOrnekUrunFiyatSatir.Controls.Add(this.PnlOrnekUrunFiyat);
             this.PnlOrnekUrunFiyatSatir.Controls.Add(this.PnlOrnekUrunBosluk);
             this.PnlOrnekUrunFiyatSatir.Dock = System.Windows.Forms.DockStyle.Top;
-            this.PnlOrnekUrunFiyatSatir.Location = new System.Drawing.Point(9, 78);
-            this.PnlOrnekUrunFiyatSatir.Margin = new System.Windows.Forms.Padding(4);
+            this.PnlOrnekUrunFiyatSatir.Location = new System.Drawing.Point(7, 63);
             this.PnlOrnekUrunFiyatSatir.Name = "PnlOrnekUrunFiyatSatir";
-            this.PnlOrnekUrunFiyatSatir.Size = new System.Drawing.Size(506, 25);
+            this.PnlOrnekUrunFiyatSatir.Size = new System.Drawing.Size(281, 20);
             this.PnlOrnekUrunFiyatSatir.TabIndex = 11;
             // 
             // PnlOrnekUrunFiyat
@@ -112,10 +110,9 @@ namespace ProjeIsletmem.isletmemItems
             this.PnlOrnekUrunFiyat.Controls.Add(this.LblOrnekUrunFiyat);
             this.PnlOrnekUrunFiyat.Dock = System.Windows.Forms.DockStyle.Left;
             this.PnlOrnekUrunFiyat.Location = new System.Drawing.Point(0, 0);
-            this.PnlOrnekUrunFiyat.Margin = new System.Windows.Forms.Padding(4);
             this.PnlOrnekUrunFiyat.Name = "PnlOrnekUrunFiyat";
-            this.PnlOrnekUrunFiyat.Padding = new System.Windows.Forms.Padding(0, 5, 0, 0);
-            this.PnlOrnekUrunFiyat.Size = new System.Drawing.Size(60, 25);
+            this.PnlOrnekUrunFiyat.Padding = new System.Windows.Forms.Padding(0, 4, 0, 0);
+            this.PnlOrnekUrunFiyat.Size = new System.Drawing.Size(46, 20);
             this.PnlOrnekUrunFiyat.TabIndex = 1;
             // 
             // LblOrnekUrunFiyat
@@ -123,10 +120,10 @@ namespace ProjeIsletmem.isletmemItems
             this.LblOrnekUrunFiyat.AutoSize = true;
             this.LblOrnekUrunFiyat.Dock = System.Windows.Forms.DockStyle.Left;
             this.LblOrnekUrunFiyat.Font = new System.Drawing.Font("Segoe UI Variable Display Semib", 8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
-            this.LblOrnekUrunFiyat.Location = new System.Drawing.Point(0, 5);
-            this.LblOrnekUrunFiyat.Margin = new System.Windows.Forms.Padding(13, 0, 4, 0);
+            this.LblOrnekUrunFiyat.Location = new System.Drawing.Point(0, 4);
+            this.LblOrnekUrunFiyat.Margin = new System.Windows.Forms.Padding(10, 0, 3, 0);
             this.LblOrnekUrunFiyat.Name = "LblOrnekUrunFiyat";
-            this.LblOrnekUrunFiyat.Size = new System.Drawing.Size(60, 19);
+            this.LblOrnekUrunFiyat.Size = new System.Drawing.Size(46, 15);
             this.LblOrnekUrunFiyat.TabIndex = 4;
             this.LblOrnekUrunFiyat.Text = "₺420,00";
             this.LblOrnekUrunFiyat.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
@@ -136,10 +133,9 @@ namespace ProjeIsletmem.isletmemItems
             this.PnlOrnekUrunBosluk.AutoSize = true;
             this.PnlOrnekUrunBosluk.Dock = System.Windows.Forms.DockStyle.Left;
             this.PnlOrnekUrunBosluk.Location = new System.Drawing.Point(0, 0);
-            this.PnlOrnekUrunBosluk.Margin = new System.Windows.Forms.Padding(4);
             this.PnlOrnekUrunBosluk.Name = "PnlOrnekUrunBosluk";
             this.PnlOrnekUrunBosluk.Padding = new System.Windows.Forms.Padding(0, 2, 0, 0);
-            this.PnlOrnekUrunBosluk.Size = new System.Drawing.Size(0, 25);
+            this.PnlOrnekUrunBosluk.Size = new System.Drawing.Size(0, 20);
             this.PnlOrnekUrunBosluk.TabIndex = 0;
             // 
             // PnlOrnekUrunOrta
@@ -147,10 +143,9 @@ namespace ProjeIsletmem.isletmemItems
             this.PnlOrnekUrunOrta.Controls.Add(this.PnlOrnekUrunAciklama);
             this.PnlOrnekUrunOrta.Controls.Add(this.PnlOrnekUrunAd);
             this.PnlOrnekUrunOrta.Dock = System.Windows.Forms.DockStyle.Top;
-            this.PnlOrnekUrunOrta.Location = new System.Drawing.Point(9, 53);
-            this.PnlOrnekUrunOrta.Margin = new System.Windows.Forms.Padding(4);
+            this.PnlOrnekUrunOrta.Location = new System.Drawing.Point(7, 43);
             this.PnlOrnekUrunOrta.Name = "PnlOrnekUrunOrta";
-            this.PnlOrnekUrunOrta.Size = new System.Drawing.Size(506, 25);
+            this.PnlOrnekUrunOrta.Size = new System.Drawing.Size(281, 20);
             this.PnlOrnekUrunOrta.TabIndex = 10;
             // 
             // PnlOrnekUrunAciklama
@@ -158,11 +153,10 @@ namespace ProjeIsletmem.isletmemItems
             this.PnlOrnekUrunAciklama.AutoSize = true;
             this.PnlOrnekUrunAciklama.Controls.Add(this.LblOrnekUrunAciklama);
             this.PnlOrnekUrunAciklama.Dock = System.Windows.Forms.DockStyle.Left;
-            this.PnlOrnekUrunAciklama.Location = new System.Drawing.Point(61, 0);
-            this.PnlOrnekUrunAciklama.Margin = new System.Windows.Forms.Padding(4);
+            this.PnlOrnekUrunAciklama.Location = new System.Drawing.Point(49, 0);
             this.PnlOrnekUrunAciklama.Name = "PnlOrnekUrunAciklama";
-            this.PnlOrnekUrunAciklama.Padding = new System.Windows.Forms.Padding(7, 5, 0, 0);
-            this.PnlOrnekUrunAciklama.Size = new System.Drawing.Size(176, 25);
+            this.PnlOrnekUrunAciklama.Padding = new System.Windows.Forms.Padding(5, 4, 0, 0);
+            this.PnlOrnekUrunAciklama.Size = new System.Drawing.Size(149, 20);
             this.PnlOrnekUrunAciklama.TabIndex = 1;
             // 
             // LblOrnekUrunAciklama
@@ -170,10 +164,10 @@ namespace ProjeIsletmem.isletmemItems
             this.LblOrnekUrunAciklama.AutoSize = true;
             this.LblOrnekUrunAciklama.Dock = System.Windows.Forms.DockStyle.Left;
             this.LblOrnekUrunAciklama.Font = new System.Drawing.Font("Segoe UI Variable Display Semib", 7F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
-            this.LblOrnekUrunAciklama.Location = new System.Drawing.Point(7, 5);
-            this.LblOrnekUrunAciklama.Margin = new System.Windows.Forms.Padding(13, 0, 4, 0);
+            this.LblOrnekUrunAciklama.Location = new System.Drawing.Point(5, 4);
+            this.LblOrnekUrunAciklama.Margin = new System.Windows.Forms.Padding(10, 0, 3, 0);
             this.LblOrnekUrunAciklama.Name = "LblOrnekUrunAciklama";
-            this.LblOrnekUrunAciklama.Size = new System.Drawing.Size(169, 16);
+            this.LblOrnekUrunAciklama.Size = new System.Drawing.Size(144, 14);
             this.LblOrnekUrunAciklama.TabIndex = 4;
             this.LblOrnekUrunAciklama.Text = "Domates, Fesleğen, Zeytinyağı\r\n";
             this.LblOrnekUrunAciklama.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
@@ -184,10 +178,9 @@ namespace ProjeIsletmem.isletmemItems
             this.PnlOrnekUrunAd.Controls.Add(this.LblUrunAd);
             this.PnlOrnekUrunAd.Dock = System.Windows.Forms.DockStyle.Left;
             this.PnlOrnekUrunAd.Location = new System.Drawing.Point(0, 0);
-            this.PnlOrnekUrunAd.Margin = new System.Windows.Forms.Padding(4);
             this.PnlOrnekUrunAd.Name = "PnlOrnekUrunAd";
             this.PnlOrnekUrunAd.Padding = new System.Windows.Forms.Padding(0, 2, 0, 0);
-            this.PnlOrnekUrunAd.Size = new System.Drawing.Size(61, 25);
+            this.PnlOrnekUrunAd.Size = new System.Drawing.Size(49, 20);
             this.PnlOrnekUrunAd.TabIndex = 0;
             // 
             // LblUrunAd
@@ -196,9 +189,9 @@ namespace ProjeIsletmem.isletmemItems
             this.LblUrunAd.Dock = System.Windows.Forms.DockStyle.Left;
             this.LblUrunAd.Font = new System.Drawing.Font("Segoe UI Variable Display", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
             this.LblUrunAd.Location = new System.Drawing.Point(0, 2);
-            this.LblUrunAd.Margin = new System.Windows.Forms.Padding(13, 0, 4, 0);
+            this.LblUrunAd.Margin = new System.Windows.Forms.Padding(10, 0, 3, 0);
             this.LblUrunAd.Name = "LblUrunAd";
-            this.LblUrunAd.Size = new System.Drawing.Size(61, 20);
+            this.LblUrunAd.Size = new System.Drawing.Size(49, 16);
             this.LblUrunAd.TabIndex = 4;
             this.LblUrunAd.Text = "Burrata";
             this.LblUrunAd.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
@@ -207,10 +200,9 @@ namespace ProjeIsletmem.isletmemItems
             // 
             this.PnlOrnekUrunUst.Controls.Add(this.PicOrnekUrunIkon);
             this.PnlOrnekUrunUst.Dock = System.Windows.Forms.DockStyle.Top;
-            this.PnlOrnekUrunUst.Location = new System.Drawing.Point(9, 9);
-            this.PnlOrnekUrunUst.Margin = new System.Windows.Forms.Padding(4);
+            this.PnlOrnekUrunUst.Location = new System.Drawing.Point(7, 7);
             this.PnlOrnekUrunUst.Name = "PnlOrnekUrunUst";
-            this.PnlOrnekUrunUst.Size = new System.Drawing.Size(506, 44);
+            this.PnlOrnekUrunUst.Size = new System.Drawing.Size(281, 36);
             this.PnlOrnekUrunUst.TabIndex = 9;
             // 
             // PicOrnekUrunIkon
@@ -220,23 +212,23 @@ namespace ProjeIsletmem.isletmemItems
             this.PicOrnekUrunIkon.IconChar = FontAwesome.Sharp.IconChar.Leaf;
             this.PicOrnekUrunIkon.IconColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
             this.PicOrnekUrunIkon.IconFont = FontAwesome.Sharp.IconFont.Auto;
-            this.PicOrnekUrunIkon.IconSize = 37;
-            this.PicOrnekUrunIkon.Location = new System.Drawing.Point(4, 4);
+            this.PicOrnekUrunIkon.IconSize = 30;
+            this.PicOrnekUrunIkon.Location = new System.Drawing.Point(3, 3);
             this.PicOrnekUrunIkon.Margin = new System.Windows.Forms.Padding(0);
             this.PicOrnekUrunIkon.Name = "PicOrnekUrunIkon";
-            this.PicOrnekUrunIkon.Size = new System.Drawing.Size(40, 37);
+            this.PicOrnekUrunIkon.Size = new System.Drawing.Size(30, 30);
             this.PicOrnekUrunIkon.TabIndex = 7;
             this.PicOrnekUrunIkon.TabStop = false;
             // 
             // UCUrunKart
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(247)))), ((int)(((byte)(243)))));
             this.Controls.Add(this.PnlOrnekUrunKart);
-            this.Margin = new System.Windows.Forms.Padding(4);
+            this.Margin = new System.Windows.Forms.Padding(12, 10, 0, 0);
             this.Name = "UCUrunKart";
-            this.Size = new System.Drawing.Size(524, 177);
+            this.Size = new System.Drawing.Size(295, 117);
             this.PnlOrnekUrunKart.ResumeLayout(false);
             this.PnlOrnekUrunAlt.ResumeLayout(false);
             this.PnlOrnekUrunFiyatSatir.ResumeLayout(false);

@@ -69,6 +69,52 @@ namespace ProjeIsletmem.Sayfalar
             BtnIkram.Click += BtnIkram_Click;
             BtnAdisyonIptal.Click += BtnAdisyonIptal_Click;
             BtnHesabiKapat.Click += BtnHesabiKapat_Click;
+
+            // Adisyon satırlarının genişliğini pencere boyutuna göre güncel tut
+            FlpAdisyonKalemleri.SizeChanged += (s, e) => AdisyonSatirGenislikleriniGuncelle();
+        }
+
+        private void KontrolleriTemizle(Control kapsayici)
+        {
+            if (kapsayici.Controls.Count == 0) return;
+
+            Control[] eskiler = new Control[kapsayici.Controls.Count];
+            kapsayici.Controls.CopyTo(eskiler, 0);
+            kapsayici.Controls.Clear();
+
+            Action temizle = () =>
+            {
+                foreach (Control c in eskiler)
+                {
+                    if (!c.IsDisposed)
+                        c.Dispose();
+                }
+            };
+
+            if (this.IsHandleCreated)
+                this.BeginInvoke(temizle);
+            else
+                temizle();
+        }
+
+        private int AdisyonSatirGenisligiHesapla()
+        {
+            return Math.Max(180, FlpAdisyonKalemleri.ClientSize.Width - 20);
+        }
+
+        private void AdisyonSatirGenislikleriniGuncelle()
+        {
+            if (FlpAdisyonKalemleri == null || FlpAdisyonKalemleri.Controls.Count == 0)
+                return;
+
+            int yeniGenislik = AdisyonSatirGenisligiHesapla();
+            FlpAdisyonKalemleri.SuspendLayout();
+            foreach (Control c in FlpAdisyonKalemleri.Controls)
+            {
+                if (c is UCAdisyonSatir)
+                    c.Width = yeniGenislik;
+            }
+            FlpAdisyonKalemleri.ResumeLayout();
         }
 
         private void TxtMenuArama_Click(object sender, EventArgs e)
@@ -151,7 +197,7 @@ namespace ProjeIsletmem.Sayfalar
         private void MasalariYukle()
         {
             FlpMasalar.SuspendLayout();
-            FlpMasalar.Controls.Clear();
+            KontrolleriTemizle(FlpMasalar);
 
             DataTable dt;
             if (aktifMekanFiltre == "Tümü")
@@ -238,7 +284,7 @@ namespace ProjeIsletmem.Sayfalar
         private void UrunleriYukle()
         {
             FlpMenuUrunler.SuspendLayout();
-            FlpMenuUrunler.Controls.Clear();
+            KontrolleriTemizle(FlpMenuUrunler);
 
             string sql = @"SELECT u.UrunID, u.UrunAdi, u.Aciklama, u.Kategori, u.Fiyat, s.StokDurum
                            FROM Urunler u LEFT JOIN Stoklar s ON u.StokID = s.StokID
@@ -290,7 +336,8 @@ namespace ProjeIsletmem.Sayfalar
             LblSeciliMasaBolge.Text = seciliMasaMekan;
             LblSeciliMasaKapasite.Text = $"{seciliMasaKapasite} Kişilik";
 
-            FlpAdisyonKalemleri.Controls.Clear();
+            FlpAdisyonKalemleri.SuspendLayout();
+            KontrolleriTemizle(FlpAdisyonKalemleri);
 
             DataTable dtAdisyon = Veritabani.VeriGetir(
                 "SELECT * FROM Adisyonlar WHERE MasaID = @p1 AND Durum = 'Açık'",
@@ -298,6 +345,7 @@ namespace ProjeIsletmem.Sayfalar
 
             if (dtAdisyon.Rows.Count == 0)
             {
+                FlpAdisyonKalemleri.ResumeLayout();
                 aktifAdisyonId = 0;
                 LblAdisyonDurum.Text = "Yeni Sipariş";
                 TxtSiparisNotu.Text = "";
@@ -323,7 +371,7 @@ namespace ProjeIsletmem.Sayfalar
                   WHERE d.AdisyonID = @p1 ORDER BY d.DetayID",
                 new OleDbParameter("@p1", aktifAdisyonId));
 
-            int satirGenislik = Math.Max(260, FlpAdisyonKalemleri.ClientSize.Width - 25);
+            int satirGenislik = AdisyonSatirGenisligiHesapla();
 
             foreach (DataRow d in dtDetay.Rows)
             {
@@ -340,6 +388,8 @@ namespace ProjeIsletmem.Sayfalar
 
                 FlpAdisyonKalemleri.Controls.Add(satir);
             }
+
+            FlpAdisyonKalemleri.ResumeLayout();
         }
 
         private void UrunSepeteEkle(int urunId, decimal fiyat)

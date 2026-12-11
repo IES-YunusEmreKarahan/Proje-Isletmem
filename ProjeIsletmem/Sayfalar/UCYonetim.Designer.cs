@@ -340,7 +340,7 @@
             this.PnlOrnekDuzenle.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
             this.PnlOrnekDuzenle.Controls.Add(this.BtnOrnekDuzenle);
             this.PnlOrnekDuzenle.Dock = System.Windows.Forms.DockStyle.Right;
-            this.PnlOrnekDuzenle.Location = new System.Drawing.Point(14, 12);
+            this.PnlOrnekDuzenle.Location = new System.Drawing.Point(9, 12);
             this.PnlOrnekDuzenle.Name = "PnlOrnekDuzenle";
             this.PnlOrnekDuzenle.Padding = new System.Windows.Forms.Padding(0, 10, 5, 10);
             this.PnlOrnekDuzenle.Size = new System.Drawing.Size(75, 54);
@@ -380,7 +380,7 @@
             this.PnlOrnekSatirBilgi.Dock = System.Windows.Forms.DockStyle.Fill;
             this.PnlOrnekSatirBilgi.Location = new System.Drawing.Point(3, 3);
             this.PnlOrnekSatirBilgi.Name = "PnlOrnekSatirBilgi";
-            this.PnlOrnekSatirBilgi.Size = new System.Drawing.Size(722, 78);
+            this.PnlOrnekSatirBilgi.Size = new System.Drawing.Size(797, 78);
             this.PnlOrnekSatirBilgi.TabIndex = 1;
             // 
             // PnlOrnekSatirAlt
@@ -392,7 +392,7 @@
             this.PnlOrnekSatirAlt.Location = new System.Drawing.Point(0, 44);
             this.PnlOrnekSatirAlt.Name = "PnlOrnekSatirAlt";
             this.PnlOrnekSatirAlt.Padding = new System.Windows.Forms.Padding(5, 5, 0, 0);
-            this.PnlOrnekSatirAlt.Size = new System.Drawing.Size(722, 22);
+            this.PnlOrnekSatirAlt.Size = new System.Drawing.Size(797, 22);
             this.PnlOrnekSatirAlt.TabIndex = 14;
             // 
             // LblOrnekSatirAltBilgi
@@ -405,7 +405,7 @@
             this.LblOrnekSatirAltBilgi.Margin = new System.Windows.Forms.Padding(0);
             this.LblOrnekSatirAltBilgi.Name = "LblOrnekSatirAltBilgi";
             this.LblOrnekSatirAltBilgi.Padding = new System.Windows.Forms.Padding(5, 0, 0, 5);
-            this.LblOrnekSatirAltBilgi.Size = new System.Drawing.Size(145, 17);
+            this.LblOrnekSatirAltBilgi.Size = new System.Drawing.Size(141, 17);
             this.LblOrnekSatirAltBilgi.TabIndex = 11;
             this.LblOrnekSatirAltBilgi.Text = "Domates, Fesleğen, Zeytinyağı";
             // 
@@ -418,7 +418,7 @@
             this.PnlOrnekSatirOrta.Location = new System.Drawing.Point(0, 22);
             this.PnlOrnekSatirOrta.Name = "PnlOrnekSatirOrta";
             this.PnlOrnekSatirOrta.Padding = new System.Windows.Forms.Padding(5, 5, 0, 0);
-            this.PnlOrnekSatirOrta.Size = new System.Drawing.Size(722, 22);
+            this.PnlOrnekSatirOrta.Size = new System.Drawing.Size(797, 22);
             this.PnlOrnekSatirOrta.TabIndex = 13;
             // 
             // LblOrnekSatirDetay
@@ -444,7 +444,7 @@
             this.PnlOrnekSatirUst.Location = new System.Drawing.Point(0, 0);
             this.PnlOrnekSatirUst.Name = "PnlOrnekSatirUst";
             this.PnlOrnekSatirUst.Padding = new System.Windows.Forms.Padding(5, 5, 0, 0);
-            this.PnlOrnekSatirUst.Size = new System.Drawing.Size(722, 22);
+            this.PnlOrnekSatirUst.Size = new System.Drawing.Size(797, 22);
             this.PnlOrnekSatirUst.TabIndex = 12;
             // 
             // LblOrnekSatirBaslik

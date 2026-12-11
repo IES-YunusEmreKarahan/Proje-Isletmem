@@ -37,8 +37,8 @@ namespace ProjeIsletmem.isletmemItems
             this.PnlSatirKart.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
             this.PnlSatirKart.Location = new System.Drawing.Point(0, 0);
             this.PnlSatirKart.Name = "PnlSatirKart";
-            this.PnlSatirKart.Padding = new System.Windows.Forms.Padding(6, 4, 6, 4);
-            this.PnlSatirKart.Size = new System.Drawing.Size(413, 47);
+            this.PnlSatirKart.Padding = new System.Windows.Forms.Padding(6, 3, 6, 3);
+            this.PnlSatirKart.Size = new System.Drawing.Size(236, 36);
             this.PnlSatirKart.TabIndex = 0;
             // 
             // BtnKalemSil
@@ -50,13 +50,13 @@ namespace ProjeIsletmem.isletmemItems
             this.BtnKalemSil.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.BtnKalemSil.ForeColor = System.Drawing.Color.Transparent;
             this.BtnKalemSil.IconChar = FontAwesome.Sharp.IconChar.TrashAlt;
-            this.BtnKalemSil.IconColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(64)))), ((int)(((byte)(0)))));
+            this.BtnKalemSil.IconColor = System.Drawing.Color.FromArgb(((int)(((byte)(47)))), ((int)(((byte)(62)))), ((int)(((byte)(51)))));
             this.BtnKalemSil.IconFont = FontAwesome.Sharp.IconFont.Auto;
-            this.BtnKalemSil.IconSize = 36;
-            this.BtnKalemSil.Location = new System.Drawing.Point(364, 4);
+            this.BtnKalemSil.IconSize = 16;
+            this.BtnKalemSil.Location = new System.Drawing.Point(204, 3);
             this.BtnKalemSil.Name = "BtnKalemSil";
-            this.BtnKalemSil.Padding = new System.Windows.Forms.Padding(5, 4, 0, 0);
-            this.BtnKalemSil.Size = new System.Drawing.Size(43, 39);
+            this.BtnKalemSil.Padding = new System.Windows.Forms.Padding(0, 2, 0, 0);
+            this.BtnKalemSil.Size = new System.Drawing.Size(26, 30);
             this.BtnKalemSil.TabIndex = 0;
             this.BtnKalemSil.UseVisualStyleBackColor = false;
             // 
@@ -65,40 +65,42 @@ namespace ProjeIsletmem.isletmemItems
             this.LblKalemTutar.AutoSize = true;
             this.LblKalemTutar.BackColor = System.Drawing.Color.Transparent;
             this.LblKalemTutar.Dock = System.Windows.Forms.DockStyle.Right;
-            this.LblKalemTutar.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
-            this.LblKalemTutar.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(47)))), ((int)(((byte)(62)))), ((int)(((byte)(51)))));
-            this.LblKalemTutar.Location = new System.Drawing.Point(258, 4);
-            this.LblKalemTutar.Margin = new System.Windows.Forms.Padding(5, 0, 3, 0);
+            this.LblKalemTutar.Font = new System.Drawing.Font("Segoe UI Variable Display Semib", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
+            this.LblKalemTutar.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
+            this.LblKalemTutar.Location = new System.Drawing.Point(146, 3);
+            this.LblKalemTutar.Margin = new System.Windows.Forms.Padding(0);
             this.LblKalemTutar.Name = "LblKalemTutar";
-            this.LblKalemTutar.Padding = new System.Windows.Forms.Padding(8, 8, 8, 4);
-            this.LblKalemTutar.Size = new System.Drawing.Size(106, 37);
+            this.LblKalemTutar.Padding = new System.Windows.Forms.Padding(4, 0, 6, 0);
+            this.LblKalemTutar.Size = new System.Drawing.Size(58, 30);
             this.LblKalemTutar.TabIndex = 1;
             this.LblKalemTutar.Text = "₺420,00";
-            this.LblKalemTutar.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.LblKalemTutar.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             // 
             // LblKalemAd
             // 
-            this.LblKalemAd.AutoSize = true;
+            this.LblKalemAd.AutoEllipsis = true;
             this.LblKalemAd.BackColor = System.Drawing.Color.Transparent;
-            this.LblKalemAd.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
-            this.LblKalemAd.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(47)))), ((int)(((byte)(62)))), ((int)(((byte)(51)))));
-            this.LblKalemAd.Location = new System.Drawing.Point(10, 8);
+            this.LblKalemAd.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.LblKalemAd.Font = new System.Drawing.Font("Segoe UI Variable Display", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
+            this.LblKalemAd.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
+            this.LblKalemAd.Location = new System.Drawing.Point(6, 3);
+            this.LblKalemAd.Margin = new System.Windows.Forms.Padding(0);
             this.LblKalemAd.Name = "LblKalemAd";
-            this.LblKalemAd.Padding = new System.Windows.Forms.Padding(8, 4, 8, 4);
-            this.LblKalemAd.Size = new System.Drawing.Size(109, 30);
+            this.LblKalemAd.Padding = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.LblKalemAd.Size = new System.Drawing.Size(140, 30);
             this.LblKalemAd.TabIndex = 2;
             this.LblKalemAd.Text = "1x Burrata";
-            this.LblKalemAd.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.LblKalemAd.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             // 
             // UCAdisyonSatir
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(247)))), ((int)(((byte)(243)))));
             this.Controls.Add(this.PnlSatirKart);
-            this.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.Margin = new System.Windows.Forms.Padding(10, 3, 0, 3);
             this.Name = "UCAdisyonSatir";
-            this.Size = new System.Drawing.Size(413, 47);
+            this.Size = new System.Drawing.Size(236, 36);
             this.PnlSatirKart.ResumeLayout(false);
             this.PnlSatirKart.PerformLayout();
             this.ResumeLayout(false);

@@ -131,19 +131,17 @@
             this.PnlSayfaBaslik.Controls.Add(this.LblSayfaBaslik);
             this.PnlSayfaBaslik.Dock = System.Windows.Forms.DockStyle.Top;
             this.PnlSayfaBaslik.Location = new System.Drawing.Point(0, 0);
-            this.PnlSayfaBaslik.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.PnlSayfaBaslik.Name = "PnlSayfaBaslik";
-            this.PnlSayfaBaslik.Size = new System.Drawing.Size(1300, 92);
+            this.PnlSayfaBaslik.Size = new System.Drawing.Size(975, 75);
             this.PnlSayfaBaslik.TabIndex = 5;
             // 
             // LblSayfaAciklama
             // 
             this.LblSayfaAciklama.AutoSize = true;
             this.LblSayfaAciklama.Font = new System.Drawing.Font("Segoe UI", 8.25F);
-            this.LblSayfaAciklama.Location = new System.Drawing.Point(37, 57);
-            this.LblSayfaAciklama.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.LblSayfaAciklama.Location = new System.Drawing.Point(28, 46);
             this.LblSayfaAciklama.Name = "LblSayfaAciklama";
-            this.LblSayfaAciklama.Size = new System.Drawing.Size(321, 19);
+            this.LblSayfaAciklama.Size = new System.Drawing.Size(272, 13);
             this.LblSayfaAciklama.TabIndex = 2;
             this.LblSayfaAciklama.Text = "Siparişlerin takibi ve hazırlanma durumunu yönetin.";
             // 
@@ -152,10 +150,9 @@
             this.LblSayfaBaslik.AutoSize = true;
             this.LblSayfaBaslik.Font = new System.Drawing.Font("Segoe UI", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
             this.LblSayfaBaslik.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
-            this.LblSayfaBaslik.Location = new System.Drawing.Point(33, 18);
-            this.LblSayfaBaslik.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.LblSayfaBaslik.Location = new System.Drawing.Point(25, 15);
             this.LblSayfaBaslik.Name = "LblSayfaBaslik";
-            this.LblSayfaBaslik.Size = new System.Drawing.Size(110, 37);
+            this.LblSayfaBaslik.Size = new System.Drawing.Size(85, 30);
             this.LblSayfaBaslik.TabIndex = 1;
             this.LblSayfaBaslik.Text = "Mutfak";
             // 
@@ -165,10 +162,9 @@
             this.PnlUstBar.Controls.Add(this.PnlGecmisButonDis);
             this.PnlUstBar.Controls.Add(this.LblAkisBaslik);
             this.PnlUstBar.Dock = System.Windows.Forms.DockStyle.Top;
-            this.PnlUstBar.Location = new System.Drawing.Point(0, 92);
-            this.PnlUstBar.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.PnlUstBar.Location = new System.Drawing.Point(0, 75);
             this.PnlUstBar.Name = "PnlUstBar";
-            this.PnlUstBar.Size = new System.Drawing.Size(1300, 68);
+            this.PnlUstBar.Size = new System.Drawing.Size(975, 55);
             this.PnlUstBar.TabIndex = 6;
             // 
             // PnlIstasyonFiltreDis
@@ -177,11 +173,10 @@
             this.PnlIstasyonFiltreDis.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
             this.PnlIstasyonFiltreDis.Controls.Add(this.BtnIstasyonFiltre);
             this.PnlIstasyonFiltreDis.Dock = System.Windows.Forms.DockStyle.Right;
-            this.PnlIstasyonFiltreDis.Location = new System.Drawing.Point(927, 0);
-            this.PnlIstasyonFiltreDis.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.PnlIstasyonFiltreDis.Location = new System.Drawing.Point(695, 0);
             this.PnlIstasyonFiltreDis.Name = "PnlIstasyonFiltreDis";
-            this.PnlIstasyonFiltreDis.Padding = new System.Windows.Forms.Padding(13, 12, 13, 12);
-            this.PnlIstasyonFiltreDis.Size = new System.Drawing.Size(186, 68);
+            this.PnlIstasyonFiltreDis.Padding = new System.Windows.Forms.Padding(10, 10, 10, 10);
+            this.PnlIstasyonFiltreDis.Size = new System.Drawing.Size(140, 55);
             this.PnlIstasyonFiltreDis.TabIndex = 3;
             // 
             // BtnIstasyonFiltre
@@ -200,10 +195,10 @@
             this.BtnIstasyonFiltre.IconColor = System.Drawing.Color.FromArgb(((int)(((byte)(47)))), ((int)(((byte)(62)))), ((int)(((byte)(51)))));
             this.BtnIstasyonFiltre.IconFont = FontAwesome.Sharp.IconFont.Auto;
             this.BtnIstasyonFiltre.IconSize = 20;
-            this.BtnIstasyonFiltre.Location = new System.Drawing.Point(13, 12);
+            this.BtnIstasyonFiltre.Location = new System.Drawing.Point(10, 10);
             this.BtnIstasyonFiltre.Margin = new System.Windows.Forms.Padding(0);
             this.BtnIstasyonFiltre.Name = "BtnIstasyonFiltre";
-            this.BtnIstasyonFiltre.Size = new System.Drawing.Size(160, 44);
+            this.BtnIstasyonFiltre.Size = new System.Drawing.Size(120, 35);
             this.BtnIstasyonFiltre.TabIndex = 3;
             this.BtnIstasyonFiltre.Text = "Tüm Mutfaklar";
             this.BtnIstasyonFiltre.UseVisualStyleBackColor = false;
@@ -214,11 +209,10 @@
             this.PnlGecmisButonDis.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
             this.PnlGecmisButonDis.Controls.Add(this.BtnGecmisiGoster);
             this.PnlGecmisButonDis.Dock = System.Windows.Forms.DockStyle.Right;
-            this.PnlGecmisButonDis.Location = new System.Drawing.Point(1113, 0);
-            this.PnlGecmisButonDis.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.PnlGecmisButonDis.Location = new System.Drawing.Point(835, 0);
             this.PnlGecmisButonDis.Name = "PnlGecmisButonDis";
-            this.PnlGecmisButonDis.Padding = new System.Windows.Forms.Padding(0, 12, 27, 12);
-            this.PnlGecmisButonDis.Size = new System.Drawing.Size(187, 68);
+            this.PnlGecmisButonDis.Padding = new System.Windows.Forms.Padding(0, 10, 20, 10);
+            this.PnlGecmisButonDis.Size = new System.Drawing.Size(140, 55);
             this.PnlGecmisButonDis.TabIndex = 2;
             // 
             // BtnGecmisiGoster
@@ -237,10 +231,10 @@
             this.BtnGecmisiGoster.IconColor = System.Drawing.Color.FromArgb(((int)(((byte)(47)))), ((int)(((byte)(62)))), ((int)(((byte)(51)))));
             this.BtnGecmisiGoster.IconFont = FontAwesome.Sharp.IconFont.Auto;
             this.BtnGecmisiGoster.IconSize = 20;
-            this.BtnGecmisiGoster.Location = new System.Drawing.Point(0, 12);
+            this.BtnGecmisiGoster.Location = new System.Drawing.Point(0, 10);
             this.BtnGecmisiGoster.Margin = new System.Windows.Forms.Padding(0);
             this.BtnGecmisiGoster.Name = "BtnGecmisiGoster";
-            this.BtnGecmisiGoster.Size = new System.Drawing.Size(160, 44);
+            this.BtnGecmisiGoster.Size = new System.Drawing.Size(120, 35);
             this.BtnGecmisiGoster.TabIndex = 3;
             this.BtnGecmisiGoster.Text = "Geçmişi Göster";
             this.BtnGecmisiGoster.UseVisualStyleBackColor = false;
@@ -250,10 +244,9 @@
             this.LblAkisBaslik.AutoSize = true;
             this.LblAkisBaslik.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
             this.LblAkisBaslik.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
-            this.LblAkisBaslik.Location = new System.Drawing.Point(33, 18);
-            this.LblAkisBaslik.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.LblAkisBaslik.Location = new System.Drawing.Point(25, 15);
             this.LblAkisBaslik.Name = "LblAkisBaslik";
-            this.LblAkisBaslik.Size = new System.Drawing.Size(137, 28);
+            this.LblAkisBaslik.Size = new System.Drawing.Size(110, 21);
             this.LblAkisBaslik.TabIndex = 1;
             this.LblAkisBaslik.Text = "Hazırlık Akışı";
             // 
@@ -261,11 +254,10 @@
             // 
             this.PnlAkisIcerik.Controls.Add(this.TlpMutfakSutunlar);
             this.PnlAkisIcerik.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.PnlAkisIcerik.Location = new System.Drawing.Point(0, 160);
-            this.PnlAkisIcerik.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.PnlAkisIcerik.Location = new System.Drawing.Point(0, 130);
             this.PnlAkisIcerik.Name = "PnlAkisIcerik";
-            this.PnlAkisIcerik.Padding = new System.Windows.Forms.Padding(13, 12, 13, 12);
-            this.PnlAkisIcerik.Size = new System.Drawing.Size(1300, 523);
+            this.PnlAkisIcerik.Padding = new System.Windows.Forms.Padding(10, 10, 10, 10);
+            this.PnlAkisIcerik.Size = new System.Drawing.Size(975, 425);
             this.PnlAkisIcerik.TabIndex = 7;
             // 
             // TlpMutfakSutunlar
@@ -280,12 +272,11 @@
             this.TlpMutfakSutunlar.Controls.Add(this.PnlSutunHazirlaniyor, 1, 0);
             this.TlpMutfakSutunlar.Controls.Add(this.PnlSutunBekliyor, 0, 0);
             this.TlpMutfakSutunlar.Dock = System.Windows.Forms.DockStyle.Top;
-            this.TlpMutfakSutunlar.Location = new System.Drawing.Point(13, 12);
-            this.TlpMutfakSutunlar.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.TlpMutfakSutunlar.Location = new System.Drawing.Point(10, 10);
             this.TlpMutfakSutunlar.Name = "TlpMutfakSutunlar";
             this.TlpMutfakSutunlar.RowCount = 1;
             this.TlpMutfakSutunlar.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100F));
-            this.TlpMutfakSutunlar.Size = new System.Drawing.Size(1274, 239);
+            this.TlpMutfakSutunlar.Size = new System.Drawing.Size(955, 193);
             this.TlpMutfakSutunlar.TabIndex = 0;
             // 
             // PnlSutunHazir
@@ -299,11 +290,11 @@
             this.PnlSutunHazir.Controls.Add(this.PnlHazirBaslikDis);
             this.PnlSutunHazir.Dock = System.Windows.Forms.DockStyle.Top;
             this.PnlSutunHazir.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
-            this.PnlSutunHazir.Location = new System.Drawing.Point(861, 0);
-            this.PnlSutunHazir.Margin = new System.Windows.Forms.Padding(13, 0, 13, 0);
+            this.PnlSutunHazir.Location = new System.Drawing.Point(646, 0);
+            this.PnlSutunHazir.Margin = new System.Windows.Forms.Padding(10, 0, 10, 0);
             this.PnlSutunHazir.Name = "PnlSutunHazir";
-            this.PnlSutunHazir.Padding = new System.Windows.Forms.Padding(9, 9, 9, 9);
-            this.PnlSutunHazir.Size = new System.Drawing.Size(400, 239);
+            this.PnlSutunHazir.Padding = new System.Windows.Forms.Padding(7, 7, 7, 7);
+            this.PnlSutunHazir.Size = new System.Drawing.Size(299, 193);
             this.PnlSutunHazir.TabIndex = 5;
             // 
             // PnlHazirListe
@@ -312,11 +303,10 @@
             this.PnlHazirListe.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
             this.PnlHazirListe.Controls.Add(this.PnlOrnekHazirDis);
             this.PnlHazirListe.Dock = System.Windows.Forms.DockStyle.Top;
-            this.PnlHazirListe.Location = new System.Drawing.Point(9, 58);
-            this.PnlHazirListe.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.PnlHazirListe.Location = new System.Drawing.Point(7, 47);
             this.PnlHazirListe.Name = "PnlHazirListe";
-            this.PnlHazirListe.Padding = new System.Windows.Forms.Padding(0, 0, 0, 6);
-            this.PnlHazirListe.Size = new System.Drawing.Size(382, 172);
+            this.PnlHazirListe.Padding = new System.Windows.Forms.Padding(0, 0, 0, 5);
+            this.PnlHazirListe.Size = new System.Drawing.Size(285, 139);
             this.PnlHazirListe.TabIndex = 1;
             // 
             // PnlOrnekHazirDis
@@ -326,10 +316,9 @@
             this.PnlOrnekHazirDis.Controls.Add(this.PnlOrnekHazirKart);
             this.PnlOrnekHazirDis.Dock = System.Windows.Forms.DockStyle.Top;
             this.PnlOrnekHazirDis.Location = new System.Drawing.Point(0, 0);
-            this.PnlOrnekHazirDis.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.PnlOrnekHazirDis.Name = "PnlOrnekHazirDis";
-            this.PnlOrnekHazirDis.Padding = new System.Windows.Forms.Padding(7, 6, 7, 6);
-            this.PnlOrnekHazirDis.Size = new System.Drawing.Size(382, 166);
+            this.PnlOrnekHazirDis.Padding = new System.Windows.Forms.Padding(5, 5, 5, 5);
+            this.PnlOrnekHazirDis.Size = new System.Drawing.Size(285, 134);
             this.PnlOrnekHazirDis.TabIndex = 0;
             // 
             // PnlOrnekHazirKart
@@ -342,11 +331,11 @@
             this.PnlOrnekHazirKart.Controls.Add(this.PnlOrnekHazirIcerik);
             this.PnlOrnekHazirKart.Dock = System.Windows.Forms.DockStyle.Fill;
             this.PnlOrnekHazirKart.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
-            this.PnlOrnekHazirKart.Location = new System.Drawing.Point(7, 6);
-            this.PnlOrnekHazirKart.Margin = new System.Windows.Forms.Padding(16, 12, 0, 0);
+            this.PnlOrnekHazirKart.Location = new System.Drawing.Point(5, 5);
+            this.PnlOrnekHazirKart.Margin = new System.Windows.Forms.Padding(12, 10, 0, 0);
             this.PnlOrnekHazirKart.Name = "PnlOrnekHazirKart";
-            this.PnlOrnekHazirKart.Padding = new System.Windows.Forms.Padding(9, 9, 9, 9);
-            this.PnlOrnekHazirKart.Size = new System.Drawing.Size(368, 154);
+            this.PnlOrnekHazirKart.Padding = new System.Windows.Forms.Padding(7, 7, 7, 7);
+            this.PnlOrnekHazirKart.Size = new System.Drawing.Size(275, 124);
             this.PnlOrnekHazirKart.TabIndex = 8;
             // 
             // PnlOrnekHazirIcerik
@@ -357,11 +346,11 @@
             this.PnlOrnekHazirIcerik.Controls.Add(this.PnlOrnekHazirKalemler);
             this.PnlOrnekHazirIcerik.Controls.Add(this.PnlOrnekHazirUst);
             this.PnlOrnekHazirIcerik.Dock = System.Windows.Forms.DockStyle.Top;
-            this.PnlOrnekHazirIcerik.Location = new System.Drawing.Point(9, 9);
+            this.PnlOrnekHazirIcerik.Location = new System.Drawing.Point(7, 7);
             this.PnlOrnekHazirIcerik.Margin = new System.Windows.Forms.Padding(0);
             this.PnlOrnekHazirIcerik.Name = "PnlOrnekHazirIcerik";
-            this.PnlOrnekHazirIcerik.Padding = new System.Windows.Forms.Padding(3, 0, 13, 2);
-            this.PnlOrnekHazirIcerik.Size = new System.Drawing.Size(350, 136);
+            this.PnlOrnekHazirIcerik.Padding = new System.Windows.Forms.Padding(2, 0, 10, 2);
+            this.PnlOrnekHazirIcerik.Size = new System.Drawing.Size(261, 110);
             this.PnlOrnekHazirIcerik.TabIndex = 12;
             // 
             // PnlOrnekHazirButon
@@ -370,11 +359,11 @@
             this.PnlOrnekHazirButon.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
             this.PnlOrnekHazirButon.Controls.Add(this.BtnOrnekServisEdildi);
             this.PnlOrnekHazirButon.Dock = System.Windows.Forms.DockStyle.Top;
-            this.PnlOrnekHazirButon.Location = new System.Drawing.Point(3, 91);
+            this.PnlOrnekHazirButon.Location = new System.Drawing.Point(2, 73);
             this.PnlOrnekHazirButon.Margin = new System.Windows.Forms.Padding(0);
             this.PnlOrnekHazirButon.Name = "PnlOrnekHazirButon";
-            this.PnlOrnekHazirButon.Padding = new System.Windows.Forms.Padding(7, 6, 0, 0);
-            this.PnlOrnekHazirButon.Size = new System.Drawing.Size(334, 43);
+            this.PnlOrnekHazirButon.Padding = new System.Windows.Forms.Padding(5, 5, 0, 0);
+            this.PnlOrnekHazirButon.Size = new System.Drawing.Size(249, 35);
             this.PnlOrnekHazirButon.TabIndex = 17;
             // 
             // BtnOrnekServisEdildi
@@ -394,10 +383,10 @@
             this.BtnOrnekServisEdildi.IconFont = FontAwesome.Sharp.IconFont.Auto;
             this.BtnOrnekServisEdildi.IconSize = 20;
             this.BtnOrnekServisEdildi.ImageAlign = System.Drawing.ContentAlignment.MiddleRight;
-            this.BtnOrnekServisEdildi.Location = new System.Drawing.Point(7, 6);
-            this.BtnOrnekServisEdildi.Margin = new System.Windows.Forms.Padding(0, 0, 7, 0);
+            this.BtnOrnekServisEdildi.Location = new System.Drawing.Point(5, 5);
+            this.BtnOrnekServisEdildi.Margin = new System.Windows.Forms.Padding(0, 0, 5, 0);
             this.BtnOrnekServisEdildi.Name = "BtnOrnekServisEdildi";
-            this.BtnOrnekServisEdildi.Size = new System.Drawing.Size(327, 37);
+            this.BtnOrnekServisEdildi.Size = new System.Drawing.Size(244, 30);
             this.BtnOrnekServisEdildi.TabIndex = 14;
             this.BtnOrnekServisEdildi.Text = "Servis Edildi";
             this.BtnOrnekServisEdildi.UseVisualStyleBackColor = false;
@@ -408,11 +397,11 @@
             this.PnlOrnekHazirKalemler.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
             this.PnlOrnekHazirKalemler.Controls.Add(this.LblOrnekHazirKalemler);
             this.PnlOrnekHazirKalemler.Dock = System.Windows.Forms.DockStyle.Top;
-            this.PnlOrnekHazirKalemler.Location = new System.Drawing.Point(3, 49);
+            this.PnlOrnekHazirKalemler.Location = new System.Drawing.Point(2, 39);
             this.PnlOrnekHazirKalemler.Margin = new System.Windows.Forms.Padding(0);
             this.PnlOrnekHazirKalemler.Name = "PnlOrnekHazirKalemler";
-            this.PnlOrnekHazirKalemler.Padding = new System.Windows.Forms.Padding(7, 6, 0, 0);
-            this.PnlOrnekHazirKalemler.Size = new System.Drawing.Size(334, 42);
+            this.PnlOrnekHazirKalemler.Padding = new System.Windows.Forms.Padding(5, 5, 0, 0);
+            this.PnlOrnekHazirKalemler.Size = new System.Drawing.Size(249, 34);
             this.PnlOrnekHazirKalemler.TabIndex = 16;
             // 
             // LblOrnekHazirKalemler
@@ -421,11 +410,11 @@
             this.LblOrnekHazirKalemler.Dock = System.Windows.Forms.DockStyle.Top;
             this.LblOrnekHazirKalemler.Font = new System.Drawing.Font("Segoe UI", 6.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
             this.LblOrnekHazirKalemler.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
-            this.LblOrnekHazirKalemler.Location = new System.Drawing.Point(7, 6);
+            this.LblOrnekHazirKalemler.Location = new System.Drawing.Point(5, 5);
             this.LblOrnekHazirKalemler.Margin = new System.Windows.Forms.Padding(0);
             this.LblOrnekHazirKalemler.Name = "LblOrnekHazirKalemler";
-            this.LblOrnekHazirKalemler.Padding = new System.Windows.Forms.Padding(7, 0, 0, 6);
-            this.LblOrnekHazirKalemler.Size = new System.Drawing.Size(105, 36);
+            this.LblOrnekHazirKalemler.Padding = new System.Windows.Forms.Padding(5, 0, 0, 5);
+            this.LblOrnekHazirKalemler.Size = new System.Drawing.Size(79, 29);
             this.LblOrnekHazirKalemler.TabIndex = 12;
             this.LblOrnekHazirKalemler.Text = "1 x Cappuccino\r\n2 x Dana Bonfile\r\n";
             // 
@@ -437,11 +426,11 @@
             this.PnlOrnekHazirUst.Controls.Add(this.LblOrnekHazirSure);
             this.PnlOrnekHazirUst.Controls.Add(this.LblOrnekHazirMasa);
             this.PnlOrnekHazirUst.Dock = System.Windows.Forms.DockStyle.Top;
-            this.PnlOrnekHazirUst.Location = new System.Drawing.Point(3, 0);
+            this.PnlOrnekHazirUst.Location = new System.Drawing.Point(2, 0);
             this.PnlOrnekHazirUst.Margin = new System.Windows.Forms.Padding(0);
             this.PnlOrnekHazirUst.Name = "PnlOrnekHazirUst";
-            this.PnlOrnekHazirUst.Padding = new System.Windows.Forms.Padding(7, 6, 0, 0);
-            this.PnlOrnekHazirUst.Size = new System.Drawing.Size(334, 49);
+            this.PnlOrnekHazirUst.Padding = new System.Windows.Forms.Padding(5, 5, 0, 0);
+            this.PnlOrnekHazirUst.Size = new System.Drawing.Size(249, 39);
             this.PnlOrnekHazirUst.TabIndex = 15;
             // 
             // LblOrnekHazirIstasyon
@@ -452,11 +441,10 @@
             this.LblOrnekHazirIstasyon.BorderRadius = 5;
             this.LblOrnekHazirIstasyon.Font = new System.Drawing.Font("Segoe UI", 6.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
             this.LblOrnekHazirIstasyon.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
-            this.LblOrnekHazirIstasyon.Location = new System.Drawing.Point(282, 6);
-            this.LblOrnekHazirIstasyon.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.LblOrnekHazirIstasyon.Location = new System.Drawing.Point(211, 5);
             this.LblOrnekHazirIstasyon.Name = "LblOrnekHazirIstasyon";
-            this.LblOrnekHazirIstasyon.Padding = new System.Windows.Forms.Padding(11, 5, 11, 5);
-            this.LblOrnekHazirIstasyon.Size = new System.Drawing.Size(48, 25);
+            this.LblOrnekHazirIstasyon.Padding = new System.Windows.Forms.Padding(8, 4, 8, 4);
+            this.LblOrnekHazirIstasyon.Size = new System.Drawing.Size(36, 20);
             this.LblOrnekHazirIstasyon.TabIndex = 13;
             this.LblOrnekHazirIstasyon.Text = "Bar";
             this.LblOrnekHazirIstasyon.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
@@ -467,11 +455,11 @@
             this.LblOrnekHazirSure.Dock = System.Windows.Forms.DockStyle.Bottom;
             this.LblOrnekHazirSure.Font = new System.Drawing.Font("Segoe UI", 6.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
             this.LblOrnekHazirSure.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
-            this.LblOrnekHazirSure.Location = new System.Drawing.Point(7, 28);
+            this.LblOrnekHazirSure.Location = new System.Drawing.Point(5, 22);
             this.LblOrnekHazirSure.Margin = new System.Windows.Forms.Padding(0);
             this.LblOrnekHazirSure.Name = "LblOrnekHazirSure";
-            this.LblOrnekHazirSure.Padding = new System.Windows.Forms.Padding(3, 0, 0, 6);
-            this.LblOrnekHazirSure.Size = new System.Drawing.Size(88, 21);
+            this.LblOrnekHazirSure.Padding = new System.Windows.Forms.Padding(2, 0, 0, 5);
+            this.LblOrnekHazirSure.Size = new System.Drawing.Size(68, 17);
             this.LblOrnekHazirSure.TabIndex = 12;
             this.LblOrnekHazirSure.Text = "6dk - Bekliyor";
             // 
@@ -481,10 +469,10 @@
             this.LblOrnekHazirMasa.Dock = System.Windows.Forms.DockStyle.Top;
             this.LblOrnekHazirMasa.Font = new System.Drawing.Font("Segoe UI Variable Display", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
             this.LblOrnekHazirMasa.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
-            this.LblOrnekHazirMasa.Location = new System.Drawing.Point(7, 6);
-            this.LblOrnekHazirMasa.Margin = new System.Windows.Forms.Padding(11, 10, 11, 10);
+            this.LblOrnekHazirMasa.Location = new System.Drawing.Point(5, 5);
+            this.LblOrnekHazirMasa.Margin = new System.Windows.Forms.Padding(8, 8, 8, 8);
             this.LblOrnekHazirMasa.Name = "LblOrnekHazirMasa";
-            this.LblOrnekHazirMasa.Size = new System.Drawing.Size(76, 22);
+            this.LblOrnekHazirMasa.Size = new System.Drawing.Size(57, 17);
             this.LblOrnekHazirMasa.TabIndex = 10;
             this.LblOrnekHazirMasa.Text = "Masa 02";
             // 
@@ -494,10 +482,9 @@
             this.PnlHazirBaslikDis.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
             this.PnlHazirBaslikDis.Controls.Add(this.PnlHazirBaslikIc);
             this.PnlHazirBaslikDis.Dock = System.Windows.Forms.DockStyle.Top;
-            this.PnlHazirBaslikDis.Location = new System.Drawing.Point(9, 9);
-            this.PnlHazirBaslikDis.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.PnlHazirBaslikDis.Location = new System.Drawing.Point(7, 7);
             this.PnlHazirBaslikDis.Name = "PnlHazirBaslikDis";
-            this.PnlHazirBaslikDis.Size = new System.Drawing.Size(382, 49);
+            this.PnlHazirBaslikDis.Size = new System.Drawing.Size(285, 40);
             this.PnlHazirBaslikDis.TabIndex = 0;
             // 
             // PnlHazirBaslikIc
@@ -505,9 +492,8 @@
             this.PnlHazirBaslikIc.Controls.Add(this.LblHazirBaslik);
             this.PnlHazirBaslikIc.Dock = System.Windows.Forms.DockStyle.Top;
             this.PnlHazirBaslikIc.Location = new System.Drawing.Point(0, 0);
-            this.PnlHazirBaslikIc.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.PnlHazirBaslikIc.Name = "PnlHazirBaslikIc";
-            this.PnlHazirBaslikIc.Size = new System.Drawing.Size(382, 49);
+            this.PnlHazirBaslikIc.Size = new System.Drawing.Size(285, 40);
             this.PnlHazirBaslikIc.TabIndex = 0;
             // 
             // LblHazirBaslik
@@ -516,10 +502,9 @@
             this.LblHazirBaslik.Font = new System.Drawing.Font("Segoe UI", 8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
             this.LblHazirBaslik.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
             this.LblHazirBaslik.Location = new System.Drawing.Point(0, 0);
-            this.LblHazirBaslik.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.LblHazirBaslik.Name = "LblHazirBaslik";
-            this.LblHazirBaslik.Padding = new System.Windows.Forms.Padding(13, 0, 0, 0);
-            this.LblHazirBaslik.Size = new System.Drawing.Size(147, 49);
+            this.LblHazirBaslik.Padding = new System.Windows.Forms.Padding(10, 0, 0, 0);
+            this.LblHazirBaslik.Size = new System.Drawing.Size(110, 40);
             this.LblHazirBaslik.TabIndex = 2;
             this.LblHazirBaslik.Text = "Hazır";
             this.LblHazirBaslik.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
@@ -535,11 +520,11 @@
             this.PnlSutunHazirlaniyor.Controls.Add(this.PnlHazirlaniyorBaslikDis);
             this.PnlSutunHazirlaniyor.Dock = System.Windows.Forms.DockStyle.Top;
             this.PnlSutunHazirlaniyor.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
-            this.PnlSutunHazirlaniyor.Location = new System.Drawing.Point(437, 0);
-            this.PnlSutunHazirlaniyor.Margin = new System.Windows.Forms.Padding(13, 0, 13, 0);
+            this.PnlSutunHazirlaniyor.Location = new System.Drawing.Point(328, 0);
+            this.PnlSutunHazirlaniyor.Margin = new System.Windows.Forms.Padding(10, 0, 10, 0);
             this.PnlSutunHazirlaniyor.Name = "PnlSutunHazirlaniyor";
-            this.PnlSutunHazirlaniyor.Padding = new System.Windows.Forms.Padding(9, 9, 9, 9);
-            this.PnlSutunHazirlaniyor.Size = new System.Drawing.Size(398, 239);
+            this.PnlSutunHazirlaniyor.Padding = new System.Windows.Forms.Padding(7, 7, 7, 7);
+            this.PnlSutunHazirlaniyor.Size = new System.Drawing.Size(298, 193);
             this.PnlSutunHazirlaniyor.TabIndex = 4;
             // 
             // PnlHazirlaniyorListe
@@ -548,11 +533,10 @@
             this.PnlHazirlaniyorListe.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
             this.PnlHazirlaniyorListe.Controls.Add(this.PnlOrnekHazirlaniyorDis);
             this.PnlHazirlaniyorListe.Dock = System.Windows.Forms.DockStyle.Top;
-            this.PnlHazirlaniyorListe.Location = new System.Drawing.Point(9, 58);
-            this.PnlHazirlaniyorListe.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.PnlHazirlaniyorListe.Location = new System.Drawing.Point(7, 47);
             this.PnlHazirlaniyorListe.Name = "PnlHazirlaniyorListe";
-            this.PnlHazirlaniyorListe.Padding = new System.Windows.Forms.Padding(0, 0, 0, 6);
-            this.PnlHazirlaniyorListe.Size = new System.Drawing.Size(380, 172);
+            this.PnlHazirlaniyorListe.Padding = new System.Windows.Forms.Padding(0, 0, 0, 5);
+            this.PnlHazirlaniyorListe.Size = new System.Drawing.Size(284, 139);
             this.PnlHazirlaniyorListe.TabIndex = 1;
             // 
             // PnlOrnekHazirlaniyorDis
@@ -562,10 +546,9 @@
             this.PnlOrnekHazirlaniyorDis.Controls.Add(this.PnlOrnekHazirlaniyorKart);
             this.PnlOrnekHazirlaniyorDis.Dock = System.Windows.Forms.DockStyle.Top;
             this.PnlOrnekHazirlaniyorDis.Location = new System.Drawing.Point(0, 0);
-            this.PnlOrnekHazirlaniyorDis.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.PnlOrnekHazirlaniyorDis.Name = "PnlOrnekHazirlaniyorDis";
-            this.PnlOrnekHazirlaniyorDis.Padding = new System.Windows.Forms.Padding(7, 6, 7, 6);
-            this.PnlOrnekHazirlaniyorDis.Size = new System.Drawing.Size(380, 166);
+            this.PnlOrnekHazirlaniyorDis.Padding = new System.Windows.Forms.Padding(5, 5, 5, 5);
+            this.PnlOrnekHazirlaniyorDis.Size = new System.Drawing.Size(284, 134);
             this.PnlOrnekHazirlaniyorDis.TabIndex = 0;
             // 
             // PnlOrnekHazirlaniyorKart
@@ -578,11 +561,11 @@
             this.PnlOrnekHazirlaniyorKart.Controls.Add(this.PnlOrnekHazirlaniyorIcerik);
             this.PnlOrnekHazirlaniyorKart.Dock = System.Windows.Forms.DockStyle.Fill;
             this.PnlOrnekHazirlaniyorKart.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
-            this.PnlOrnekHazirlaniyorKart.Location = new System.Drawing.Point(7, 6);
-            this.PnlOrnekHazirlaniyorKart.Margin = new System.Windows.Forms.Padding(16, 12, 0, 0);
+            this.PnlOrnekHazirlaniyorKart.Location = new System.Drawing.Point(5, 5);
+            this.PnlOrnekHazirlaniyorKart.Margin = new System.Windows.Forms.Padding(12, 10, 0, 0);
             this.PnlOrnekHazirlaniyorKart.Name = "PnlOrnekHazirlaniyorKart";
-            this.PnlOrnekHazirlaniyorKart.Padding = new System.Windows.Forms.Padding(9, 9, 9, 9);
-            this.PnlOrnekHazirlaniyorKart.Size = new System.Drawing.Size(366, 154);
+            this.PnlOrnekHazirlaniyorKart.Padding = new System.Windows.Forms.Padding(7, 7, 7, 7);
+            this.PnlOrnekHazirlaniyorKart.Size = new System.Drawing.Size(274, 124);
             this.PnlOrnekHazirlaniyorKart.TabIndex = 8;
             // 
             // PnlOrnekHazirlaniyorIcerik
@@ -593,11 +576,11 @@
             this.PnlOrnekHazirlaniyorIcerik.Controls.Add(this.PnlOrnekHazirlaniyorKalemler);
             this.PnlOrnekHazirlaniyorIcerik.Controls.Add(this.PnlOrnekHazirlaniyorUst);
             this.PnlOrnekHazirlaniyorIcerik.Dock = System.Windows.Forms.DockStyle.Top;
-            this.PnlOrnekHazirlaniyorIcerik.Location = new System.Drawing.Point(9, 9);
+            this.PnlOrnekHazirlaniyorIcerik.Location = new System.Drawing.Point(7, 7);
             this.PnlOrnekHazirlaniyorIcerik.Margin = new System.Windows.Forms.Padding(0);
             this.PnlOrnekHazirlaniyorIcerik.Name = "PnlOrnekHazirlaniyorIcerik";
-            this.PnlOrnekHazirlaniyorIcerik.Padding = new System.Windows.Forms.Padding(3, 0, 13, 2);
-            this.PnlOrnekHazirlaniyorIcerik.Size = new System.Drawing.Size(348, 136);
+            this.PnlOrnekHazirlaniyorIcerik.Padding = new System.Windows.Forms.Padding(2, 0, 10, 2);
+            this.PnlOrnekHazirlaniyorIcerik.Size = new System.Drawing.Size(260, 110);
             this.PnlOrnekHazirlaniyorIcerik.TabIndex = 12;
             // 
             // PnlOrnekHazirlaniyorButon
@@ -606,11 +589,11 @@
             this.PnlOrnekHazirlaniyorButon.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
             this.PnlOrnekHazirlaniyorButon.Controls.Add(this.BtnOrnekHazir);
             this.PnlOrnekHazirlaniyorButon.Dock = System.Windows.Forms.DockStyle.Top;
-            this.PnlOrnekHazirlaniyorButon.Location = new System.Drawing.Point(3, 91);
+            this.PnlOrnekHazirlaniyorButon.Location = new System.Drawing.Point(2, 73);
             this.PnlOrnekHazirlaniyorButon.Margin = new System.Windows.Forms.Padding(0);
             this.PnlOrnekHazirlaniyorButon.Name = "PnlOrnekHazirlaniyorButon";
-            this.PnlOrnekHazirlaniyorButon.Padding = new System.Windows.Forms.Padding(7, 6, 0, 0);
-            this.PnlOrnekHazirlaniyorButon.Size = new System.Drawing.Size(332, 43);
+            this.PnlOrnekHazirlaniyorButon.Padding = new System.Windows.Forms.Padding(5, 5, 0, 0);
+            this.PnlOrnekHazirlaniyorButon.Size = new System.Drawing.Size(248, 35);
             this.PnlOrnekHazirlaniyorButon.TabIndex = 17;
             // 
             // BtnOrnekHazir
@@ -630,10 +613,10 @@
             this.BtnOrnekHazir.IconFont = FontAwesome.Sharp.IconFont.Auto;
             this.BtnOrnekHazir.IconSize = 20;
             this.BtnOrnekHazir.ImageAlign = System.Drawing.ContentAlignment.MiddleRight;
-            this.BtnOrnekHazir.Location = new System.Drawing.Point(7, 6);
-            this.BtnOrnekHazir.Margin = new System.Windows.Forms.Padding(0, 0, 7, 0);
+            this.BtnOrnekHazir.Location = new System.Drawing.Point(5, 5);
+            this.BtnOrnekHazir.Margin = new System.Windows.Forms.Padding(0, 0, 5, 0);
             this.BtnOrnekHazir.Name = "BtnOrnekHazir";
-            this.BtnOrnekHazir.Size = new System.Drawing.Size(325, 37);
+            this.BtnOrnekHazir.Size = new System.Drawing.Size(243, 30);
             this.BtnOrnekHazir.TabIndex = 14;
             this.BtnOrnekHazir.Text = "Hazır";
             this.BtnOrnekHazir.UseVisualStyleBackColor = false;
@@ -644,11 +627,11 @@
             this.PnlOrnekHazirlaniyorKalemler.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
             this.PnlOrnekHazirlaniyorKalemler.Controls.Add(this.LblOrnekHazirlaniyorKalemler);
             this.PnlOrnekHazirlaniyorKalemler.Dock = System.Windows.Forms.DockStyle.Top;
-            this.PnlOrnekHazirlaniyorKalemler.Location = new System.Drawing.Point(3, 49);
+            this.PnlOrnekHazirlaniyorKalemler.Location = new System.Drawing.Point(2, 39);
             this.PnlOrnekHazirlaniyorKalemler.Margin = new System.Windows.Forms.Padding(0);
             this.PnlOrnekHazirlaniyorKalemler.Name = "PnlOrnekHazirlaniyorKalemler";
-            this.PnlOrnekHazirlaniyorKalemler.Padding = new System.Windows.Forms.Padding(7, 6, 0, 0);
-            this.PnlOrnekHazirlaniyorKalemler.Size = new System.Drawing.Size(332, 42);
+            this.PnlOrnekHazirlaniyorKalemler.Padding = new System.Windows.Forms.Padding(5, 5, 0, 0);
+            this.PnlOrnekHazirlaniyorKalemler.Size = new System.Drawing.Size(248, 34);
             this.PnlOrnekHazirlaniyorKalemler.TabIndex = 16;
             // 
             // LblOrnekHazirlaniyorKalemler
@@ -657,11 +640,11 @@
             this.LblOrnekHazirlaniyorKalemler.Dock = System.Windows.Forms.DockStyle.Top;
             this.LblOrnekHazirlaniyorKalemler.Font = new System.Drawing.Font("Segoe UI", 6.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
             this.LblOrnekHazirlaniyorKalemler.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
-            this.LblOrnekHazirlaniyorKalemler.Location = new System.Drawing.Point(7, 6);
+            this.LblOrnekHazirlaniyorKalemler.Location = new System.Drawing.Point(5, 5);
             this.LblOrnekHazirlaniyorKalemler.Margin = new System.Windows.Forms.Padding(0);
             this.LblOrnekHazirlaniyorKalemler.Name = "LblOrnekHazirlaniyorKalemler";
-            this.LblOrnekHazirlaniyorKalemler.Padding = new System.Windows.Forms.Padding(7, 0, 0, 6);
-            this.LblOrnekHazirlaniyorKalemler.Size = new System.Drawing.Size(105, 36);
+            this.LblOrnekHazirlaniyorKalemler.Padding = new System.Windows.Forms.Padding(5, 0, 0, 5);
+            this.LblOrnekHazirlaniyorKalemler.Size = new System.Drawing.Size(79, 29);
             this.LblOrnekHazirlaniyorKalemler.TabIndex = 12;
             this.LblOrnekHazirlaniyorKalemler.Text = "1 x Cappuccino\r\n2 x Dana Bonfile\r\n";
             // 
@@ -673,11 +656,11 @@
             this.PnlOrnekHazirlaniyorUst.Controls.Add(this.LblOrnekHazirlaniyorSure);
             this.PnlOrnekHazirlaniyorUst.Controls.Add(this.LblOrnekHazirlaniyorMasa);
             this.PnlOrnekHazirlaniyorUst.Dock = System.Windows.Forms.DockStyle.Top;
-            this.PnlOrnekHazirlaniyorUst.Location = new System.Drawing.Point(3, 0);
+            this.PnlOrnekHazirlaniyorUst.Location = new System.Drawing.Point(2, 0);
             this.PnlOrnekHazirlaniyorUst.Margin = new System.Windows.Forms.Padding(0);
             this.PnlOrnekHazirlaniyorUst.Name = "PnlOrnekHazirlaniyorUst";
-            this.PnlOrnekHazirlaniyorUst.Padding = new System.Windows.Forms.Padding(7, 6, 0, 0);
-            this.PnlOrnekHazirlaniyorUst.Size = new System.Drawing.Size(332, 49);
+            this.PnlOrnekHazirlaniyorUst.Padding = new System.Windows.Forms.Padding(5, 5, 0, 0);
+            this.PnlOrnekHazirlaniyorUst.Size = new System.Drawing.Size(248, 39);
             this.PnlOrnekHazirlaniyorUst.TabIndex = 15;
             // 
             // LblOrnekHazirlaniyorIstasyon
@@ -688,11 +671,10 @@
             this.LblOrnekHazirlaniyorIstasyon.BorderRadius = 5;
             this.LblOrnekHazirlaniyorIstasyon.Font = new System.Drawing.Font("Segoe UI", 6.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
             this.LblOrnekHazirlaniyorIstasyon.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
-            this.LblOrnekHazirlaniyorIstasyon.Location = new System.Drawing.Point(280, 6);
-            this.LblOrnekHazirlaniyorIstasyon.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.LblOrnekHazirlaniyorIstasyon.Location = new System.Drawing.Point(209, 5);
             this.LblOrnekHazirlaniyorIstasyon.Name = "LblOrnekHazirlaniyorIstasyon";
-            this.LblOrnekHazirlaniyorIstasyon.Padding = new System.Windows.Forms.Padding(11, 5, 11, 5);
-            this.LblOrnekHazirlaniyorIstasyon.Size = new System.Drawing.Size(48, 25);
+            this.LblOrnekHazirlaniyorIstasyon.Padding = new System.Windows.Forms.Padding(8, 4, 8, 4);
+            this.LblOrnekHazirlaniyorIstasyon.Size = new System.Drawing.Size(36, 20);
             this.LblOrnekHazirlaniyorIstasyon.TabIndex = 13;
             this.LblOrnekHazirlaniyorIstasyon.Text = "Bar";
             this.LblOrnekHazirlaniyorIstasyon.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
@@ -703,11 +685,11 @@
             this.LblOrnekHazirlaniyorSure.Dock = System.Windows.Forms.DockStyle.Bottom;
             this.LblOrnekHazirlaniyorSure.Font = new System.Drawing.Font("Segoe UI", 6.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
             this.LblOrnekHazirlaniyorSure.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
-            this.LblOrnekHazirlaniyorSure.Location = new System.Drawing.Point(7, 28);
+            this.LblOrnekHazirlaniyorSure.Location = new System.Drawing.Point(5, 22);
             this.LblOrnekHazirlaniyorSure.Margin = new System.Windows.Forms.Padding(0);
             this.LblOrnekHazirlaniyorSure.Name = "LblOrnekHazirlaniyorSure";
-            this.LblOrnekHazirlaniyorSure.Padding = new System.Windows.Forms.Padding(3, 0, 0, 6);
-            this.LblOrnekHazirlaniyorSure.Size = new System.Drawing.Size(88, 21);
+            this.LblOrnekHazirlaniyorSure.Padding = new System.Windows.Forms.Padding(2, 0, 0, 5);
+            this.LblOrnekHazirlaniyorSure.Size = new System.Drawing.Size(68, 17);
             this.LblOrnekHazirlaniyorSure.TabIndex = 12;
             this.LblOrnekHazirlaniyorSure.Text = "6dk - Bekliyor";
             // 
@@ -717,10 +699,10 @@
             this.LblOrnekHazirlaniyorMasa.Dock = System.Windows.Forms.DockStyle.Top;
             this.LblOrnekHazirlaniyorMasa.Font = new System.Drawing.Font("Segoe UI Variable Display", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
             this.LblOrnekHazirlaniyorMasa.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
-            this.LblOrnekHazirlaniyorMasa.Location = new System.Drawing.Point(7, 6);
-            this.LblOrnekHazirlaniyorMasa.Margin = new System.Windows.Forms.Padding(11, 10, 11, 10);
+            this.LblOrnekHazirlaniyorMasa.Location = new System.Drawing.Point(5, 5);
+            this.LblOrnekHazirlaniyorMasa.Margin = new System.Windows.Forms.Padding(8, 8, 8, 8);
             this.LblOrnekHazirlaniyorMasa.Name = "LblOrnekHazirlaniyorMasa";
-            this.LblOrnekHazirlaniyorMasa.Size = new System.Drawing.Size(76, 22);
+            this.LblOrnekHazirlaniyorMasa.Size = new System.Drawing.Size(57, 17);
             this.LblOrnekHazirlaniyorMasa.TabIndex = 10;
             this.LblOrnekHazirlaniyorMasa.Text = "Masa 02";
             // 
@@ -730,10 +712,9 @@
             this.PnlHazirlaniyorBaslikDis.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
             this.PnlHazirlaniyorBaslikDis.Controls.Add(this.PnlHazirlaniyorBaslikIc);
             this.PnlHazirlaniyorBaslikDis.Dock = System.Windows.Forms.DockStyle.Top;
-            this.PnlHazirlaniyorBaslikDis.Location = new System.Drawing.Point(9, 9);
-            this.PnlHazirlaniyorBaslikDis.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.PnlHazirlaniyorBaslikDis.Location = new System.Drawing.Point(7, 7);
             this.PnlHazirlaniyorBaslikDis.Name = "PnlHazirlaniyorBaslikDis";
-            this.PnlHazirlaniyorBaslikDis.Size = new System.Drawing.Size(380, 49);
+            this.PnlHazirlaniyorBaslikDis.Size = new System.Drawing.Size(284, 40);
             this.PnlHazirlaniyorBaslikDis.TabIndex = 0;
             // 
             // PnlHazirlaniyorBaslikIc
@@ -741,9 +722,8 @@
             this.PnlHazirlaniyorBaslikIc.Controls.Add(this.LblHazirlaniyorBaslik);
             this.PnlHazirlaniyorBaslikIc.Dock = System.Windows.Forms.DockStyle.Top;
             this.PnlHazirlaniyorBaslikIc.Location = new System.Drawing.Point(0, 0);
-            this.PnlHazirlaniyorBaslikIc.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.PnlHazirlaniyorBaslikIc.Name = "PnlHazirlaniyorBaslikIc";
-            this.PnlHazirlaniyorBaslikIc.Size = new System.Drawing.Size(380, 49);
+            this.PnlHazirlaniyorBaslikIc.Size = new System.Drawing.Size(284, 40);
             this.PnlHazirlaniyorBaslikIc.TabIndex = 0;
             // 
             // LblHazirlaniyorBaslik
@@ -752,10 +732,9 @@
             this.LblHazirlaniyorBaslik.Font = new System.Drawing.Font("Segoe UI", 8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
             this.LblHazirlaniyorBaslik.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
             this.LblHazirlaniyorBaslik.Location = new System.Drawing.Point(0, 0);
-            this.LblHazirlaniyorBaslik.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.LblHazirlaniyorBaslik.Name = "LblHazirlaniyorBaslik";
-            this.LblHazirlaniyorBaslik.Padding = new System.Windows.Forms.Padding(13, 0, 0, 0);
-            this.LblHazirlaniyorBaslik.Size = new System.Drawing.Size(147, 49);
+            this.LblHazirlaniyorBaslik.Padding = new System.Windows.Forms.Padding(10, 0, 0, 0);
+            this.LblHazirlaniyorBaslik.Size = new System.Drawing.Size(110, 40);
             this.LblHazirlaniyorBaslik.TabIndex = 2;
             this.LblHazirlaniyorBaslik.Text = "Hazırlanıyor";
             this.LblHazirlaniyorBaslik.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
@@ -771,11 +750,11 @@
             this.PnlSutunBekliyor.Controls.Add(this.PnlBekliyorBaslikDis);
             this.PnlSutunBekliyor.Dock = System.Windows.Forms.DockStyle.Top;
             this.PnlSutunBekliyor.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
-            this.PnlSutunBekliyor.Location = new System.Drawing.Point(13, 0);
-            this.PnlSutunBekliyor.Margin = new System.Windows.Forms.Padding(13, 0, 13, 0);
+            this.PnlSutunBekliyor.Location = new System.Drawing.Point(10, 0);
+            this.PnlSutunBekliyor.Margin = new System.Windows.Forms.Padding(10, 0, 10, 0);
             this.PnlSutunBekliyor.Name = "PnlSutunBekliyor";
-            this.PnlSutunBekliyor.Padding = new System.Windows.Forms.Padding(9, 9, 9, 9);
-            this.PnlSutunBekliyor.Size = new System.Drawing.Size(398, 239);
+            this.PnlSutunBekliyor.Padding = new System.Windows.Forms.Padding(7, 7, 7, 7);
+            this.PnlSutunBekliyor.Size = new System.Drawing.Size(298, 193);
             this.PnlSutunBekliyor.TabIndex = 3;
             // 
             // PnlBekliyorListe
@@ -784,11 +763,10 @@
             this.PnlBekliyorListe.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
             this.PnlBekliyorListe.Controls.Add(this.PnlOrnekBekliyorDis);
             this.PnlBekliyorListe.Dock = System.Windows.Forms.DockStyle.Top;
-            this.PnlBekliyorListe.Location = new System.Drawing.Point(9, 58);
-            this.PnlBekliyorListe.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.PnlBekliyorListe.Location = new System.Drawing.Point(7, 47);
             this.PnlBekliyorListe.Name = "PnlBekliyorListe";
-            this.PnlBekliyorListe.Padding = new System.Windows.Forms.Padding(0, 0, 0, 6);
-            this.PnlBekliyorListe.Size = new System.Drawing.Size(380, 172);
+            this.PnlBekliyorListe.Padding = new System.Windows.Forms.Padding(0, 0, 0, 5);
+            this.PnlBekliyorListe.Size = new System.Drawing.Size(284, 139);
             this.PnlBekliyorListe.TabIndex = 1;
             // 
             // PnlOrnekBekliyorDis
@@ -798,10 +776,9 @@
             this.PnlOrnekBekliyorDis.Controls.Add(this.PnlOrnekBekliyorKart);
             this.PnlOrnekBekliyorDis.Dock = System.Windows.Forms.DockStyle.Top;
             this.PnlOrnekBekliyorDis.Location = new System.Drawing.Point(0, 0);
-            this.PnlOrnekBekliyorDis.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.PnlOrnekBekliyorDis.Name = "PnlOrnekBekliyorDis";
-            this.PnlOrnekBekliyorDis.Padding = new System.Windows.Forms.Padding(7, 6, 7, 6);
-            this.PnlOrnekBekliyorDis.Size = new System.Drawing.Size(380, 166);
+            this.PnlOrnekBekliyorDis.Padding = new System.Windows.Forms.Padding(5, 5, 5, 5);
+            this.PnlOrnekBekliyorDis.Size = new System.Drawing.Size(284, 134);
             this.PnlOrnekBekliyorDis.TabIndex = 0;
             // 
             // PnlOrnekBekliyorKart
@@ -814,11 +791,11 @@
             this.PnlOrnekBekliyorKart.Controls.Add(this.PnlOrnekBekliyorIcerik);
             this.PnlOrnekBekliyorKart.Dock = System.Windows.Forms.DockStyle.Fill;
             this.PnlOrnekBekliyorKart.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
-            this.PnlOrnekBekliyorKart.Location = new System.Drawing.Point(7, 6);
-            this.PnlOrnekBekliyorKart.Margin = new System.Windows.Forms.Padding(16, 12, 0, 0);
+            this.PnlOrnekBekliyorKart.Location = new System.Drawing.Point(5, 5);
+            this.PnlOrnekBekliyorKart.Margin = new System.Windows.Forms.Padding(12, 10, 0, 0);
             this.PnlOrnekBekliyorKart.Name = "PnlOrnekBekliyorKart";
-            this.PnlOrnekBekliyorKart.Padding = new System.Windows.Forms.Padding(9, 9, 9, 9);
-            this.PnlOrnekBekliyorKart.Size = new System.Drawing.Size(366, 154);
+            this.PnlOrnekBekliyorKart.Padding = new System.Windows.Forms.Padding(7, 7, 7, 7);
+            this.PnlOrnekBekliyorKart.Size = new System.Drawing.Size(274, 124);
             this.PnlOrnekBekliyorKart.TabIndex = 8;
             // 
             // PnlOrnekBekliyorIcerik
@@ -829,11 +806,11 @@
             this.PnlOrnekBekliyorIcerik.Controls.Add(this.PnlOrnekBekliyorKalemler);
             this.PnlOrnekBekliyorIcerik.Controls.Add(this.PnlOrnekBekliyorUst);
             this.PnlOrnekBekliyorIcerik.Dock = System.Windows.Forms.DockStyle.Top;
-            this.PnlOrnekBekliyorIcerik.Location = new System.Drawing.Point(9, 9);
+            this.PnlOrnekBekliyorIcerik.Location = new System.Drawing.Point(7, 7);
             this.PnlOrnekBekliyorIcerik.Margin = new System.Windows.Forms.Padding(0);
             this.PnlOrnekBekliyorIcerik.Name = "PnlOrnekBekliyorIcerik";
-            this.PnlOrnekBekliyorIcerik.Padding = new System.Windows.Forms.Padding(3, 0, 13, 2);
-            this.PnlOrnekBekliyorIcerik.Size = new System.Drawing.Size(348, 136);
+            this.PnlOrnekBekliyorIcerik.Padding = new System.Windows.Forms.Padding(2, 0, 10, 2);
+            this.PnlOrnekBekliyorIcerik.Size = new System.Drawing.Size(260, 110);
             this.PnlOrnekBekliyorIcerik.TabIndex = 12;
             // 
             // PnlOrnekBekliyorButon
@@ -842,11 +819,11 @@
             this.PnlOrnekBekliyorButon.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
             this.PnlOrnekBekliyorButon.Controls.Add(this.BtnOrnekHazirlamayaBasla);
             this.PnlOrnekBekliyorButon.Dock = System.Windows.Forms.DockStyle.Top;
-            this.PnlOrnekBekliyorButon.Location = new System.Drawing.Point(3, 91);
+            this.PnlOrnekBekliyorButon.Location = new System.Drawing.Point(2, 73);
             this.PnlOrnekBekliyorButon.Margin = new System.Windows.Forms.Padding(0);
             this.PnlOrnekBekliyorButon.Name = "PnlOrnekBekliyorButon";
-            this.PnlOrnekBekliyorButon.Padding = new System.Windows.Forms.Padding(7, 6, 0, 0);
-            this.PnlOrnekBekliyorButon.Size = new System.Drawing.Size(332, 43);
+            this.PnlOrnekBekliyorButon.Padding = new System.Windows.Forms.Padding(5, 5, 0, 0);
+            this.PnlOrnekBekliyorButon.Size = new System.Drawing.Size(248, 35);
             this.PnlOrnekBekliyorButon.TabIndex = 17;
             // 
             // BtnOrnekHazirlamayaBasla
@@ -866,10 +843,10 @@
             this.BtnOrnekHazirlamayaBasla.IconFont = FontAwesome.Sharp.IconFont.Auto;
             this.BtnOrnekHazirlamayaBasla.IconSize = 20;
             this.BtnOrnekHazirlamayaBasla.ImageAlign = System.Drawing.ContentAlignment.MiddleRight;
-            this.BtnOrnekHazirlamayaBasla.Location = new System.Drawing.Point(7, 6);
-            this.BtnOrnekHazirlamayaBasla.Margin = new System.Windows.Forms.Padding(0, 0, 7, 0);
+            this.BtnOrnekHazirlamayaBasla.Location = new System.Drawing.Point(5, 5);
+            this.BtnOrnekHazirlamayaBasla.Margin = new System.Windows.Forms.Padding(0, 0, 5, 0);
             this.BtnOrnekHazirlamayaBasla.Name = "BtnOrnekHazirlamayaBasla";
-            this.BtnOrnekHazirlamayaBasla.Size = new System.Drawing.Size(325, 37);
+            this.BtnOrnekHazirlamayaBasla.Size = new System.Drawing.Size(243, 30);
             this.BtnOrnekHazirlamayaBasla.TabIndex = 14;
             this.BtnOrnekHazirlamayaBasla.Text = "Hazırlamaya Başla";
             this.BtnOrnekHazirlamayaBasla.UseVisualStyleBackColor = false;
@@ -880,11 +857,11 @@
             this.PnlOrnekBekliyorKalemler.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
             this.PnlOrnekBekliyorKalemler.Controls.Add(this.LblOrnekBekliyorKalemler);
             this.PnlOrnekBekliyorKalemler.Dock = System.Windows.Forms.DockStyle.Top;
-            this.PnlOrnekBekliyorKalemler.Location = new System.Drawing.Point(3, 49);
+            this.PnlOrnekBekliyorKalemler.Location = new System.Drawing.Point(2, 39);
             this.PnlOrnekBekliyorKalemler.Margin = new System.Windows.Forms.Padding(0);
             this.PnlOrnekBekliyorKalemler.Name = "PnlOrnekBekliyorKalemler";
-            this.PnlOrnekBekliyorKalemler.Padding = new System.Windows.Forms.Padding(7, 6, 0, 0);
-            this.PnlOrnekBekliyorKalemler.Size = new System.Drawing.Size(332, 42);
+            this.PnlOrnekBekliyorKalemler.Padding = new System.Windows.Forms.Padding(5, 5, 0, 0);
+            this.PnlOrnekBekliyorKalemler.Size = new System.Drawing.Size(248, 34);
             this.PnlOrnekBekliyorKalemler.TabIndex = 16;
             // 
             // LblOrnekBekliyorKalemler
@@ -893,11 +870,11 @@
             this.LblOrnekBekliyorKalemler.Dock = System.Windows.Forms.DockStyle.Top;
             this.LblOrnekBekliyorKalemler.Font = new System.Drawing.Font("Segoe UI", 6.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
             this.LblOrnekBekliyorKalemler.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
-            this.LblOrnekBekliyorKalemler.Location = new System.Drawing.Point(7, 6);
+            this.LblOrnekBekliyorKalemler.Location = new System.Drawing.Point(5, 5);
             this.LblOrnekBekliyorKalemler.Margin = new System.Windows.Forms.Padding(0);
             this.LblOrnekBekliyorKalemler.Name = "LblOrnekBekliyorKalemler";
-            this.LblOrnekBekliyorKalemler.Padding = new System.Windows.Forms.Padding(7, 0, 0, 6);
-            this.LblOrnekBekliyorKalemler.Size = new System.Drawing.Size(105, 36);
+            this.LblOrnekBekliyorKalemler.Padding = new System.Windows.Forms.Padding(5, 0, 0, 5);
+            this.LblOrnekBekliyorKalemler.Size = new System.Drawing.Size(79, 29);
             this.LblOrnekBekliyorKalemler.TabIndex = 12;
             this.LblOrnekBekliyorKalemler.Text = "1 x Cappuccino\r\n2 x Dana Bonfile\r\n";
             // 
@@ -909,11 +886,11 @@
             this.PnlOrnekBekliyorUst.Controls.Add(this.LblOrnekBekliyorSure);
             this.PnlOrnekBekliyorUst.Controls.Add(this.LblOrnekBekliyorMasa);
             this.PnlOrnekBekliyorUst.Dock = System.Windows.Forms.DockStyle.Top;
-            this.PnlOrnekBekliyorUst.Location = new System.Drawing.Point(3, 0);
+            this.PnlOrnekBekliyorUst.Location = new System.Drawing.Point(2, 0);
             this.PnlOrnekBekliyorUst.Margin = new System.Windows.Forms.Padding(0);
             this.PnlOrnekBekliyorUst.Name = "PnlOrnekBekliyorUst";
-            this.PnlOrnekBekliyorUst.Padding = new System.Windows.Forms.Padding(7, 6, 0, 0);
-            this.PnlOrnekBekliyorUst.Size = new System.Drawing.Size(332, 49);
+            this.PnlOrnekBekliyorUst.Padding = new System.Windows.Forms.Padding(5, 5, 0, 0);
+            this.PnlOrnekBekliyorUst.Size = new System.Drawing.Size(248, 39);
             this.PnlOrnekBekliyorUst.TabIndex = 15;
             // 
             // LblOrnekBekliyorIstasyon
@@ -924,11 +901,10 @@
             this.LblOrnekBekliyorIstasyon.BorderRadius = 5;
             this.LblOrnekBekliyorIstasyon.Font = new System.Drawing.Font("Segoe UI", 6.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
             this.LblOrnekBekliyorIstasyon.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
-            this.LblOrnekBekliyorIstasyon.Location = new System.Drawing.Point(280, 6);
-            this.LblOrnekBekliyorIstasyon.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.LblOrnekBekliyorIstasyon.Location = new System.Drawing.Point(209, 5);
             this.LblOrnekBekliyorIstasyon.Name = "LblOrnekBekliyorIstasyon";
-            this.LblOrnekBekliyorIstasyon.Padding = new System.Windows.Forms.Padding(11, 5, 11, 5);
-            this.LblOrnekBekliyorIstasyon.Size = new System.Drawing.Size(48, 25);
+            this.LblOrnekBekliyorIstasyon.Padding = new System.Windows.Forms.Padding(8, 4, 8, 4);
+            this.LblOrnekBekliyorIstasyon.Size = new System.Drawing.Size(36, 20);
             this.LblOrnekBekliyorIstasyon.TabIndex = 13;
             this.LblOrnekBekliyorIstasyon.Text = "Bar";
             this.LblOrnekBekliyorIstasyon.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
@@ -939,11 +915,11 @@
             this.LblOrnekBekliyorSure.Dock = System.Windows.Forms.DockStyle.Bottom;
             this.LblOrnekBekliyorSure.Font = new System.Drawing.Font("Segoe UI", 6.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
             this.LblOrnekBekliyorSure.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
-            this.LblOrnekBekliyorSure.Location = new System.Drawing.Point(7, 28);
+            this.LblOrnekBekliyorSure.Location = new System.Drawing.Point(5, 22);
             this.LblOrnekBekliyorSure.Margin = new System.Windows.Forms.Padding(0);
             this.LblOrnekBekliyorSure.Name = "LblOrnekBekliyorSure";
-            this.LblOrnekBekliyorSure.Padding = new System.Windows.Forms.Padding(3, 0, 0, 6);
-            this.LblOrnekBekliyorSure.Size = new System.Drawing.Size(88, 21);
+            this.LblOrnekBekliyorSure.Padding = new System.Windows.Forms.Padding(2, 0, 0, 5);
+            this.LblOrnekBekliyorSure.Size = new System.Drawing.Size(68, 17);
             this.LblOrnekBekliyorSure.TabIndex = 12;
             this.LblOrnekBekliyorSure.Text = "6dk - Bekliyor";
             // 
@@ -953,10 +929,10 @@
             this.LblOrnekBekliyorMasa.Dock = System.Windows.Forms.DockStyle.Top;
             this.LblOrnekBekliyorMasa.Font = new System.Drawing.Font("Segoe UI Variable Display", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
             this.LblOrnekBekliyorMasa.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
-            this.LblOrnekBekliyorMasa.Location = new System.Drawing.Point(7, 6);
-            this.LblOrnekBekliyorMasa.Margin = new System.Windows.Forms.Padding(11, 10, 11, 10);
+            this.LblOrnekBekliyorMasa.Location = new System.Drawing.Point(5, 5);
+            this.LblOrnekBekliyorMasa.Margin = new System.Windows.Forms.Padding(8, 8, 8, 8);
             this.LblOrnekBekliyorMasa.Name = "LblOrnekBekliyorMasa";
-            this.LblOrnekBekliyorMasa.Size = new System.Drawing.Size(76, 22);
+            this.LblOrnekBekliyorMasa.Size = new System.Drawing.Size(57, 17);
             this.LblOrnekBekliyorMasa.TabIndex = 10;
             this.LblOrnekBekliyorMasa.Text = "Masa 02";
             // 
@@ -966,10 +942,9 @@
             this.PnlBekliyorBaslikDis.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
             this.PnlBekliyorBaslikDis.Controls.Add(this.PnlBekliyorBaslikIc);
             this.PnlBekliyorBaslikDis.Dock = System.Windows.Forms.DockStyle.Top;
-            this.PnlBekliyorBaslikDis.Location = new System.Drawing.Point(9, 9);
-            this.PnlBekliyorBaslikDis.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.PnlBekliyorBaslikDis.Location = new System.Drawing.Point(7, 7);
             this.PnlBekliyorBaslikDis.Name = "PnlBekliyorBaslikDis";
-            this.PnlBekliyorBaslikDis.Size = new System.Drawing.Size(380, 49);
+            this.PnlBekliyorBaslikDis.Size = new System.Drawing.Size(284, 40);
             this.PnlBekliyorBaslikDis.TabIndex = 0;
             // 
             // PnlBekliyorBaslikIc
@@ -977,9 +952,8 @@
             this.PnlBekliyorBaslikIc.Controls.Add(this.LblBekliyorBaslik);
             this.PnlBekliyorBaslikIc.Dock = System.Windows.Forms.DockStyle.Top;
             this.PnlBekliyorBaslikIc.Location = new System.Drawing.Point(0, 0);
-            this.PnlBekliyorBaslikIc.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.PnlBekliyorBaslikIc.Name = "PnlBekliyorBaslikIc";
-            this.PnlBekliyorBaslikIc.Size = new System.Drawing.Size(380, 49);
+            this.PnlBekliyorBaslikIc.Size = new System.Drawing.Size(284, 40);
             this.PnlBekliyorBaslikIc.TabIndex = 0;
             // 
             // LblBekliyorBaslik
@@ -988,26 +962,24 @@
             this.LblBekliyorBaslik.Font = new System.Drawing.Font("Segoe UI", 8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
             this.LblBekliyorBaslik.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
             this.LblBekliyorBaslik.Location = new System.Drawing.Point(0, 0);
-            this.LblBekliyorBaslik.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.LblBekliyorBaslik.Name = "LblBekliyorBaslik";
-            this.LblBekliyorBaslik.Padding = new System.Windows.Forms.Padding(13, 0, 0, 0);
-            this.LblBekliyorBaslik.Size = new System.Drawing.Size(147, 49);
+            this.LblBekliyorBaslik.Padding = new System.Windows.Forms.Padding(10, 0, 0, 0);
+            this.LblBekliyorBaslik.Size = new System.Drawing.Size(110, 40);
             this.LblBekliyorBaslik.TabIndex = 2;
             this.LblBekliyorBaslik.Text = "Bekliyor";
             this.LblBekliyorBaslik.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             // 
             // UCMutfak
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.AutoScroll = true;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(245)))), ((int)(((byte)(239)))), ((int)(((byte)(230)))));
             this.Controls.Add(this.PnlAkisIcerik);
             this.Controls.Add(this.PnlUstBar);
             this.Controls.Add(this.PnlSayfaBaslik);
-            this.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.Name = "UCMutfak";
-            this.Size = new System.Drawing.Size(1300, 683);
+            this.Size = new System.Drawing.Size(975, 555);
             this.PnlSayfaBaslik.ResumeLayout(false);
             this.PnlSayfaBaslik.PerformLayout();
             this.PnlUstBar.ResumeLayout(false);
