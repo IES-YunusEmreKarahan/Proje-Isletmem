@@ -18,9 +18,9 @@ namespace ProjeIsletmem.isletmemItems
         private void InitializeComponent()
         {
             this.PnlSatirKart = new IsletmemPanel();
-            this.BtnKalemSil = new IsletmemButton();
-            this.LblKalemTutar = new IsletmemLabel();
             this.LblKalemAd = new IsletmemLabel();
+            this.LblKalemTutar = new IsletmemLabel();
+            this.BtnKalemSil = new IsletmemButton();
             this.PnlSatirKart.SuspendLayout();
             this.SuspendLayout();
             // 
@@ -41,41 +41,6 @@ namespace ProjeIsletmem.isletmemItems
             this.PnlSatirKart.Size = new System.Drawing.Size(236, 36);
             this.PnlSatirKart.TabIndex = 0;
             // 
-            // BtnKalemSil
-            // 
-            this.BtnKalemSil.BackColor = System.Drawing.Color.Transparent;
-            this.BtnKalemSil.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(47)))), ((int)(((byte)(62)))), ((int)(((byte)(51)))));
-            this.BtnKalemSil.Dock = System.Windows.Forms.DockStyle.Right;
-            this.BtnKalemSil.FlatAppearance.BorderSize = 0;
-            this.BtnKalemSil.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.BtnKalemSil.ForeColor = System.Drawing.Color.Transparent;
-            this.BtnKalemSil.IconChar = FontAwesome.Sharp.IconChar.TrashAlt;
-            this.BtnKalemSil.IconColor = System.Drawing.Color.FromArgb(((int)(((byte)(47)))), ((int)(((byte)(62)))), ((int)(((byte)(51)))));
-            this.BtnKalemSil.IconFont = FontAwesome.Sharp.IconFont.Auto;
-            this.BtnKalemSil.IconSize = 16;
-            this.BtnKalemSil.Location = new System.Drawing.Point(204, 3);
-            this.BtnKalemSil.Name = "BtnKalemSil";
-            this.BtnKalemSil.Padding = new System.Windows.Forms.Padding(0, 2, 0, 0);
-            this.BtnKalemSil.Size = new System.Drawing.Size(26, 30);
-            this.BtnKalemSil.TabIndex = 0;
-            this.BtnKalemSil.UseVisualStyleBackColor = false;
-            // 
-            // LblKalemTutar
-            // 
-            this.LblKalemTutar.AutoSize = true;
-            this.LblKalemTutar.BackColor = System.Drawing.Color.Transparent;
-            this.LblKalemTutar.Dock = System.Windows.Forms.DockStyle.Right;
-            this.LblKalemTutar.Font = new System.Drawing.Font("Segoe UI Variable Display Semib", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
-            this.LblKalemTutar.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
-            this.LblKalemTutar.Location = new System.Drawing.Point(146, 3);
-            this.LblKalemTutar.Margin = new System.Windows.Forms.Padding(0);
-            this.LblKalemTutar.Name = "LblKalemTutar";
-            this.LblKalemTutar.Padding = new System.Windows.Forms.Padding(4, 0, 6, 0);
-            this.LblKalemTutar.Size = new System.Drawing.Size(58, 30);
-            this.LblKalemTutar.TabIndex = 1;
-            this.LblKalemTutar.Text = "₺420,00";
-            this.LblKalemTutar.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            // 
             // LblKalemAd
             // 
             this.LblKalemAd.AutoEllipsis = true;
@@ -87,10 +52,44 @@ namespace ProjeIsletmem.isletmemItems
             this.LblKalemAd.Margin = new System.Windows.Forms.Padding(0);
             this.LblKalemAd.Name = "LblKalemAd";
             this.LblKalemAd.Padding = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.LblKalemAd.Size = new System.Drawing.Size(140, 30);
+            this.LblKalemAd.Size = new System.Drawing.Size(142, 30);
             this.LblKalemAd.TabIndex = 2;
             this.LblKalemAd.Text = "1x Burrata";
             this.LblKalemAd.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            // 
+            // LblKalemTutar
+            // 
+            this.LblKalemTutar.BackColor = System.Drawing.Color.Transparent;
+            this.LblKalemTutar.Dock = System.Windows.Forms.DockStyle.Right;
+            this.LblKalemTutar.Font = new System.Drawing.Font("Segoe UI Variable Display Semib", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
+            this.LblKalemTutar.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
+            this.LblKalemTutar.Location = new System.Drawing.Point(148, 3);
+            this.LblKalemTutar.Margin = new System.Windows.Forms.Padding(0);
+            this.LblKalemTutar.Name = "LblKalemTutar";
+            this.LblKalemTutar.Padding = new System.Windows.Forms.Padding(4, 0, 6, 0);
+            this.LblKalemTutar.Size = new System.Drawing.Size(56, 30);
+            this.LblKalemTutar.TabIndex = 1;
+            this.LblKalemTutar.Text = "₺420,00";
+            this.LblKalemTutar.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            // 
+            // BtnKalemSil
+            // 
+            this.BtnKalemSil.BackColor = System.Drawing.Color.Transparent;
+            this.BtnKalemSil.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(47)))), ((int)(((byte)(62)))), ((int)(((byte)(51)))));
+            this.BtnKalemSil.Dock = System.Windows.Forms.DockStyle.Right;
+            this.BtnKalemSil.FlatAppearance.BorderSize = 0;
+            this.BtnKalemSil.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.BtnKalemSil.ForeColor = System.Drawing.Color.Transparent;
+            this.BtnKalemSil.IconChar = FontAwesome.Sharp.IconChar.TrashAlt;
+            this.BtnKalemSil.IconColor = System.Drawing.Color.FromArgb(((int)(((byte)(47)))), ((int)(((byte)(62)))), ((int)(((byte)(51)))));
+            this.BtnKalemSil.IconFont = FontAwesome.Sharp.IconFont.Auto;
+            this.BtnKalemSil.IconSize = 23;
+            this.BtnKalemSil.Location = new System.Drawing.Point(204, 3);
+            this.BtnKalemSil.Name = "BtnKalemSil";
+            this.BtnKalemSil.Padding = new System.Windows.Forms.Padding(0, 2, 0, 0);
+            this.BtnKalemSil.Size = new System.Drawing.Size(26, 30);
+            this.BtnKalemSil.TabIndex = 0;
+            this.BtnKalemSil.UseVisualStyleBackColor = false;
             // 
             // UCAdisyonSatir
             // 
@@ -102,7 +101,6 @@ namespace ProjeIsletmem.isletmemItems
             this.Name = "UCAdisyonSatir";
             this.Size = new System.Drawing.Size(236, 36);
             this.PnlSatirKart.ResumeLayout(false);
-            this.PnlSatirKart.PerformLayout();
             this.ResumeLayout(false);
 
         }
