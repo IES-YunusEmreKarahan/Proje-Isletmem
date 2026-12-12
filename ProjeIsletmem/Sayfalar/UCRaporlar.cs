@@ -23,7 +23,7 @@ namespace ProjeIsletmem.Sayfalar
             DtpBitis.Value = DateTime.Today;
             BtnTarihUygula.Click += BtnTarihUygula_Click;
         }
-
+        //
         public void VerileriYenile()
         {
             if (DtpBaslangic.Value.Date > DtpBitis.Value.Date)
@@ -46,16 +46,17 @@ namespace ProjeIsletmem.Sayfalar
         {
             DateTime baslangic = DtpBaslangic.Value.Date;
             DateTime bitis = DtpBitis.Value.Date.AddDays(1).AddSeconds(-1);
-
+            //Bana lazım olan 5 sütunu istiyorum
             string sql = "SELECT AraToplam, IndirimTutari, ToplamTutar, OdemeTipi, Durum " +
                          "FROM Adisyonlar " +
                          "WHERE KapanisZamani BETWEEN @bas AND @bit";
 
+            //Veritabanı.veriGetir metodu ile sorguyu çalıştır ve sınıfı acces e bağlar
             DataTable tablo = Veritabani.VeriGetir(
                 sql,
                 new OleDbParameter("@bas", baslangic),
                 new OleDbParameter("@bit", bitis));
-
+            //Burda decimal ve int tipinde değişkenler tanımladım
             decimal netSatis = 0;
             int kapananHesap = 0;
             decimal iptalTutari = 0;
@@ -63,7 +64,7 @@ namespace ProjeIsletmem.Sayfalar
             decimal nakit = 0;
             decimal kart = 0;
             decimal cari = 0;
-
+            //Burda DataRow ve Rows u kütüphane ile çağırdım ve foreach ile tablo.Rows u döndürdüm
             foreach (DataRow satir in tablo.Rows)
             {
                 string durum = satir["Durum"] == DBNull.Value ? "" : satir["Durum"].ToString();
@@ -71,7 +72,7 @@ namespace ProjeIsletmem.Sayfalar
                 decimal araToplam = satir["AraToplam"] == DBNull.Value ? 0 : Convert.ToDecimal(satir["AraToplam"]);
                 decimal indirim = satir["IndirimTutari"] == DBNull.Value ? 0 : Convert.ToDecimal(satir["IndirimTutari"]);
                 decimal toplam = satir["ToplamTutar"] == DBNull.Value ? 0 : Convert.ToDecimal(satir["ToplamTutar"]);
-
+                //İf ile durum ve ödeme tipine göre hesaplamalar yaptım
                 if (durum == "İptal" || odemeTipi == "İptal")
                 {
                     iptalTutari += araToplam;
@@ -94,7 +95,7 @@ namespace ProjeIsletmem.Sayfalar
                     }
                 }
             }
-
+            //Ortalama hesaplaması yaptım
             decimal ortalama = 0;
             if (kapananHesap > 0)
                 ortalama = netSatis / kapananHesap;
@@ -116,19 +117,19 @@ namespace ProjeIsletmem.Sayfalar
 
             DateTime baslangic = DtpBaslangic.Value.Date;
             DateTime bitis = DtpBitis.Value.Date.AddDays(1).AddSeconds(-1);
-
+            //Burda sql sorgusu ile ürün satışlarını listeledim ve toplam adet ve toplam tutarı hesapladım
             string sql = "SELECT u.UrunAdi, SUM(d.Adet) AS ToplamAdet, SUM(d.Adet * d.BirimFiyat) AS ToplamTutar " +
                          "FROM (AdisyonDetay d INNER JOIN Adisyonlar a ON d.AdisyonID = a.AdisyonID) " +
                          "INNER JOIN Urunler u ON d.UrunID = u.UrunID " +
                          "WHERE a.Durum = 'Kapalı' AND a.KapanisZamani BETWEEN @bas AND @bit " +
                          "GROUP BY u.UrunAdi " +
                          "ORDER BY SUM(d.Adet) DESC";
-
+            //Veritabanı.veriGetir metodu ile sorguyu çalıştır ve sınıfı acces e bağlar
             DataTable tablo = Veritabani.VeriGetir(
                 sql,
                 new OleDbParameter("@bas", baslangic),
                 new OleDbParameter("@bit", bitis));
-
+            //Burda tablo.Rows.Count ile tablo boş ise "Kayıt bulunamadı." yazdırdım
             if (tablo.Rows.Count == 0)
             {
                 Label lblBos = new Label();
@@ -139,13 +140,13 @@ namespace ProjeIsletmem.Sayfalar
                 PnlUrunSatisListe.Controls.Add(lblBos);
                 return;
             }
-
+            //Burda DataRow ve Rows u kütüphane ile çağırdım ve foreach ile tablo.Rows u döndürdüm
             foreach (DataRow satir in tablo.Rows)
             {
                 string urunAdi = satir["UrunAdi"] == DBNull.Value ? "" : satir["UrunAdi"].ToString();
                 int adet = satir["ToplamAdet"] == DBNull.Value ? 0 : Convert.ToInt32(satir["ToplamAdet"]);
                 decimal tutar = satir["ToplamTutar"] == DBNull.Value ? 0 : Convert.ToDecimal(satir["ToplamTutar"]);
-
+                //Burda panel ve label oluşturdum ve ürün adı, adet ve tutarı yazdırdım
                 Panel pnl = new Panel();
                 pnl.Dock = DockStyle.Top;
                 pnl.Height = 48;
@@ -161,7 +162,7 @@ namespace ProjeIsletmem.Sayfalar
                 lblDetay.Font = new Font("Segoe UI", 8);
                 lblDetay.Location = new Point(15, 25);
                 lblDetay.Text = adet + " adet - ₺" + tutar.ToString("N2");
-
+                //Burda panel ve label ekledim ve PnlUrunSatisListe ye ekledim
                 pnl.Controls.Add(lblAd);
                 pnl.Controls.Add(lblDetay);
                 PnlUrunSatisListe.Controls.Add(pnl);
@@ -172,7 +173,7 @@ namespace ProjeIsletmem.Sayfalar
         private void KasaHareketleriniListele()
         {
             PnlKasaListe.Controls.Clear();
-
+            //Burda başlangıç ve bitiş tarihlerini aldım ve sql sorgusu ile kasa hareketlerini listeledim bunun butonlarını zatem araç kutusundan eklemiştim
             DateTime baslangic = DtpBaslangic.Value.Date;
             DateTime bitis = DtpBitis.Value.Date.AddDays(1).AddSeconds(-1);
 
@@ -181,12 +182,12 @@ namespace ProjeIsletmem.Sayfalar
                          "WHERE a.Durum = 'Kapalı' AND a.OdemeTipi IN ('Nakit', 'Kart') " +
                          "AND a.KapanisZamani BETWEEN @bas AND @bit " +
                          "ORDER BY a.KapanisZamani DESC";
-
+            //Veritabanı.veriGetir metodu ile sorguyu çalıştır ve sınıfı acces e bağlar
             DataTable tablo = Veritabani.VeriGetir(
                 sql,
                 new OleDbParameter("@bas", baslangic),
                 new OleDbParameter("@bit", bitis));
-
+            //Burda tablo.Rows.Count ile tablo boş ise Kayıt Bulunamadı yazdırdım
             if (tablo.Rows.Count == 0)
             {
                 Label lblBos = new Label();
@@ -197,7 +198,7 @@ namespace ProjeIsletmem.Sayfalar
                 PnlKasaListe.Controls.Add(lblBos);
                 return;
             }
-
+            //Burda DataRow ve Rows u kütüphane ile çağırdım ve foreach ile tablo.Rows u döndürdüm string odemeTipi, decimal tutar, string tarih ve string masaAdi değişkenlerini tanımladım ve panel ve label oluşturdum ve PnlKasaListe ye ekledim
             foreach (DataRow satir in tablo.Rows)
             {
                 string odemeTipi = satir["OdemeTipi"] == DBNull.Value ? "" : satir["OdemeTipi"].ToString();
@@ -208,7 +209,7 @@ namespace ProjeIsletmem.Sayfalar
                 Panel pnl = new Panel();
                 pnl.Dock = DockStyle.Top;
                 pnl.Height = 68;
-
+                //Burda panel ve label oluşturdum ve ödeme tipi, tutar, tarih ve masa adını yazdırdım
                 Label lblBaslik = new Label();
                 lblBaslik.AutoSize = true;
                 lblBaslik.Font = new Font("Segoe UI", 10, FontStyle.Bold);
@@ -220,13 +221,13 @@ namespace ProjeIsletmem.Sayfalar
                 lblDetay.Font = new Font("Segoe UI", 8, FontStyle.Bold);
                 lblDetay.Location = new Point(15, 29);
                 lblDetay.Text = "₺" + tutar.ToString("N2") + " - " + tarih;
-
+                //Burda panel ve label ekledim ve PnlKasaListe ye ekledim burası zordu 
                 Label lblMasa = new Label();
                 lblMasa.AutoSize = true;
                 lblMasa.Font = new Font("Segoe UI", 8);
                 lblMasa.Location = new Point(15, 45);
                 lblMasa.Text = masaAdi;
-
+                
                 pnl.Controls.Add(lblBaslik);
                 pnl.Controls.Add(lblDetay);
                 pnl.Controls.Add(lblMasa);
