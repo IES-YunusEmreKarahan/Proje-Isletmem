@@ -108,6 +108,8 @@ namespace ProjeIsletmem.Sayfalar
      * ========================================================================================= */
     public partial class UCMutfak : UserControl
     {
+        // Aktif istasyon filtresi: "Tümü", "Mutfak" veya "Bar"
+        string aktifMutfakTipi = "Tümü";
         public UCMutfak()
         {
             InitializeComponent();
@@ -119,6 +121,8 @@ namespace ProjeIsletmem.Sayfalar
 
             this.Load += UCMutfak_Load;
             this.VisibleChanged += UCMutfak_VisibleChanged;
+            BtnIstasyonFiltre.Click += BtnIstasyonFiltre_Click;
+            BtnGecmisiGoster.Click += BtnGecmisiGoster_Click;
         }
 
         private void UCMutfak_Load(object sender, EventArgs e)
@@ -169,10 +173,22 @@ namespace ProjeIsletmem.Sayfalar
                                FROM ((AdisyonDetay d INNER JOIN Adisyonlar a ON d.AdisyonID = a.AdisyonID)
                                INNER JOIN Masalar m ON a.MasaID = m.MasaID)
                                INNER JOIN Urunler u ON d.UrunID = u.UrunID
-                               WHERE a.Durum = 'Açık' AND d.MutfakDurumu IN ('Bekliyor', 'Hazırlanıyor', 'Hazır')
-                               ORDER BY d.SiparisSaati";
+                               WHERE a.Durum = 'Açık' AND d.MutfakDurumu IN ('Bekliyor', 'Hazırlanıyor', 'Hazır')";
 
-                DataTable dt = Veritabani.VeriGetir(sql);
+                DataTable dt;
+
+                // Bir istasyon seçiliyse sadece o istasyonun siparişlerini getir
+                if (aktifMutfakTipi != "Tümü")
+                {
+                    sql = sql + " AND u.MutfakTipi = @p1";
+                    sql = sql + " ORDER BY d.SiparisSaati";
+                    dt = Veritabani.VeriGetir(sql, new OleDbParameter("@p1", aktifMutfakTipi));
+                }
+                else
+                {
+                    sql = sql + " ORDER BY d.SiparisSaati";
+                    dt = Veritabani.VeriGetir(sql);
+                }
 
                 foreach (DataRow satir in dt.Rows)
                 {
@@ -252,6 +268,70 @@ namespace ProjeIsletmem.Sayfalar
             catch (Exception ex)
             {
                 MessageBox.Show("Sipariş durumu güncellenemedi: " + ex.Message, "Hata");
+            }
+        }
+
+        // İstasyon butonuna tıkladıkça Tümü -> Mutfak -> Bar -> Tümü
+        private void BtnIstasyonFiltre_Click(object sender, EventArgs e)
+        {
+            if (aktifMutfakTipi == "Tümü")
+            {
+                aktifMutfakTipi = "Mutfak";
+                BtnIstasyonFiltre.Text = "Mutfak";
+            }
+            else if (aktifMutfakTipi == "Mutfak")
+            {
+                aktifMutfakTipi = "Bar";
+                BtnIstasyonFiltre.Text = "Bar";
+            }
+            else
+            {
+                aktifMutfakTipi = "Tümü";
+                BtnIstasyonFiltre.Text = "Tüm Mutfaklar";
+            }
+
+            SiparisleriListele();
+        }
+
+        // Son servis edilen siparişleri mesaj kutusunda göster
+        private void BtnGecmisiGoster_Click(object sender, EventArgs e)
+        {
+            try
+            {
+                string sql = @"SELECT TOP 20 m.MasaAdi, u.UrunAdi, d.Adet, u.MutfakTipi, d.SiparisSaati
+                               FROM ((AdisyonDetay d INNER JOIN Adisyonlar a ON d.AdisyonID = a.AdisyonID)
+                               INNER JOIN Masalar m ON a.MasaID = m.MasaID)
+                               INNER JOIN Urunler u ON d.UrunID = u.UrunID
+                               WHERE d.MutfakDurumu = 'Servis Edildi'
+                               ORDER BY d.SiparisSaati DESC, d.DetayID DESC";
+
+                DataTable dt = Veritabani.VeriGetir(sql);
+
+                if (dt.Rows.Count == 0)
+                {
+                    MessageBox.Show("Henüz servis edilmiş sipariş yok.", "Geçmiş");
+                    return;
+                }
+
+                string mesaj = "";
+                foreach (DataRow satir in dt.Rows)
+                {
+                    string saat = "";
+                    if (satir["SiparisSaati"] != DBNull.Value)
+                    {
+                        saat = Convert.ToDateTime(satir["SiparisSaati"]).ToString("dd.MM.yyyy HH:mm");
+                    }
+
+                    mesaj = mesaj + saat + "   " + satir["MasaAdi"].ToString() + "   "
+                        + satir["Adet"].ToString() + " x " + satir["UrunAdi"].ToString()
+                        + "   (" + satir["MutfakTipi"].ToString() + ")" + Environment.NewLine;
+                }
+
+                MessageBox.Show(mesaj, "Servis Edilen Siparişler");
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Geçmiş listelenirken hata oluştu: " + ex.Message, "Hata");
             }
         }
     }
