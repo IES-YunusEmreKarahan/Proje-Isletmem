@@ -6,126 +6,238 @@ using System.Drawing;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using System.Data.OleDb;
 using System.Windows.Forms;
 
 namespace ProjeIsletmem.Sayfalar
 {
-    /* =========================================================================================
-     * RAPORLAR & KASA SAYFASI (UCRaporlar) — GÖREV REHBERİ
-     * =========================================================================================
-     * ⚠️ ÖNEMLİ NOT:
-     * Kodu yazıp test ettikten sonra, ödev tesliminden önce bu açıklama yorumlarını silmeyi unutma!
-     * Takıldığın herhangi bir adımı kopyalayıp yapay zekaya "Bu adımı C# WinForms'ta nasıl yaparım,
-     * mantığını anlatır mısın?" şeklinde sorarak yardım alabilirsin.
-     *
-     * -----------------------------------------------------------------------------------------
-     * 1) BU SAYFANIN AMACI NEDİR?
-     * -----------------------------------------------------------------------------------------
-     * Seçilen Başlangıç ve Bitiş tarihleri arasındaki işletme cirosunu, kapanan hesap sayısını,
-     * indirim/ikram tutarını, ödeme türlerine göre tahsilat dağılımını, en çok satılan ürünleri
-     * ve son kasa hareketlerini özetler.
-     *
-     * -----------------------------------------------------------------------------------------
-     * 2) KULLANACAĞIN ACCESS TABLOLARI VE BİREBİR SÜTUN ADLARI (IsletmemDB.accdb)
-     * -----------------------------------------------------------------------------------------
-     * - Adisyonlar Tablosu:
-     *     AdisyonID, MasaID, MusteriID, Mekan, AcilisZamani, KapanisZamani, SiparisNotu,
-     *     AraToplam, IndirimTutari, OdemeTipi ("Nakit", "Kart", "Cari", "İkram", "İptal"),
-     *     Durum ("Açık", "Kapalı", "İptal"), ToplamTutar
-     * - Masalar Tablosu (MasaID üzerinden MasaAdi almak için):
-     *     MasaID, MasaAdi
-     * - AdisyonDetay Tablosu (Ürün satış adetleri ve tutarları için):
-     *     DetayID, AdisyonID, UrunID, Adet, BirimFiyat
-     * - Urunler Tablosu (UrunID üzerinden UrunAdi almak için):
-     *     UrunID, UrunAdi
-     *
-     * -----------------------------------------------------------------------------------------
-     * 3) TASARIMDA YAPACAĞIN DÜZENLEMELER VE LEGO PARÇALARI
-     * -----------------------------------------------------------------------------------------
-     * A) Tarih Seçicileri (DateTimePicker) Ekleme:
-     *    - UCRaporlar tasarım ekranında PnlBaslangicTarih içindeki "LblBaslangicTarihYerTutucu"
-     *      etiketini sil; yerine Toolbox'tan DateTimePicker koy -> Adı: DtpBaslangic,
-     *      Format = Short, Dock = Fill yap.
-     *    - Aynı şekilde PnlBitisTarih içindeki "LblBitisTarihYerTutucu" etiketini sil; yerine
-     *      DateTimePicker koy -> Adı: DtpBitis, Format = Short, Dock = Fill yap.
-     *
-     * B) İsteğe Bağlı Küçük Satır UserControl'leri (veya basit Panel/Label üretimi):
-     *    - Ürün Satışları listesi (PnlUrunSatisListe) içinde örnek duran "PnlOrnekUrunSatir1"
-     *      yapısına benzer küçük bir UCRaporUrunSatir (Ürün Adı + "X adet · ₺Y" detayı)
-     *      oluşturabilirsin.
-     *    - Kasa & Gün Sonu listesi (PnlKasaListe) içinde örnek duran "PnlOrnekKasaSatir1"
-     *      yapısına benzer küçük bir UCKasaSatir ("Nakit tahsilat", "₺1.400 · Tarih", "Masa 02")
-     *      oluşturabilirsin.
-     *    (İpucu: VS 2026'da UserControl eklemek için isletmemItems'a Sınıf ekleyip ": UserControl"
-     *     mirası vererek tasarım ekranını açabilirsin; UCMasaKart.cs örneğine bakabilirsin.)
-     *
-     * -----------------------------------------------------------------------------------------
-     * 4) BU SAYFADAKİ HAZIR KONTROL ADLARI (Designer'daki İsimler)
-     * -----------------------------------------------------------------------------------------
-     * - Tarih Filtresi:
-     *     PnlBaslangicTarih      -> İçine DtpBaslangic koyacağın panel
-     *     PnlBitisTarih          -> İçine DtpBitis koyacağın panel
-     *     BtnTarihUygula         -> "Uygula" butonu (Click olayında raporu tarih aralığına göre yenile)
-     * - 5 Özet Kart Etiketi:
-     *     LblNetSatis            -> Net satış tutarı (Nakit + Kart + Cari kapanan toplamı)
-     *     LblKapananHesap        -> Kapanan hesap sayısı
-     *     LblIade                -> İptal edilen adisyonların AraToplam tutarı (LblIadeBaslik.Text = "İptal" yapabilirsin)
-     *     LblIndirimIkram        -> Toplam IndirimTutari + İkram edilen adisyonların AraToplam'ı
-     *     LblOrtalamaHesap       -> Net Satış / Kapanan Hesap Sayısı (Sıfıra bölünme kontrolü yap!)
-     * - Tahsilat Kırılımı Etiketleri (Hazır sabit etiketler, sadece .Text değişecek):
-     *     LblTahsilatNakitTutar  -> Nakit tahsilat toplamı
-     *     LblTahsilatKartTutar   -> Kart tahsilat toplamı
-     *     LblTahsilatCariTutar   -> Cari tahsilat toplamı
-     * - Dinamik Listeler:
-     *     PnlUrunSatisListe      -> Ürün satış satırlarının ekleneceği panel
-     *     PnlKasaListe           -> Kasa tahsilat hareketlerinin ekleneceği panel
-     *
-     * -----------------------------------------------------------------------------------------
-     * 5) ADIM ADIM KODLAMA PLANI
-     * -----------------------------------------------------------------------------------------
-     * ADIM 1: Tarih aralığını alırken başlangıç tarihini DtpBaslangic.Value.Date (günün 00:00'ı),
-     *         bitiş tarihini DtpBitis.Value.Date.AddDays(1).AddSeconds(-1) (günün 23:59:59'u) al
-     *         ve OleDb parametresi olarak gönder.
-     *
-     * ADIM 2: OzetVeTahsilatHesapla() metodu yaz:
-     *         - Seçili tarih aralığındaki (KapanisZamani BETWEEN @bas AND @bit) Adisyonlar kayıtlarını çek.
-     *         - Nakit, Kart, Cari toplamlarını hesaplayıp LblTahsilatNakitTutar, LblTahsilatKartTutar,
-     *           LblTahsilatCariTutar etiketlerine yazdır.
-     *         - Net satış, Kapanan hesap adedi, İptal tutarı, İndirim/İkram toplamı ve Ortalama hesap
-     *           değerlerini üstteki 5 özet etiketine yazdır (kapananAdet > 0 ise netSatis / kapananAdet).
-     *
-     * ADIM 3: UrunSatislariniListele() metodu yaz:
-     *         - PnlUrunSatisListe.Controls.Clear() yap.
-     *         - ⚠️ ACCESS SQL İPUCU (Access'te 3 tablo INNER JOIN yapılırken ilk JOIN parantez içine alınmalıdır!):
-     *           SELECT u.UrunAdi, SUM(d.Adet) AS ToplamAdet, SUM(d.Adet * d.BirimFiyat) AS ToplamTutar
-     *           FROM (AdisyonDetay d INNER JOIN Adisyonlar a ON d.AdisyonID = a.AdisyonID)
-     *           INNER JOIN Urunler u ON d.UrunID = u.UrunID
-     *           WHERE a.Durum = 'Kapalı' AND a.KapanisZamani BETWEEN @bas AND @bit
-     *           GROUP BY u.UrunAdi ORDER BY SUM(d.Adet) DESC
-     *         - Gelen her ürün için satır oluşturup PnlUrunSatisListe'ye ekle.
-     *
-     * ADIM 4: KasaHareketleriniListele() metodu yaz:
-     *         - PnlKasaListe.Controls.Clear() yap.
-     *         - SQL:
-     *           SELECT a.OdemeTipi, a.ToplamTutar, a.KapanisZamani, m.MasaAdi
-     *           FROM Adisyonlar a INNER JOIN Masalar m ON a.MasaID = m.MasaID
-     *           WHERE a.Durum = 'Kapalı' AND a.OdemeTipi IN ('Nakit', 'Kart')
-     *             AND a.KapanisZamani BETWEEN @bas AND @bit
-     *           ORDER BY a.KapanisZamani DESC
-     *         - Gelen her kaydı PnlKasaListe'ye satır olarak ekle.
-     *
-     * ADIM 5: BtnTarihUygula_Click olayında ve aşağıdaki VerileriYenile() metodunda bu 3 metodu çağır.
-     * ========================================================================================= */
+   
     public partial class UCRaporlar : UserControl
     {
         public UCRaporlar()
         {
             InitializeComponent();
+
+            LblIadeBaslik.Text = "İptal";
+            DtpBaslangic.Value = new DateTime(DateTime.Today.Year, DateTime.Today.Month, 1);
+            DtpBitis.Value = DateTime.Today;
+            BtnTarihUygula.Click += BtnTarihUygula_Click;
         }
 
         public void VerileriYenile()
         {
-            // TODO: OzetVeTahsilatHesapla(), UrunSatislariniListele() ve KasaHareketleriniListele() metotlarını burada çağır.
+            if (DtpBaslangic.Value.Date > DtpBitis.Value.Date)
+            {
+                MessageBox.Show("Başlangıç tarihi bitiş tarihinden büyük olamaz.");
+                return;
+            }
+
+            OzetVeTahsilatHesapla();
+            UrunSatislariniListele();
+            KasaHareketleriniListele();
+        }
+
+        private void BtnTarihUygula_Click(object sender, EventArgs e)
+        {
+            VerileriYenile();
+        }
+
+        private void OzetVeTahsilatHesapla()
+        {
+            DateTime baslangic = DtpBaslangic.Value.Date;
+            DateTime bitis = DtpBitis.Value.Date.AddDays(1).AddSeconds(-1);
+
+            string sql = "SELECT AraToplam, IndirimTutari, ToplamTutar, OdemeTipi, Durum " +
+                         "FROM Adisyonlar " +
+                         "WHERE KapanisZamani BETWEEN @bas AND @bit";
+
+            DataTable tablo = Veritabani.VeriGetir(
+                sql,
+                new OleDbParameter("@bas", baslangic),
+                new OleDbParameter("@bit", bitis));
+
+            decimal netSatis = 0;
+            int kapananHesap = 0;
+            decimal iptalTutari = 0;
+            decimal indirimIkram = 0;
+            decimal nakit = 0;
+            decimal kart = 0;
+            decimal cari = 0;
+
+            foreach (DataRow satir in tablo.Rows)
+            {
+                string durum = satir["Durum"] == DBNull.Value ? "" : satir["Durum"].ToString();
+                string odemeTipi = satir["OdemeTipi"] == DBNull.Value ? "" : satir["OdemeTipi"].ToString();
+                decimal araToplam = satir["AraToplam"] == DBNull.Value ? 0 : Convert.ToDecimal(satir["AraToplam"]);
+                decimal indirim = satir["IndirimTutari"] == DBNull.Value ? 0 : Convert.ToDecimal(satir["IndirimTutari"]);
+                decimal toplam = satir["ToplamTutar"] == DBNull.Value ? 0 : Convert.ToDecimal(satir["ToplamTutar"]);
+
+                if (durum == "İptal" || odemeTipi == "İptal")
+                {
+                    iptalTutari += araToplam;
+                }
+                else if (durum == "Kapalı")
+                {
+                    if (odemeTipi == "İkram")
+                    {
+                        indirimIkram += araToplam;
+                    }
+                    else
+                    {
+                        netSatis += toplam;
+                        kapananHesap++;
+                        indirimIkram += indirim;
+
+                        if (odemeTipi == "Nakit") nakit += toplam;
+                        else if (odemeTipi == "Kart") kart += toplam;
+                        else if (odemeTipi == "Cari") cari += toplam;
+                    }
+                }
+            }
+
+            decimal ortalama = 0;
+            if (kapananHesap > 0)
+                ortalama = netSatis / kapananHesap;
+
+            LblNetSatis.Text = "₺" + netSatis.ToString("N2");
+            LblKapananHesap.Text = kapananHesap.ToString();
+            LblIade.Text = "₺" + iptalTutari.ToString("N2");
+            LblIndirimIkram.Text = "₺" + indirimIkram.ToString("N2");
+            LblOrtalamaHesap.Text = "₺" + ortalama.ToString("N2");
+
+            LblTahsilatNakitTutar.Text = "₺" + nakit.ToString("N2");
+            LblTahsilatKartTutar.Text = "₺" + kart.ToString("N2");
+            LblTahsilatCariTutar.Text = "₺" + cari.ToString("N2");
+        }
+
+        private void UrunSatislariniListele()
+        {
+            PnlUrunSatisListe.Controls.Clear();
+
+            DateTime baslangic = DtpBaslangic.Value.Date;
+            DateTime bitis = DtpBitis.Value.Date.AddDays(1).AddSeconds(-1);
+
+            string sql = "SELECT u.UrunAdi, SUM(d.Adet) AS ToplamAdet, SUM(d.Adet * d.BirimFiyat) AS ToplamTutar " +
+                         "FROM (AdisyonDetay d INNER JOIN Adisyonlar a ON d.AdisyonID = a.AdisyonID) " +
+                         "INNER JOIN Urunler u ON d.UrunID = u.UrunID " +
+                         "WHERE a.Durum = 'Kapalı' AND a.KapanisZamani BETWEEN @bas AND @bit " +
+                         "GROUP BY u.UrunAdi " +
+                         "ORDER BY SUM(d.Adet) DESC";
+
+            DataTable tablo = Veritabani.VeriGetir(
+                sql,
+                new OleDbParameter("@bas", baslangic),
+                new OleDbParameter("@bit", bitis));
+
+            if (tablo.Rows.Count == 0)
+            {
+                Label lblBos = new Label();
+                lblBos.AutoSize = true;
+                lblBos.Font = new Font("Segoe UI", 8);
+                lblBos.Location = new Point(15, 10);
+                lblBos.Text = "Kayıt bulunamadı.";
+                PnlUrunSatisListe.Controls.Add(lblBos);
+                return;
+            }
+
+            foreach (DataRow satir in tablo.Rows)
+            {
+                string urunAdi = satir["UrunAdi"] == DBNull.Value ? "" : satir["UrunAdi"].ToString();
+                int adet = satir["ToplamAdet"] == DBNull.Value ? 0 : Convert.ToInt32(satir["ToplamAdet"]);
+                decimal tutar = satir["ToplamTutar"] == DBNull.Value ? 0 : Convert.ToDecimal(satir["ToplamTutar"]);
+
+                Panel pnl = new Panel();
+                pnl.Dock = DockStyle.Top;
+                pnl.Height = 48;
+
+                Label lblAd = new Label();
+                lblAd.AutoSize = true;
+                lblAd.Font = new Font("Segoe UI", 10, FontStyle.Bold);
+                lblAd.Location = new Point(15, 6);
+                lblAd.Text = urunAdi;
+
+                Label lblDetay = new Label();
+                lblDetay.AutoSize = true;
+                lblDetay.Font = new Font("Segoe UI", 8);
+                lblDetay.Location = new Point(15, 25);
+                lblDetay.Text = adet + " adet - ₺" + tutar.ToString("N2");
+
+                pnl.Controls.Add(lblAd);
+                pnl.Controls.Add(lblDetay);
+                PnlUrunSatisListe.Controls.Add(pnl);
+                pnl.BringToFront();
+            }
+        }
+
+        private void KasaHareketleriniListele()
+        {
+            PnlKasaListe.Controls.Clear();
+
+            DateTime baslangic = DtpBaslangic.Value.Date;
+            DateTime bitis = DtpBitis.Value.Date.AddDays(1).AddSeconds(-1);
+
+            string sql = "SELECT a.OdemeTipi, a.ToplamTutar, a.KapanisZamani, m.MasaAdi " +
+                         "FROM Adisyonlar a INNER JOIN Masalar m ON a.MasaID = m.MasaID " +
+                         "WHERE a.Durum = 'Kapalı' AND a.OdemeTipi IN ('Nakit', 'Kart') " +
+                         "AND a.KapanisZamani BETWEEN @bas AND @bit " +
+                         "ORDER BY a.KapanisZamani DESC";
+
+            DataTable tablo = Veritabani.VeriGetir(
+                sql,
+                new OleDbParameter("@bas", baslangic),
+                new OleDbParameter("@bit", bitis));
+
+            if (tablo.Rows.Count == 0)
+            {
+                Label lblBos = new Label();
+                lblBos.AutoSize = true;
+                lblBos.Font = new Font("Segoe UI", 8);
+                lblBos.Location = new Point(15, 10);
+                lblBos.Text = "Kayıt bulunamadı.";
+                PnlKasaListe.Controls.Add(lblBos);
+                return;
+            }
+
+            foreach (DataRow satir in tablo.Rows)
+            {
+                string odemeTipi = satir["OdemeTipi"] == DBNull.Value ? "" : satir["OdemeTipi"].ToString();
+                decimal tutar = satir["ToplamTutar"] == DBNull.Value ? 0 : Convert.ToDecimal(satir["ToplamTutar"]);
+                string tarih = satir["KapanisZamani"] == DBNull.Value ? "" : Convert.ToDateTime(satir["KapanisZamani"]).ToString("dd.MM.yyyy HH:mm");
+                string masaAdi = satir["MasaAdi"] == DBNull.Value ? "" : satir["MasaAdi"].ToString();
+
+                Panel pnl = new Panel();
+                pnl.Dock = DockStyle.Top;
+                pnl.Height = 68;
+
+                Label lblBaslik = new Label();
+                lblBaslik.AutoSize = true;
+                lblBaslik.Font = new Font("Segoe UI", 10, FontStyle.Bold);
+                lblBaslik.Location = new Point(15, 8);
+                lblBaslik.Text = odemeTipi + " tahsilat";
+
+                Label lblDetay = new Label();
+                lblDetay.AutoSize = true;
+                lblDetay.Font = new Font("Segoe UI", 8, FontStyle.Bold);
+                lblDetay.Location = new Point(15, 29);
+                lblDetay.Text = "₺" + tutar.ToString("N2") + " - " + tarih;
+
+                Label lblMasa = new Label();
+                lblMasa.AutoSize = true;
+                lblMasa.Font = new Font("Segoe UI", 8);
+                lblMasa.Location = new Point(15, 45);
+                lblMasa.Text = masaAdi;
+
+                pnl.Controls.Add(lblBaslik);
+                pnl.Controls.Add(lblDetay);
+                pnl.Controls.Add(lblMasa);
+                PnlKasaListe.Controls.Add(pnl);
+                pnl.BringToFront();
+            }
+        }
+
+        private void dateTimePicker1_ValueChanged(object sender, EventArgs e)
+        {
+
         }
     }
 }
