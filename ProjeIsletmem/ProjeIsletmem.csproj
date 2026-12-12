@@ -73,6 +73,12 @@
     <Compile Include="isletmemItems\UCMasaKart.Designer.cs">
       <DependentUpon>UCMasaKart.cs</DependentUpon>
     </Compile>
+    <Compile Include="isletmemItems\UCMutfakKart.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="isletmemItems\UCMutfakKart.Designer.cs">
+      <DependentUpon>UCMutfakKart.cs</DependentUpon>
+    </Compile>
     <Compile Include="isletmemItems\UCUrunKart.cs">
       <SubType>UserControl</SubType>
     </Compile>
@@ -136,6 +142,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="isletmemItems\UCMasaKart.resx">
       <DependentUpon>UCMasaKart.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="isletmemItems\UCMutfakKart.resx">
+      <DependentUpon>UCMutfakKart.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="isletmemItems\UCUrunKart.resx">
       <DependentUpon>UCUrunKart.cs</DependentUpon>
