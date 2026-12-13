@@ -87,10 +87,10 @@ namespace ProjeIsletmem.Sayfalar
             this.PnlTarihBar = new System.Windows.Forms.Panel();
             this.BtnTarihUygula = new IsletmemButton();
             this.PnlBitisTarih = new IsletmemPanel();
-            this.LblBitisTarihYerTutucu = new System.Windows.Forms.Label();
+            this.DtpBitis = new System.Windows.Forms.DateTimePicker();
             this.LblBitisBaslik = new System.Windows.Forms.Label();
             this.PnlBaslangicTarih = new IsletmemPanel();
-            this.LblBaslangicTarihYerTutucu = new System.Windows.Forms.Label();
+            this.DtpBaslangic = new System.Windows.Forms.DateTimePicker();
             this.LblBaslangicBaslik = new System.Windows.Forms.Label();
             this.PnlSatisBaslikBar = new System.Windows.Forms.Panel();
             this.LblSatisRaporuBaslik = new System.Windows.Forms.Label();
@@ -225,11 +225,11 @@ namespace ProjeIsletmem.Sayfalar
             // LblOrnekKasaBaslik2
             // 
             this.LblOrnekKasaBaslik2.AutoSize = true;
-            this.LblOrnekKasaBaslik2.Font = new System.Drawing.Font("Segoe UI Variable Display", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
+            this.LblOrnekKasaBaslik2.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
             this.LblOrnekKasaBaslik2.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
             this.LblOrnekKasaBaslik2.Location = new System.Drawing.Point(15, 8);
             this.LblOrnekKasaBaslik2.Name = "LblOrnekKasaBaslik2";
-            this.LblOrnekKasaBaslik2.Size = new System.Drawing.Size(90, 17);
+            this.LblOrnekKasaBaslik2.Size = new System.Drawing.Size(97, 16);
             this.LblOrnekKasaBaslik2.TabIndex = 0;
             this.LblOrnekKasaBaslik2.Text = "Nakit tahsilat";
             // 
@@ -269,11 +269,11 @@ namespace ProjeIsletmem.Sayfalar
             // LblOrnekKasaBaslik1
             // 
             this.LblOrnekKasaBaslik1.AutoSize = true;
-            this.LblOrnekKasaBaslik1.Font = new System.Drawing.Font("Segoe UI Variable Display", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
+            this.LblOrnekKasaBaslik1.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
             this.LblOrnekKasaBaslik1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
             this.LblOrnekKasaBaslik1.Location = new System.Drawing.Point(15, 8);
             this.LblOrnekKasaBaslik1.Name = "LblOrnekKasaBaslik1";
-            this.LblOrnekKasaBaslik1.Size = new System.Drawing.Size(90, 17);
+            this.LblOrnekKasaBaslik1.Size = new System.Drawing.Size(97, 16);
             this.LblOrnekKasaBaslik1.TabIndex = 0;
             this.LblOrnekKasaBaslik1.Text = "Nakit tahsilat";
             // 
@@ -394,11 +394,11 @@ namespace ProjeIsletmem.Sayfalar
             // LblOrnekUrunAd2
             // 
             this.LblOrnekUrunAd2.AutoSize = true;
-            this.LblOrnekUrunAd2.Font = new System.Drawing.Font("Segoe UI Variable Display", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
+            this.LblOrnekUrunAd2.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
             this.LblOrnekUrunAd2.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
             this.LblOrnekUrunAd2.Location = new System.Drawing.Point(15, 6);
             this.LblOrnekUrunAd2.Name = "LblOrnekUrunAd2";
-            this.LblOrnekUrunAd2.Size = new System.Drawing.Size(82, 17);
+            this.LblOrnekUrunAd2.Size = new System.Drawing.Size(96, 16);
             this.LblOrnekUrunAd2.TabIndex = 0;
             this.LblOrnekUrunAd2.Text = "Sezar Salata";
             // 
@@ -426,11 +426,11 @@ namespace ProjeIsletmem.Sayfalar
             // LblOrnekUrunAd1
             // 
             this.LblOrnekUrunAd1.AutoSize = true;
-            this.LblOrnekUrunAd1.Font = new System.Drawing.Font("Segoe UI Variable Display", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
+            this.LblOrnekUrunAd1.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
             this.LblOrnekUrunAd1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
             this.LblOrnekUrunAd1.Location = new System.Drawing.Point(15, 6);
             this.LblOrnekUrunAd1.Name = "LblOrnekUrunAd1";
-            this.LblOrnekUrunAd1.Size = new System.Drawing.Size(92, 17);
+            this.LblOrnekUrunAd1.Size = new System.Drawing.Size(102, 16);
             this.LblOrnekUrunAd1.TabIndex = 0;
             this.LblOrnekUrunAd1.Text = "Izgara Somon";
             // 
@@ -509,11 +509,11 @@ namespace ProjeIsletmem.Sayfalar
             // LblTahsilatCariAd
             // 
             this.LblTahsilatCariAd.AutoSize = true;
-            this.LblTahsilatCariAd.Font = new System.Drawing.Font("Segoe UI Variable Display", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
+            this.LblTahsilatCariAd.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
             this.LblTahsilatCariAd.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
             this.LblTahsilatCariAd.Location = new System.Drawing.Point(15, 6);
             this.LblTahsilatCariAd.Name = "LblTahsilatCariAd";
-            this.LblTahsilatCariAd.Size = new System.Drawing.Size(33, 17);
+            this.LblTahsilatCariAd.Size = new System.Drawing.Size(35, 16);
             this.LblTahsilatCariAd.TabIndex = 0;
             this.LblTahsilatCariAd.Text = "Cari";
             // 
@@ -541,11 +541,11 @@ namespace ProjeIsletmem.Sayfalar
             // LblTahsilatKartAd
             // 
             this.LblTahsilatKartAd.AutoSize = true;
-            this.LblTahsilatKartAd.Font = new System.Drawing.Font("Segoe UI Variable Display", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
+            this.LblTahsilatKartAd.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
             this.LblTahsilatKartAd.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
             this.LblTahsilatKartAd.Location = new System.Drawing.Point(15, 6);
             this.LblTahsilatKartAd.Name = "LblTahsilatKartAd";
-            this.LblTahsilatKartAd.Size = new System.Drawing.Size(34, 17);
+            this.LblTahsilatKartAd.Size = new System.Drawing.Size(34, 16);
             this.LblTahsilatKartAd.TabIndex = 0;
             this.LblTahsilatKartAd.Text = "Kart";
             // 
@@ -573,11 +573,11 @@ namespace ProjeIsletmem.Sayfalar
             // LblTahsilatNakitAd
             // 
             this.LblTahsilatNakitAd.AutoSize = true;
-            this.LblTahsilatNakitAd.Font = new System.Drawing.Font("Segoe UI Variable Display", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
+            this.LblTahsilatNakitAd.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
             this.LblTahsilatNakitAd.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
             this.LblTahsilatNakitAd.Location = new System.Drawing.Point(15, 6);
             this.LblTahsilatNakitAd.Name = "LblTahsilatNakitAd";
-            this.LblTahsilatNakitAd.Size = new System.Drawing.Size(41, 17);
+            this.LblTahsilatNakitAd.Size = new System.Drawing.Size(43, 16);
             this.LblTahsilatNakitAd.TabIndex = 0;
             this.LblTahsilatNakitAd.Text = "Nakit";
             // 
@@ -640,10 +640,10 @@ namespace ProjeIsletmem.Sayfalar
             // LblOrtalamaHesap
             // 
             this.LblOrtalamaHesap.AutoSize = true;
-            this.LblOrtalamaHesap.Font = new System.Drawing.Font("Segoe UI Variable Display", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
+            this.LblOrtalamaHesap.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
             this.LblOrtalamaHesap.Location = new System.Drawing.Point(20, 34);
             this.LblOrtalamaHesap.Name = "LblOrtalamaHesap";
-            this.LblOrtalamaHesap.Size = new System.Drawing.Size(99, 26);
+            this.LblOrtalamaHesap.Size = new System.Drawing.Size(100, 24);
             this.LblOrtalamaHesap.TabIndex = 1;
             this.LblOrtalamaHesap.Text = "₺2.960,00";
             // 
@@ -675,10 +675,10 @@ namespace ProjeIsletmem.Sayfalar
             // LblIndirimIkram
             // 
             this.LblIndirimIkram.AutoSize = true;
-            this.LblIndirimIkram.Font = new System.Drawing.Font("Segoe UI Variable Display", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
+            this.LblIndirimIkram.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
             this.LblIndirimIkram.Location = new System.Drawing.Point(20, 34);
             this.LblIndirimIkram.Name = "LblIndirimIkram";
-            this.LblIndirimIkram.Size = new System.Drawing.Size(96, 26);
+            this.LblIndirimIkram.Size = new System.Drawing.Size(100, 24);
             this.LblIndirimIkram.TabIndex = 1;
             this.LblIndirimIkram.Text = "₺1.760,00";
             // 
@@ -710,10 +710,10 @@ namespace ProjeIsletmem.Sayfalar
             // LblIade
             // 
             this.LblIade.AutoSize = true;
-            this.LblIade.Font = new System.Drawing.Font("Segoe UI Variable Display", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
+            this.LblIade.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
             this.LblIade.Location = new System.Drawing.Point(20, 34);
             this.LblIade.Name = "LblIade";
-            this.LblIade.Size = new System.Drawing.Size(61, 26);
+            this.LblIade.Size = new System.Drawing.Size(61, 24);
             this.LblIade.TabIndex = 1;
             this.LblIade.Text = "₺0,00";
             // 
@@ -745,10 +745,10 @@ namespace ProjeIsletmem.Sayfalar
             // LblKapananHesap
             // 
             this.LblKapananHesap.AutoSize = true;
-            this.LblKapananHesap.Font = new System.Drawing.Font("Segoe UI Variable Display", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
+            this.LblKapananHesap.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
             this.LblKapananHesap.Location = new System.Drawing.Point(20, 34);
             this.LblKapananHesap.Name = "LblKapananHesap";
-            this.LblKapananHesap.Size = new System.Drawing.Size(23, 26);
+            this.LblKapananHesap.Size = new System.Drawing.Size(21, 24);
             this.LblKapananHesap.TabIndex = 1;
             this.LblKapananHesap.Text = "2";
             // 
@@ -780,10 +780,10 @@ namespace ProjeIsletmem.Sayfalar
             // LblNetSatis
             // 
             this.LblNetSatis.AutoSize = true;
-            this.LblNetSatis.Font = new System.Drawing.Font("Segoe UI Variable Display", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
+            this.LblNetSatis.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
             this.LblNetSatis.Location = new System.Drawing.Point(20, 34);
             this.LblNetSatis.Name = "LblNetSatis";
-            this.LblNetSatis.Size = new System.Drawing.Size(99, 26);
+            this.LblNetSatis.Size = new System.Drawing.Size(100, 24);
             this.LblNetSatis.TabIndex = 1;
             this.LblNetSatis.Text = "₺5.920,00";
             // 
@@ -838,7 +838,7 @@ namespace ProjeIsletmem.Sayfalar
             this.PnlBitisTarih.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(247)))), ((int)(((byte)(243)))));
             this.PnlBitisTarih.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(235)))), ((int)(((byte)(230)))), ((int)(((byte)(224)))));
             this.PnlBitisTarih.BorderRadius = 7;
-            this.PnlBitisTarih.Controls.Add(this.LblBitisTarihYerTutucu);
+            this.PnlBitisTarih.Controls.Add(this.DtpBitis);
             this.PnlBitisTarih.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
             this.PnlBitisTarih.Location = new System.Drawing.Point(217, 24);
             this.PnlBitisTarih.Name = "PnlBitisTarih";
@@ -846,17 +846,14 @@ namespace ProjeIsletmem.Sayfalar
             this.PnlBitisTarih.Size = new System.Drawing.Size(175, 36);
             this.PnlBitisTarih.TabIndex = 3;
             // 
-            // LblBitisTarihYerTutucu
+            // DtpBitis
             // 
-            this.LblBitisTarihYerTutucu.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.LblBitisTarihYerTutucu.Font = new System.Drawing.Font("Segoe UI", 8.25F);
-            this.LblBitisTarihYerTutucu.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
-            this.LblBitisTarihYerTutucu.Location = new System.Drawing.Point(7, 7);
-            this.LblBitisTarihYerTutucu.Name = "LblBitisTarihYerTutucu";
-            this.LblBitisTarihYerTutucu.Size = new System.Drawing.Size(161, 22);
-            this.LblBitisTarihYerTutucu.TabIndex = 0;
-            this.LblBitisTarihYerTutucu.Text = "Tarih seçici buraya eklenecek";
-            this.LblBitisTarihYerTutucu.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.DtpBitis.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.DtpBitis.Format = System.Windows.Forms.DateTimePickerFormat.Short;
+            this.DtpBitis.Location = new System.Drawing.Point(7, 7);
+            this.DtpBitis.Name = "DtpBitis";
+            this.DtpBitis.Size = new System.Drawing.Size(161, 20);
+            this.DtpBitis.TabIndex = 0;
             // 
             // LblBitisBaslik
             // 
@@ -874,7 +871,7 @@ namespace ProjeIsletmem.Sayfalar
             this.PnlBaslangicTarih.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(247)))), ((int)(((byte)(243)))));
             this.PnlBaslangicTarih.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(235)))), ((int)(((byte)(230)))), ((int)(((byte)(224)))));
             this.PnlBaslangicTarih.BorderRadius = 7;
-            this.PnlBaslangicTarih.Controls.Add(this.LblBaslangicTarihYerTutucu);
+            this.PnlBaslangicTarih.Controls.Add(this.DtpBaslangic);
             this.PnlBaslangicTarih.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
             this.PnlBaslangicTarih.Location = new System.Drawing.Point(30, 24);
             this.PnlBaslangicTarih.Name = "PnlBaslangicTarih";
@@ -882,17 +879,15 @@ namespace ProjeIsletmem.Sayfalar
             this.PnlBaslangicTarih.Size = new System.Drawing.Size(175, 36);
             this.PnlBaslangicTarih.TabIndex = 1;
             // 
-            // LblBaslangicTarihYerTutucu
+            // DtpBaslangic
             // 
-            this.LblBaslangicTarihYerTutucu.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.LblBaslangicTarihYerTutucu.Font = new System.Drawing.Font("Segoe UI", 8.25F);
-            this.LblBaslangicTarihYerTutucu.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(48)))), ((int)(((byte)(35)))));
-            this.LblBaslangicTarihYerTutucu.Location = new System.Drawing.Point(7, 7);
-            this.LblBaslangicTarihYerTutucu.Name = "LblBaslangicTarihYerTutucu";
-            this.LblBaslangicTarihYerTutucu.Size = new System.Drawing.Size(161, 22);
-            this.LblBaslangicTarihYerTutucu.TabIndex = 0;
-            this.LblBaslangicTarihYerTutucu.Text = "Tarih seçici buraya eklenecek";
-            this.LblBaslangicTarihYerTutucu.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.DtpBaslangic.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.DtpBaslangic.Format = System.Windows.Forms.DateTimePickerFormat.Short;
+            this.DtpBaslangic.Location = new System.Drawing.Point(7, 7);
+            this.DtpBaslangic.Name = "DtpBaslangic";
+            this.DtpBaslangic.Size = new System.Drawing.Size(161, 20);
+            this.DtpBaslangic.TabIndex = 0;
+            this.DtpBaslangic.ValueChanged += new System.EventHandler(this.dateTimePicker1_ValueChanged);
             // 
             // LblBaslangicBaslik
             // 
@@ -1035,10 +1030,8 @@ namespace ProjeIsletmem.Sayfalar
         private System.Windows.Forms.Panel PnlTarihBar;
         private System.Windows.Forms.Label LblBaslangicBaslik;
         private IsletmemPanel PnlBaslangicTarih;
-        private System.Windows.Forms.Label LblBaslangicTarihYerTutucu;
         private System.Windows.Forms.Label LblBitisBaslik;
         private IsletmemPanel PnlBitisTarih;
-        private System.Windows.Forms.Label LblBitisTarihYerTutucu;
         private IsletmemButton BtnTarihUygula;
         private System.Windows.Forms.TableLayoutPanel TLPOzetKartlar;
         private IsletmemPanel PnlKartNetSatis;
@@ -1095,5 +1088,7 @@ namespace ProjeIsletmem.Sayfalar
         private System.Windows.Forms.Label LblOrnekKasaBaslik2;
         private System.Windows.Forms.Label LblOrnekKasaDetay2;
         private System.Windows.Forms.Label LblOrnekKasaAlt2;
+        private System.Windows.Forms.DateTimePicker DtpBitis;
+        private System.Windows.Forms.DateTimePicker DtpBaslangic;
     }
 }
