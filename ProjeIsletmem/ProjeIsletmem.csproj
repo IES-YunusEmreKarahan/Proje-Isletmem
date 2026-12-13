@@ -103,6 +103,18 @@
     <Compile Include="isletmemItems\UCAdisyonSatir.Designer.cs">
       <DependentUpon>UCAdisyonSatir.cs</DependentUpon>
     </Compile>
+    <Compile Include="isletmemItems\UCHesapSatir.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="isletmemItems\UCHesapSatir.Designer.cs">
+      <DependentUpon>UCHesapSatir.cs</DependentUpon>
+    </Compile>
+    <Compile Include="isletmemItems\UCIslemSatir.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="isletmemItems\UCIslemSatir.Designer.cs">
+      <DependentUpon>UCIslemSatir.cs</DependentUpon>
+    </Compile>
     <Compile Include="isletmemItems\UCMasaKart.cs">
       <SubType>UserControl</SubType>
     </Compile>

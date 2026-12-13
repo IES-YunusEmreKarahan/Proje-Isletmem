@@ -67,7 +67,7 @@ namespace ProjeIsletmem
             }
         }
 
-        // 3) Yeni kayıt ekleyip oluşan ID değerini döndürme (Yeni Adisyon açarken lazım)
+        //Yeni kayıt ekleyip oluşan ID değerini döndürme (Yeni Adisyon açarken lazım)
         public static int EkleVeIdGetir(string insertSql, params OleDbParameter[] parametreler)
         {
             using (OleDbConnection baglanti = new OleDbConnection(BaglantiCumlesi))

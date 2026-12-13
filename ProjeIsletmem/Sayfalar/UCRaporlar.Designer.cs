@@ -87,16 +87,16 @@ namespace ProjeIsletmem.Sayfalar
             this.PnlTarihBar = new System.Windows.Forms.Panel();
             this.BtnTarihUygula = new IsletmemButton();
             this.PnlBitisTarih = new IsletmemPanel();
+            this.DtpBitis = new System.Windows.Forms.DateTimePicker();
             this.LblBitisBaslik = new System.Windows.Forms.Label();
             this.PnlBaslangicTarih = new IsletmemPanel();
+            this.DtpBaslangic = new System.Windows.Forms.DateTimePicker();
             this.LblBaslangicBaslik = new System.Windows.Forms.Label();
             this.PnlSatisBaslikBar = new System.Windows.Forms.Panel();
             this.LblSatisRaporuBaslik = new System.Windows.Forms.Label();
             this.PnlSayfaBaslik = new System.Windows.Forms.Panel();
             this.LblSayfaAciklama = new System.Windows.Forms.Label();
             this.LblSayfaBaslik = new System.Windows.Forms.Label();
-            this.DtpBaslangic = new System.Windows.Forms.DateTimePicker();
-            this.DtpBitis = new System.Windows.Forms.DateTimePicker();
             this.PnlAnaScroll.SuspendLayout();
             this.PnlKasaDis.SuspendLayout();
             this.PnlKasaKart.SuspendLayout();
@@ -846,6 +846,15 @@ namespace ProjeIsletmem.Sayfalar
             this.PnlBitisTarih.Size = new System.Drawing.Size(175, 36);
             this.PnlBitisTarih.TabIndex = 3;
             // 
+            // DtpBitis
+            // 
+            this.DtpBitis.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.DtpBitis.Format = System.Windows.Forms.DateTimePickerFormat.Short;
+            this.DtpBitis.Location = new System.Drawing.Point(7, 7);
+            this.DtpBitis.Name = "DtpBitis";
+            this.DtpBitis.Size = new System.Drawing.Size(161, 20);
+            this.DtpBitis.TabIndex = 0;
+            // 
             // LblBitisBaslik
             // 
             this.LblBitisBaslik.AutoSize = true;
@@ -869,6 +878,16 @@ namespace ProjeIsletmem.Sayfalar
             this.PnlBaslangicTarih.Padding = new System.Windows.Forms.Padding(7);
             this.PnlBaslangicTarih.Size = new System.Drawing.Size(175, 36);
             this.PnlBaslangicTarih.TabIndex = 1;
+            // 
+            // DtpBaslangic
+            // 
+            this.DtpBaslangic.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.DtpBaslangic.Format = System.Windows.Forms.DateTimePickerFormat.Short;
+            this.DtpBaslangic.Location = new System.Drawing.Point(7, 7);
+            this.DtpBaslangic.Name = "DtpBaslangic";
+            this.DtpBaslangic.Size = new System.Drawing.Size(161, 20);
+            this.DtpBaslangic.TabIndex = 0;
+            this.DtpBaslangic.ValueChanged += new System.EventHandler(this.dateTimePicker1_ValueChanged);
             // 
             // LblBaslangicBaslik
             // 
@@ -931,25 +950,6 @@ namespace ProjeIsletmem.Sayfalar
             this.LblSayfaBaslik.TabIndex = 1;
             this.LblSayfaBaslik.Text = "Satış Raporları";
             this.LblSayfaBaslik.UseMnemonic = false;
-            // 
-            // DtpBaslangic
-            // 
-            this.DtpBaslangic.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.DtpBaslangic.Format = System.Windows.Forms.DateTimePickerFormat.Short;
-            this.DtpBaslangic.Location = new System.Drawing.Point(7, 7);
-            this.DtpBaslangic.Name = "DtpBaslangic";
-            this.DtpBaslangic.Size = new System.Drawing.Size(161, 20);
-            this.DtpBaslangic.TabIndex = 0;
-            this.DtpBaslangic.ValueChanged += new System.EventHandler(this.dateTimePicker1_ValueChanged);
-            // 
-            // DtpBitis
-            // 
-            this.DtpBitis.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.DtpBitis.Format = System.Windows.Forms.DateTimePickerFormat.Short;
-            this.DtpBitis.Location = new System.Drawing.Point(7, 7);
-            this.DtpBitis.Name = "DtpBitis";
-            this.DtpBitis.Size = new System.Drawing.Size(161, 20);
-            this.DtpBitis.TabIndex = 0;
             // 
             // UCRaporlar
             // 
