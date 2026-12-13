@@ -8,6 +8,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using ProjeIsletmem.Formlar;
 using ProjeIsletmem.isletmemItems;
 
 namespace ProjeIsletmem.Sayfalar
@@ -138,6 +139,7 @@ namespace ProjeIsletmem.Sayfalar
             BtnMenu.Click += BtnMenu_Click;
             BtnStok.Click += BtnStok_Click;
             BtnMusteri.Click += BtnMusteri_Click;
+            BtnEkle.Click += BtnEkle_Click;
         }
 
         private void UCYonetim_Load(object sender, EventArgs e)
@@ -304,6 +306,7 @@ namespace ProjeIsletmem.Sayfalar
 
                     UCYonetimSatir yonetimSatir = new UCYonetimSatir();
                     yonetimSatir.BilgileriDoldur(kayitId, baslik, detay, altBilgi);
+                    yonetimSatir.DuzenleTiklandi += Satir_DuzenleTiklandi;
                     yonetimSatir.SilTiklandi += Satir_SilTiklandi;
                     yonetimSatir.Dock = DockStyle.Top;
                     PnlListeIcerik.Controls.Add(yonetimSatir);
@@ -385,6 +388,43 @@ namespace ProjeIsletmem.Sayfalar
             }
         }
 
-        // Ekle ve Düzenle pencereleri bir sonraki adımda eklenecek
+        // Ekle butonu: kayıt ID'si 0 gönderilince form yeni kayıt modunda açılır
+        private void BtnEkle_Click(object sender, EventArgs e)
+        {
+            FormuAc(0);
+        }
+
+        // Satırdaki Düzenle butonu: o satırın ID'si ile form düzenleme modunda açılır
+        private void Satir_DuzenleTiklandi(object sender, EventArgs e)
+        {
+            UCYonetimSatir satir = (UCYonetimSatir)sender;
+            FormuAc(satir.KayitID);
+        }
+
+        // Aktif sekmeye göre doğru formu aç, kaydedilirse listeyi yenile
+        private void FormuAc(int kayitId)
+        {
+            Form form;
+
+            if (aktifSekme == "Menu")
+            {
+                form = new FormMenuDuzenle(kayitId);
+            }
+            else if (aktifSekme == "Stok")
+            {
+                form = new FormStokDuzenle(kayitId);
+            }
+            else
+            {
+                form = new FormMusteriDuzenle(kayitId);
+            }
+
+            if (form.ShowDialog() == DialogResult.OK)
+            {
+                ListeyiYukle();
+            }
+
+            form.Dispose();
+        }
     }
 }

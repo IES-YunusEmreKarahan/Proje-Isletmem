@@ -55,6 +55,24 @@
     <Reference Include="WindowsBase" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Formlar\FormMenuDuzenle.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formlar\FormMenuDuzenle.Designer.cs">
+      <DependentUpon>FormMenuDuzenle.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formlar\FormMusteriDuzenle.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formlar\FormMusteriDuzenle.Designer.cs">
+      <DependentUpon>FormMusteriDuzenle.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formlar\FormStokDuzenle.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formlar\FormStokDuzenle.Designer.cs">
+      <DependentUpon>FormStokDuzenle.cs</DependentUpon>
+    </Compile>
     <Compile Include="FormMain.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -140,6 +158,15 @@
       <DependentUpon>UCYonetim.cs</DependentUpon>
     </Compile>
     <Compile Include="Veritabani.cs" />
+    <EmbeddedResource Include="Formlar\FormMenuDuzenle.resx">
+      <DependentUpon>FormMenuDuzenle.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formlar\FormMusteriDuzenle.resx">
+      <DependentUpon>FormMusteriDuzenle.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formlar\FormStokDuzenle.resx">
+      <DependentUpon>FormStokDuzenle.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="FormMain.resx">
       <DependentUpon>FormMain.cs</DependentUpon>
     </EmbeddedResource>
