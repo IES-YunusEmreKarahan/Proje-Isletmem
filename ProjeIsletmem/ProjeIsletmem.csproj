@@ -85,6 +85,12 @@
     <Compile Include="isletmemItems\UCUrunKart.Designer.cs">
       <DependentUpon>UCUrunKart.cs</DependentUpon>
     </Compile>
+    <Compile Include="isletmemItems\UCYonetimSatir.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="isletmemItems\UCYonetimSatir.Designer.cs">
+      <DependentUpon>UCYonetimSatir.cs</DependentUpon>
+    </Compile>
     <Compile Include="isletmemToolBox\IsletmemButton.cs">
       <SubType>Component</SubType>
     </Compile>
@@ -148,6 +154,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="isletmemItems\UCUrunKart.resx">
       <DependentUpon>UCUrunKart.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="isletmemItems\UCYonetimSatir.resx">
+      <DependentUpon>UCYonetimSatir.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>
