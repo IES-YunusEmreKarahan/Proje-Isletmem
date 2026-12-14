@@ -23,7 +23,7 @@ namespace ProjeIsletmem.Sayfalar
             DtpBitis.Value = DateTime.Today;
             BtnTarihUygula.Click += BtnTarihUygula_Click;
         }
-        //
+
         public void VerileriYenile()
         {
             if (DtpBaslangic.Value.Date > DtpBitis.Value.Date)
@@ -67,11 +67,21 @@ namespace ProjeIsletmem.Sayfalar
             //Burda DataRow ve Rows u kütüphane ile çağırdım ve foreach ile tablo.Rows u döndürdüm
             foreach (DataRow satir in tablo.Rows)
             {
-                string durum = satir["Durum"] == DBNull.Value ? "" : satir["Durum"].ToString();
-                string odemeTipi = satir["OdemeTipi"] == DBNull.Value ? "" : satir["OdemeTipi"].ToString();
-                decimal araToplam = satir["AraToplam"] == DBNull.Value ? 0 : Convert.ToDecimal(satir["AraToplam"]);
-                decimal indirim = satir["IndirimTutari"] == DBNull.Value ? 0 : Convert.ToDecimal(satir["IndirimTutari"]);
-                decimal toplam = satir["ToplamTutar"] == DBNull.Value ? 0 : Convert.ToDecimal(satir["ToplamTutar"]);
+                string durum = satir["Durum"].ToString();
+                string odemeTipi = satir["OdemeTipi"].ToString();
+
+                decimal araToplam = 0;
+                if (satir["AraToplam"] != DBNull.Value)
+                    araToplam = Convert.ToDecimal(satir["AraToplam"]);
+
+                decimal indirim = 0;
+                if (satir["IndirimTutari"] != DBNull.Value)
+                    indirim = Convert.ToDecimal(satir["IndirimTutari"]);
+
+                decimal toplam = 0;
+                if (satir["ToplamTutar"] != DBNull.Value)
+                    toplam = Convert.ToDecimal(satir["ToplamTutar"]);
+
                 //İf ile durum ve ödeme tipine göre hesaplamalar yaptım
                 if (durum == "İptal" || odemeTipi == "İptal")
                 {
@@ -143,9 +153,16 @@ namespace ProjeIsletmem.Sayfalar
             //Burda DataRow ve Rows u kütüphane ile çağırdım ve foreach ile tablo.Rows u döndürdüm
             foreach (DataRow satir in tablo.Rows)
             {
-                string urunAdi = satir["UrunAdi"] == DBNull.Value ? "" : satir["UrunAdi"].ToString();
-                int adet = satir["ToplamAdet"] == DBNull.Value ? 0 : Convert.ToInt32(satir["ToplamAdet"]);
-                decimal tutar = satir["ToplamTutar"] == DBNull.Value ? 0 : Convert.ToDecimal(satir["ToplamTutar"]);
+                string urunAdi = satir["UrunAdi"].ToString();
+
+                int adet = 0;
+                if (satir["ToplamAdet"] != DBNull.Value)
+                    adet = Convert.ToInt32(satir["ToplamAdet"]);
+
+                decimal tutar = 0;
+                if (satir["ToplamTutar"] != DBNull.Value)
+                    tutar = Convert.ToDecimal(satir["ToplamTutar"]);
+
                 //Burda panel ve label oluşturdum ve ürün adı, adet ve tutarı yazdırdım
                 Panel pnl = new Panel();
                 pnl.Dock = DockStyle.Top;
@@ -201,10 +218,16 @@ namespace ProjeIsletmem.Sayfalar
             //Burda DataRow ve Rows u kütüphane ile çağırdım ve foreach ile tablo.Rows u döndürdüm string odemeTipi, decimal tutar, string tarih ve string masaAdi değişkenlerini tanımladım ve panel ve label oluşturdum ve PnlKasaListe ye ekledim
             foreach (DataRow satir in tablo.Rows)
             {
-                string odemeTipi = satir["OdemeTipi"] == DBNull.Value ? "" : satir["OdemeTipi"].ToString();
-                decimal tutar = satir["ToplamTutar"] == DBNull.Value ? 0 : Convert.ToDecimal(satir["ToplamTutar"]);
-                string tarih = satir["KapanisZamani"] == DBNull.Value ? "" : Convert.ToDateTime(satir["KapanisZamani"]).ToString("dd.MM.yyyy HH:mm");
-                string masaAdi = satir["MasaAdi"] == DBNull.Value ? "" : satir["MasaAdi"].ToString();
+                string odemeTipi = satir["OdemeTipi"].ToString();
+                string masaAdi = satir["MasaAdi"].ToString();
+
+                decimal tutar = 0;
+                if (satir["ToplamTutar"] != DBNull.Value)
+                    tutar = Convert.ToDecimal(satir["ToplamTutar"]);
+
+                string tarih = "";
+                if (satir["KapanisZamani"] != DBNull.Value)
+                    tarih = Convert.ToDateTime(satir["KapanisZamani"]).ToString("dd.MM.yyyy HH:mm");
 
                 Panel pnl = new Panel();
                 pnl.Dock = DockStyle.Top;

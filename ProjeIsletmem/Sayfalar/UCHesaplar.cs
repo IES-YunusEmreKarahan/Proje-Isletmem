@@ -80,9 +80,10 @@ namespace ProjeIsletmem.Sayfalar
             DataTable dtKart = Veritabani.VeriGetir(
                 "SELECT SUM(ToplamTutar) FROM Adisyonlar WHERE Durum = 'Kapalı' AND OdemeTipi = 'Kart'");
             decimal kartToplam = 0;
+            //burda if kontrolü ile veritabanından gelen değer null değilse decimal tipine çeviriyoruz ve kart toplamına atıyoruz
             if (dtKart.Rows.Count > 0 && dtKart.Rows[0][0] != DBNull.Value)
                 kartToplam = Convert.ToDecimal(dtKart.Rows[0][0]);
-            //burda if kontrolü ile veritabanından gelen değer null değilse decimal tipine çeviriyoruz ve kart toplamına atıyoruz
+
             DataTable dtNakit = Veritabani.VeriGetir(
                 "SELECT SUM(ToplamTutar) FROM Adisyonlar WHERE Durum = 'Kapalı' AND OdemeTipi = 'Nakit'");
             decimal nakitToplam = 0;
